@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__2e465b01-1e51-5848-ab6c-8c44f912dd6b",
+  "key": "f6f4cda717128fc4fab8a368d0d89253c59d6db9773e4d5377d6e52e77516b97",
+  "judgement": {
+    "reason": "The generated name refers to a front panel, while the correct part is a side housing panel; it is an adjacent housing component, not the same part.",
+    "category": "neighbor_part",
+    "score": 1,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794875-RKKKJLJZAARjsaAyZzpG",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1110,
+      "output": 263,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.42,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_Side_0.217\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: front panel\n  type: panel\n  function: covers the front opening of the enclosure and provides a mounting surface for the display and controls\n  description: front panel"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__cd9e8524-1aa5-5e13-afc1-d8c05b331885",
+  "key": "1332d936b3fdbc17134e7a7de19a7c3f37415f3a02b5f29e0c18de8df72e8bee",
+  "judgement": {
+    "reason": "The generated name describes a fastener/spacer, not the sample tube in the rotor assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794747-G8KGSrTSIVMBt3s7jW4g",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1116,
+      "output": 249,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 6.93,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Sample_Tube_1\nPosition in tree: Rotor_Assembly\nKind: sub-assembly of 2 parts\nGenerated:\n  name: standoff\n  type: fastener\n  function: spacing\n  description: A cylindrical post with a flange at the top, used to maintain distance between components within the assembly."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__01684e36-5610-564a-bbdf-f7ce61d5cc7c",
+  "key": "8531de6f17ff49565ddb3316e7416223497fd1166648949bf360ceda71863e3d",
+  "judgement": {
+    "reason": "Names the whole housing assembly, matching the correct top-level sub-assembly.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795625104-wkSQ1OO9lnOjSqHzZSS6",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1129,
+      "output": 170,
+      "reasoning": 124
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.06,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_Assembly\nPosition in tree: (top level)\nKind: sub-assembly of 39 parts\nGenerated:\n  name: Main Housing\n  type: sub-assembly\n  function: Encloses internal components, supports rotor chamber and control panel\n  description: The primary outer casing or chassis of the centrifuge, featuring ventilation slots, mounting feet, and a control interface."
+  }
+}

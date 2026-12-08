@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__fcc47f52-b0e7-5a07-aff7-f7b6643a5143",
+  "key": "a04eb480978982442d81015128faa0260caec559789b409f2385fb5d4f0deb40",
+  "judgement": {
+    "reason": "The generated name 'lid' describes a cover, which is plausibly the housing end plate but is too generic and could refer to a separate top cover rather than the specific housing end part.",
+    "category": "too_generic",
+    "score": 1,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794814-dNaL0ebExePBxtXmcSu2",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1133,
+      "output": 271,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 3.35,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_End_-0.23\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: lid\n  type: cover\n  function: encloses the top of the container assembly\n  description: A flat, rectangular plate with rounded corners that serves as a cover or lid for the container. It appears to sit on top of the assembly, enclosing the internal grid structure."
+  }
+}

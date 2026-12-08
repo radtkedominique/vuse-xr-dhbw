@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__37fdb9ce-8d48-5615-a085-86889c78c514",
+  "key": "d487a8400ac06956e740a69fb7436307b9d76cccdd1a772c767a78a335e2665e",
+  "judgement": {
+    "reason": "The generated name and description identify a lid latch pin, while the correct part is the lid hinge pin, a different lid component.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793186-D94fEOz50KfQKRNQfHjt",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1136,
+      "output": 257,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.99,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Lid_Hinge_Pin_0.145\nPosition in tree: (top level)\nKind: single part\nGenerated:\n  name: Lid latch pin\n  type: fastener\n  function: Secures the centrifuge lid in place\n  description: A small cylindrical pin located on the perimeter of the centrifuge lid, likely engaging with a corresponding slot or latch mechanism on the base to lock the lid shut during operation."
+  }
+}

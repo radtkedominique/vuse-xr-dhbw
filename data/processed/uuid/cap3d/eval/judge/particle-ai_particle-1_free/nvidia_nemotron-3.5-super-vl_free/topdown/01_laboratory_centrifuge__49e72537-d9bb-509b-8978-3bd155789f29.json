@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__49e72537-d9bb-509b-8978-3bd155789f29",
+  "key": "1e6cbb94e185b3020bc99590edb2eaeea13c5a57a8005f4eefde4fd1bbd81abb",
+  "judgement": {
+    "reason": "The generated name 'ventilation slot' is a clear synonym for the rear cooling vent, matching the correct part's function and location.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794899-6zr3Z0VMzReAWgjZ7qtb",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1114,
+      "output": 184,
+      "reasoning": 126
+    },
+    "cost_usd": 0.0,
+    "seconds": 6.53,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_9\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: ventilation slot\n  type: feature\n  function: Allows airflow for cooling internal components.\n  description: A thin vertical ventilation slot located on the side or rear panel of the enclosure."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__385a3bc6-5fdb-59b4-bc29-0388323bd336",
+  "key": "75d4e1abda813c66f01a43e1f8db9592c16487fa6fb84e022a36839f88602f95",
+  "judgement": {
+    "reason": "The generated name 'locking nut' directly matches Rotor_LockingNut, and the function and description fit this part.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793435-ZSHU8F14be4j4TuFTQQ8",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "doc",
+    "tokens": {
+      "input": 1121,
+      "output": 149,
+      "reasoning": 94
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.05,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_LockingNut\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: locking nut\n  type: part\n  function: secures the rotor assembly to the central hub\n  description: A hexagonal block located at the top center of the rotor assembly, used to fasten the rotor components together."
+  }
+}

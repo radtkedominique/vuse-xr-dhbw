@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__b322ad26-1ebf-51df-86e7-c74d84728b1b",
+  "key": "693a27743f665a04cc8d6f78d71ebf51be8f70f56625049457bb25854554a80d",
+  "judgement": {
+    "reason": "The generated name refers to the lid/cover enclosing the latch, not the Lid_Latch itself, and the description wrongly identifies the object as a bench power supply.",
+    "category": "neighbor_part",
+    "score": 1,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795058-WDlT0xTj0eDddxex2t1Q",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1125,
+      "output": 265,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.6,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Lid_Latch\nPosition in tree: Lid_Assembly\nKind: single part\nGenerated:\n  name: top cover\n  type: cover\n  function: Protects internal components and forms the upper surface of the instrument enclosure.\n  description: A rectangular cover that sits on the top surface of the bench power supply, likely serving as the lid for the internal chassis."
+  }
+}

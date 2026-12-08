@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__5f216cef-8128-5da6-8813-f2ff53a0a850",
+  "key": "308447974e02b15c50a9d993d68f213766a4a2c966d36dfb80134c20d5dd0ab6",
+  "judgement": {
+    "reason": "The generated name refers to the enclosing rotor assembly, not the individual sample tube body.",
+    "category": "neighbor_part",
+    "score": 1,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793992-f2VCVbvjD8Rj6YVd4XLh",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1119,
+      "output": 226,
+      "reasoning": 176
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.84,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Body_1\nPosition in tree: Rotor_Assembly/Sample_Tube_1\nKind: single part\nGenerated:\n  name: Rotor\n  type: Rotor\n  function: Holds samples and spins\n  description: A cylindrical component located centrally in the centrifuge chamber, likely the main rotating assembly."
+  }
+}

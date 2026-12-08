@@ -1,0 +1,38 @@
+{
+  "part_id": "01_laboratory_centrifuge__37fdb9ce-8d48-5615-a085-86889c78c514",
+  "caption": {
+    "name": "hinge pin",
+    "type": "fastener",
+    "function": "connects lid to base allowing rotation",
+    "description": "small cylindrical pin located at the top edge of the centrifuge housing",
+    "confidence": 0.85
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "full",
+    "variant_cfg": {
+      "input_views": "asset+part+highlight+group",
+      "asset_name": true
+    },
+    "input_views": "asset+part+highlight+group",
+    "group": null,
+    "structure": null,
+    "document": null,
+    "asset_caption": null,
+    "parent_caption": null,
+    "prompt": "You see renders of one part of a 3D model of a laboratory centrifuge.\nImage 1: 8 views of the whole laboratory centrifuge.\nImage 2: 8 views of the isolated part.\nImage 3: the same 8 views of the whole laboratory centrifuge, with the part highlighted in orange and the rest transparent.\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 19.6,
+    "tokens": {
+      "input": 1693,
+      "output": 1958,
+      "thinking": 1902,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795694474-KWbB0trkFGmZ1yHre8AG"
+    },
+    "created": "2026-11-26T12:01:33+00:00"
+  }
+}

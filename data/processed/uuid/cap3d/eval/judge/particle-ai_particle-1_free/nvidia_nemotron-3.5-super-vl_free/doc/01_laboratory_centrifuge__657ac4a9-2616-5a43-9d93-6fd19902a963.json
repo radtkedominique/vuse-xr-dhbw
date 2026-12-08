@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__657ac4a9-2616-5a43-9d93-6fd19902a963",
+  "key": "c203778cd9543d967a20bd2a6d58e18dde7db5c3fdda8596863195cdd940cdd7",
+  "judgement": {
+    "reason": "The generated name describes a rubber foot, which is a different part from the hinge bracket in the housing assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793496-FEo712Z7cLWylEpeSJWp",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "doc",
+    "tokens": {
+      "input": 1115,
+      "output": 253,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 17.39,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Hinge_Bracket_0.145\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: rubber foot\n  type: rubber foot\n  function: supports and stabilizes the centrifuge base at the corners\n  description: small rectangular block with rounded edges located at the base corners"
+  }
+}

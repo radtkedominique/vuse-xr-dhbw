@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__bc9e85e1-9665-5c6a-8738-46197b73579d",
+  "key": "dfb968b7d0f935bef3e23bfc3c43c2e046eb17ad35f14d02a5a15c711bbad8b2",
+  "judgement": {
+    "reason": "The model named a washer, a different fastener-like part, instead of the rotor tube socket.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794723-ouLd7OdQMVU5UrxB49Ye",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1116,
+      "output": 250,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.7,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_TubeSocket_4\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: washer\n  type: fastener\n  function: load distribution or spacing\n  description: A flat, ring-shaped metal or plastic component with a central hole, highlighted in orange within the assembly."
+  }
+}

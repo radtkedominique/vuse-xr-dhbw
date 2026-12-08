@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__f0f9fa20-85ca-56c8-b5bb-1a1d244658fe",
+  "key": "46650fe182ef459f8df8d5689437e5ac374a362eee01ce92d175fa6733d7672b",
+  "judgement": {
+    "reason": "The generated name describes a mounting standoff inside the chassis, not the sample tube body in the rotor assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795130-hVpi6v5Ra41HXNpMzzWp",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1118,
+      "output": 253,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 8.11,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Body_5\nPosition in tree: Rotor_Assembly/Sample_Tube_5\nKind: single part\nGenerated:\n  name: standoff\n  type: standoff\n  function: Mounting post or spacer\n  description: A cylindrical vertical post used as a mounting spacer or standoff inside the chassis."
+  }
+}

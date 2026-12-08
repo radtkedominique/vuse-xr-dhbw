@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__e859e853-4640-5157-88d0-d67472eb252a",
+  "key": "c1e3907eb1b1157fafdfd1abfdbcd5c4ddf1a77749b72c2598e68bd65116e515",
+  "judgement": {
+    "reason": "The generated name 'ventilation slot' is a clear synonym for the rear cooling vent part.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795121-n4rWItWSUBCZQGzwPwG6",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1123,
+      "output": 208,
+      "reasoning": 158
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.7,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_4\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: ventilation slot\n  type: enclosure feature\n  function: Ventilation or structural reinforcement.\n  description: A thin vertical strip located on the side of the enclosure, likely corresponding to a ventilation slot or fin mentioned in the description."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "part_id": "01_laboratory_centrifuge__37fdb9ce-8d48-5615-a085-86889c78c514",
+  "caption": {
+    "name": "Lid latch pin",
+    "type": "fastener",
+    "function": "Secures the centrifuge lid in place",
+    "description": "A small cylindrical pin located on the perimeter of the centrifuge lid, likely engaging with a corresponding slot or latch mechanism on the base to lock the lid shut during operation.",
+    "confidence": 0.75
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "baseline",
+    "variant_cfg": {
+      "input_views": "part+highlight",
+      "asset_name": true
+    },
+    "input_views": "part+highlight",
+    "group": null,
+    "structure": null,
+    "document": null,
+    "asset_caption": null,
+    "parent_caption": null,
+    "prompt": "You see renders of one part of a 3D model of a laboratory centrifuge.\nImage 1: 8 views of the isolated part.\nImage 2: the same 8 views of the whole laboratory centrifuge, with the part highlighted in orange and the rest transparent.\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 37.9,
+    "tokens": {
+      "input": 1161,
+      "output": 3007,
+      "thinking": 2929,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795685474-xd0f1OTvEERNezelcO5d"
+    },
+    "created": "2026-11-26T09:31:52+00:00"
+  }
+}

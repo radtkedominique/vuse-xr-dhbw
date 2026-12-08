@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__cf6ee2a5-73e8-5d76-afcc-14fc6b36e230",
+  "key": "02cd6ab7d08f953dfcf4cfd2b464d9f3a1c1edc9c491303f5c70b66000352890",
+  "judgement": {
+    "reason": "The LCD display is a screen in the control panel, not a side housing panel.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793561-ok7LG2h4GyobXOjlpq9o",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "doc",
+    "tokens": {
+      "input": 1103,
+      "output": 91,
+      "reasoning": 35
+    },
+    "cost_usd": 0.0,
+    "seconds": 0.87,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): LCD_Display\nPosition in tree: Housing_Assembly/Control_Panel\nKind: single part\nGenerated:\n  name: side panel\n  type: housing assembly\n  function: covers the side of the centrifuge housing\n  description: flat rectangular panel"
+  }
+}

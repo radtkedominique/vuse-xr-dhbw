@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__b0b2b213-55af-5c4d-9dbc-4e75429143e1",
+  "key": "83c7aa964796b9f1fd94c58ac4fa2ff9ffb7b7338ecc293ce55be81c4ae2c989",
+  "judgement": {
+    "reason": "The central hub of the rotor is not a centrifuge tube; the model named a different component in the rotor assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793738-iz7z9nwn4HFk9KqWtDzg",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1119,
+      "output": 255,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.45,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_CentralHub\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: centrifuge tube\n  type: part\n  function: holds sample material during centrifugation\n  description: A cylindrical vessel designed to hold liquid samples, shown here as one of multiple identical tubes arranged in the rotor assembly."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__c369c3bc-93f1-5a0e-b2ff-d91d01c880b8",
+  "key": "601124a7df794dd964bd14b7fb16f8fb068eabfc35c78c8789378abdc6af87e8",
+  "judgement": {
+    "reason": "The generated name describes a spacer/fastener, not the cap of sample tube 8; it names a different part and invents corner standoffs.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794736-jyTs6ESSDclMK9ynV11X",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1131,
+      "output": 262,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.34,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Cap_8\nPosition in tree: Rotor_Assembly/Sample_Tube_8\nKind: single part\nGenerated:\n  name: standoff\n  type: fastener\n  function: spacing\n  description: A short cylindrical spacer located at the top corner of the internal assembly, likely used to separate or support components within the enclosure. Multiple identical parts likely exist at the corners."
+  }
+}

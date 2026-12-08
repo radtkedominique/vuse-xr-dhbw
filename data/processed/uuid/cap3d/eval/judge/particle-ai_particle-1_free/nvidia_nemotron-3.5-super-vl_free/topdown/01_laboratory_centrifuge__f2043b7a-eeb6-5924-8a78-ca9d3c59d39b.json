@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__f2043b7a-eeb6-5924-8a78-ca9d3c59d39b",
+  "key": "26597b6f897be80ff918fe1bf8a7e98606d11170627bcdac91929cfc2bf1678e",
+  "judgement": {
+    "reason": "A foot is a base support, not a tube socket in the rotor assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795133-7GoffjrUnBOSSKWa31uF",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1098,
+      "output": 91,
+      "reasoning": 36
+    },
+    "cost_usd": 0.0,
+    "seconds": 0.84,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_TubeSocket_2\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: foot\n  type: mechanical\n  function: supports the unit and provides stability\n  description: foot"
+  }
+}

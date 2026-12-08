@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__b0b2b213-55af-5c4d-9dbc-4e75429143e1",
+  "key": "1558a3d29b0b013fdbf802195a3748e135d44b5f5d155409adb11b9a3ff19d3f",
+  "judgement": {
+    "reason": "The central hub is the rotor's center mounting part, not a tube socket that holds sample tubes.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794417-cM4AP8vdS3xsQQhsE6rK",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1103,
+      "output": 214,
+      "reasoning": 162
+    },
+    "cost_usd": 0.0,
+    "seconds": 7.52,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_CentralHub\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: Tube socket\n  type: part\n  function: Holds a sample tube in the rotor assembly during centrifugation.\n  description: Tube socket"
+  }
+}

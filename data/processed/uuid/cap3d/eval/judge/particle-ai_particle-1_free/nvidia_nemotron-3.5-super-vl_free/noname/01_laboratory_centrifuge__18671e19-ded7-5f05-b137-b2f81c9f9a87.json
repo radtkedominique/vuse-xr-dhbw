@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__18671e19-ded7-5f05-b137-b2f81c9f9a87",
+  "key": "108928a98d724055e858b87d1590e1d2f4cecd9320bb20d55e45e5e672dc9c8d",
+  "judgement": {
+    "reason": "The generated name 'Shaft' refers to a central rotating axis, not the sample tube body; it names a different part and the function describes a different mechanism.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794528-Nwd2Ic7inz89pEKF2bxL",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1133,
+      "output": 264,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.94,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Body_6\nPosition in tree: Rotor_Assembly/Sample_Tube_6\nKind: single part\nGenerated:\n  name: Shaft\n  type: part\n  function: Central rotating axis or support post for the internal fan/blade assembly\n  description: A vertical cylindrical part located centrally within the assembly, likely serving as the rotational axis or mounting post for the central mechanism."
+  }
+}

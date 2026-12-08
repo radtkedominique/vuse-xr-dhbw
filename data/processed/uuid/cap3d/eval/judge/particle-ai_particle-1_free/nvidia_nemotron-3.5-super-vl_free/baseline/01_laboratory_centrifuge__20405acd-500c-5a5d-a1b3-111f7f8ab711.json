@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__20405acd-500c-5a5d-a1b3-111f7f8ab711",
+  "key": "5b3edf9c3dba6621c5fdde022307ce812b89ee29bb8d0e4199588ec826c145cb",
+  "judgement": {
+    "reason": "The name 'Pin' is too generic to identify the specific lid hinge pin, though it is the right part family.",
+    "category": "too_generic",
+    "score": 1,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793170-OqjuEpp8tKfOpF90iCX8",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1108,
+      "output": 257,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 7.28,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Lid_Hinge_Pin_-0.145\nPosition in tree: (top level)\nKind: single part\nGenerated:\n  name: Pin\n  type: fastener\n  function: locating or stopping\n  description: A small cylindrical pin located on the rim of the rotor assembly."
+  }
+}

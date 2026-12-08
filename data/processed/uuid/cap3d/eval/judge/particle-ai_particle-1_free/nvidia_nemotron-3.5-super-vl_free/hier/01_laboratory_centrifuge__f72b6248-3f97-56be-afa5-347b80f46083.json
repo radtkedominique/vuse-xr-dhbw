@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__f72b6248-3f97-56be-afa5-347b80f46083",
+  "key": "a4b0355eb8938b54cb6c921be76c9da6c0a388224677aff67369fdf29fb4bbd7",
+  "judgement": {
+    "reason": "The generated name describes a washer/fastener, not the rotor tube socket.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794240-E4DYx7DsnUC3Po3iJ1l0",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1110,
+      "output": 241,
+      "reasoning": 193
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.1,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_TubeSocket_6\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: washer\n  type: washer\n  function: fastening\n  description: flat ring-shaped part with a central hole, likely used under a bolt head or nut"
+  }
+}

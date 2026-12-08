@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__2e465b01-1e51-5848-ab6c-8c44f912dd6b",
+  "key": "32a84228a160fd5c1730d31718b41f13299e7f89e6320a1d1caaba6fd1c8770e",
+  "judgement": {
+    "reason": "The generated name 'Side Cover' is a clear synonym for the housing side panel, matching the correct part.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793899-Eg5APMBZ0KSI2VhoO41r",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1122,
+      "output": 147,
+      "reasoning": 94
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.37,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_Side_0.217\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Side Cover\n  type: cover\n  function: encloses the side of the centrifuge\n  description: A large flat rectangular panel covering the side of the centrifuge assembly. It is one of two identical symmetric parts."
+  }
+}

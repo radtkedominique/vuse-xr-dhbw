@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__483fe218-cae4-580f-8576-b6a1025f14ca",
+  "key": "d0aa8fb60f6cd8bb0e774c9feb9d26284c10d27ed1e91194221851528c9e0e5a",
+  "judgement": {
+    "reason": "The generated name 'Lid' clearly refers to the Lid_Assembly as a whole, and the function fits covering the rotor chamber.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793441-qI1X8ew4UXh2lsPWEjdO",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "doc",
+    "tokens": {
+      "input": 1162,
+      "output": 212,
+      "reasoning": 154
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.27,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Lid_Assembly\nPosition in tree: (top level)\nKind: sub-assembly of 3 parts\nGenerated:\n  name: Lid\n  type: Lid assembly\n  function: Covers the rotor chamber and sample tubes, providing access for loading and safety containment during rotation.\n  description: A flat, rectangular cover with rounded corners that sits on top of the centrifuge housing. It appears to be the outer shell of the lid assembly, likely featuring hinges or latches (not fully detailed in the isolated render) to secure it to the base."
+  }
+}

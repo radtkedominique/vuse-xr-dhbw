@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__f0f9fa20-85ca-56c8-b5bb-1a1d244658fe",
+  "key": "69e422a255ace33394f1e901f02dee554b7131d11fec0e41ad38f57e0cfe28f7",
+  "judgement": {
+    "reason": "The generated name 'centrifuge tube' clearly refers to the sample tube body in the rotor assembly, matching Tube_Body_5.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793376-e9ssUhe3ZrZVLyeTgsC6",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1119,
+      "output": 211,
+      "reasoning": 153
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.45,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Body_5\nPosition in tree: Rotor_Assembly/Sample_Tube_5\nKind: single part\nGenerated:\n  name: centrifuge tube\n  type: component\n  function: holds sample material during centrifugation\n  description: A cylindrical vessel with rounded top and bottom edges, positioned vertically within the rotor chamber."
+  }
+}

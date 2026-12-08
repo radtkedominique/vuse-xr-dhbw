@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__f8046a44-f0aa-568c-9a56-19426562f5fc",
+  "key": "d882c6ebbaa21d5d698b394d33bf483c0352952aa62bac9a64f01657156b474f",
+  "judgement": {
+    "reason": "The generated name refers to the lid/top cover rather than the lid seal, an enclosing neighboring part in the lid assembly.",
+    "category": "neighbor_part",
+    "score": 1,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795140-09ZIwXhHJMcSFC7t9EPz",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1142,
+      "output": 257,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.86,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Lid_Seal\nPosition in tree: Lid_Assembly\nKind: single part\nGenerated:\n  name: top cover\n  type: cover\n  function: Encloses the top of the instrument and protects internal components.\n  description: The part is a thin, flat ring located on the top perimeter of the instrument. Based on the sub-assembly hint and its position sealing or covering the top opening, it is identified as the top cover."
+  }
+}

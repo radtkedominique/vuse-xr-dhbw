@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__cdd68e25-cf67-55c0-98b4-f7591629dc5d",
+  "key": "e6a9a0379f8214a2df61a0ba7173107e5ff87b55fa03be9df73330edbdb9d07a",
+  "judgement": {
+    "reason": "The part is a control button on the control panel, but the model named a base foot, a different part of the centrifuge.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794159-Zpj3nIleej4dJdpNMKmv",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1147,
+      "output": 181,
+      "reasoning": 115
+    },
+    "cost_usd": 0.0,
+    "seconds": 6.79,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Control_Button_1\nPosition in tree: Housing_Assembly/Control_Panel\nKind: single part\nGenerated:\n  name: foot\n  type: base_support\n  function: supports the centrifuge on the surface and provides vibration isolation\n  description: A short cylindrical part located at the corners of the base housing. It is one of four similar parts in the parent sub-assembly, likely forming the set of leveling feet or rubber pads for the instrument."
+  }
+}

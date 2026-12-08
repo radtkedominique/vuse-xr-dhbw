@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__8c059d68-9468-55b3-92ec-e99b922151e7",
+  "key": "130f505ae66d74b570f477263f6ba48cafc9e98e786ca46f1eaeb4321e7eb6b9",
+  "judgement": {
+    "reason": "The generated name describes a fastener/standoff, not the sample tube in the rotor assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794687-0Etr19DezbMvTp6pQNQi",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1103,
+      "output": 250,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 6.93,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Sample_Tube_4\nPosition in tree: Rotor_Assembly\nKind: sub-assembly of 2 parts\nGenerated:\n  name: standoff\n  type: fastener\n  function: mounting support\n  description: cylindrical post with a top flange"
+  }
+}

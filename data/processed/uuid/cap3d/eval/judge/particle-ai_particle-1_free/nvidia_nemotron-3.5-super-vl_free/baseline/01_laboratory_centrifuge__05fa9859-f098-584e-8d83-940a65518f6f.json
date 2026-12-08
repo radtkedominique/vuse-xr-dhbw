@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__05fa9859-f098-584e-8d83-940a65518f6f",
+  "key": "192d117486f159c5847c4abfc0bb98717af5aa001b7a133fc8b6a20ac0f5a5ba",
+  "judgement": {
+    "reason": "The generated name 'Foot' is a general synonym for the correct rubber foot part, and the described support function fits.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793072-32PogiQNLf7U2GvPAJUk",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1139,
+      "output": 137,
+      "reasoning": 82
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.19,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rubber_Foot_3\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Foot\n  type: support_foot\n  function: Provides stability and support at the base corners of the centrifuge, likely dampening vibration.\n  description: A small cylindrical black part located at the four corners of the centrifuge base. It acts as a foot or bumper to elevate the unit slightly and protect surfaces."
+  }
+}

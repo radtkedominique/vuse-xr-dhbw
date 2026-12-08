@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__ba8d7587-ba47-5751-91a5-5a9b2c13a7b8",
+  "key": "a6feb78c7a2e126650ee0979102de0cf41d9bdbf889c705867ba526ceeca24be",
+  "judgement": {
+    "reason": "The generated name describes a ventilation panel, not the housing end part specified by the CAD name.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793767-yPySiyoy8fsImeCbcFpH",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1138,
+      "output": 250,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.15,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_End_0.23\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Vent cover\n  type: part\n  function: Ventilation\n  description: A rectangular panel with vertical slats located on the exterior casing, likely on the rear and side panels, to allow airflow for cooling the motor or internal components. Multiple identical units appear to exist on different sides of the machine."
+  }
+}

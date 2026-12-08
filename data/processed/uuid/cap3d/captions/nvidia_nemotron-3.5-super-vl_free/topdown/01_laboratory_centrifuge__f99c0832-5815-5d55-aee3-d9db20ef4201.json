@@ -1,0 +1,48 @@
+{
+  "part_id": "01_laboratory_centrifuge__f99c0832-5815-5d55-aee3-d9db20ef4201",
+  "caption": {
+    "confidence": 0.9,
+    "description": "A cylindrical vertical post used to mount or space internal components within the chassis.",
+    "function": "mounting post or spacer for internal components",
+    "name": "standoff",
+    "type": "fastener"
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "topdown",
+    "variant_cfg": {
+      "input_views": "part+highlight",
+      "asset_name": "predicted",
+      "parent_caption": true
+    },
+    "input_views": "part+highlight",
+    "group": "01_laboratory_centrifuge__6142f2fb-c385-5364-acdf-f1a104167bfa",
+    "structure": null,
+    "document": null,
+    "asset_caption": {
+      "name": "bench power supply",
+      "description": "A white benchtop electronic instrument with ventilation slots on the sides and rear, rubber feet, and a front control panel featuring a blue LCD screen and control buttons."
+    },
+    "parent_caption": {
+      "confidence": 0.5,
+      "description": "standoff",
+      "function": "mounting post or spacer for internal components",
+      "name": "standoff",
+      "type": "mechanical fastener"
+    },
+    "prompt": "You see renders of one part of a 3D model of a bench power supply.\nImage 1: 8 views of the isolated part.\nImage 2: the same 8 views of the whole bench power supply, with the part highlighted in orange and the rest transparent.\n\nThe whole object was identified as: bench power supply. A white benchtop electronic instrument with ventilation slots on the sides and rear, rubber feet, and a front control panel featuring a blue LCD screen and control buttons.\nThis part belongs to a sub-assembly identified as: standoff (mounting post or spacer for internal components). standoff\nThese descriptions were generated automatically and may be wrong; use them as hints.\n\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 8.8,
+    "tokens": {
+      "input": 1250,
+      "output": 1047,
+      "thinking": 989,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795793060-SRDwDcAZihLltCmHnua5"
+    },
+    "created": "2026-11-27T15:24:29+00:00"
+  }
+}

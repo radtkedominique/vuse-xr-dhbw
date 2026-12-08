@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__23a7d73f-eb41-5c38-beff-8ec03e314857",
+  "key": "d566de2ceb931e0947ba9ed237a3acae71047070699b938c2c350c362bb95bdb",
+  "judgement": {
+    "reason": "The part is a rear cooling vent, but the model named it a hinge bracket, a different part of the housing.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794293-NPp8HquDnriItU9PSAqO",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1145,
+      "output": 160,
+      "reasoning": 97
+    },
+    "cost_usd": 0.0,
+    "seconds": 6.93,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_8\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: hinge bracket\n  type: hinge bracket\n  function: supports the lid hinge pins\n  description: An elongated flat bracket located on the housing assembly, likely serving as a mounting point for the lid hinges. It appears as a thin vertical plate in the isolated views and is highlighted on the periphery of the main body in the assembly views."
+  }
+}

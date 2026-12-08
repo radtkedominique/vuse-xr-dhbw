@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__6b457431-0ff6-56b5-ba72-bc3e17232cb9",
+  "key": "cced1b45e2cfbc2456be1f43993d75502cd9c0f8cda5f228206dbaa4afc44646",
+  "judgement": {
+    "reason": "The generated name 'tube cap' directly matches the correct part Tube_Cap_3, and the function fits sealing the sample tube.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793696-E970Y80NYPfckHhmAmds",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1145,
+      "output": 171,
+      "reasoning": 113
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.21,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Cap_3\nPosition in tree: Rotor_Assembly/Sample_Tube_3\nKind: single part\nGenerated:\n  name: tube cap\n  type: component\n  function: seals the sample tube\n  description: A dark blue cylindrical cap that fits on top of a white sample tube, as seen in the sub-assembly. It is highlighted in orange within the main centrifuge assembly, indicating its position on the rotor or tube holder."
+  }
+}

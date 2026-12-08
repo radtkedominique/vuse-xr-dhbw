@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__76eb7bb2-843a-525c-9e98-2cfc17244887",
+  "key": "12ae5e5308d5364ed9f09d893da0085d7992cade1cb4b096f386214d579ac39e",
+  "judgement": {
+    "reason": "The model describes a central dust cap covering a shaft, not the cap of sample tube 7.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794640-1urABwMwMQ0oD042H7dS",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1129,
+      "output": 251,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 7.07,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Cap_7\nPosition in tree: Rotor_Assembly/Sample_Tube_7\nKind: single part\nGenerated:\n  name: Dust Cap\n  type: cover\n  function: Protects central internal components from dust and debris\n  description: A small cylindrical cap located at the center of the assembly, likely covering the top of a central shaft or driver mechanism."
+  }
+}

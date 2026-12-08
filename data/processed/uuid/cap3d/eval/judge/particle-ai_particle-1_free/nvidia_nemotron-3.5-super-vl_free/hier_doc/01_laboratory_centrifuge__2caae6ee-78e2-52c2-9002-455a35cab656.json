@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__2caae6ee-78e2-52c2-9002-455a35cab656",
+  "key": "e48f95a082c44a3e1b4457d0e3162b8527cd21e06f615063aea61a63d854824e",
+  "judgement": {
+    "reason": "The generated name 'Lid' clearly refers to the Lid_OuterShell, just more generally, and the function fits the lid.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794294-tFoxoXWRuiop86T0n2ZF",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1151,
+      "output": 194,
+      "reasoning": 135
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.36,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Lid_OuterShell\nPosition in tree: Lid_Assembly\nKind: single part\nGenerated:\n  name: Lid\n  type: part\n  function: Covers the rotor chamber and sample tubes, providing access for loading and safety during operation.\n  description: A flat, plate-like component forming the top cover of the centrifuge housing assembly. It is the largest sibling in its parent sub-assembly and matches the 'outer shell' description of the lid assembly in the product data sheet."
+  }
+}

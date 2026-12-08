@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__657ac4a9-2616-5a43-9d93-6fd19902a963",
+  "key": "a5d3e7c9ad6c05c06335e5ab7e976329ea9fb3c25cac64ee2cc7ba273bb9015f",
+  "judgement": {
+    "reason": "Generated name 'hinge bracket' directly matches the correct part name Hinge_Bracket_0.145.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794375-5tPf0FQUQLA2lcXIVx27",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1161,
+      "output": 91,
+      "reasoning": 31
+    },
+    "cost_usd": 0.0,
+    "seconds": 6.8,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Hinge_Bracket_0.145\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: hinge bracket\n  type: hinge bracket\n  function: Connects the lid to the housing assembly, acting as a pivot point or mounting point for the hinge mechanism.\n  description: A compact, block-shaped mounting bracket located on the upper edge of the centrifuge housing. Based on its position on the main body and the presence of an identical partner part, it serves as a hinge bracket for attaching the lid assembly."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__3bd68110-4d63-5121-8f28-fe242d6287dc",
+  "key": "c052107c1eb682429940c8b99e5d5a6000412ecb35c6aa5e29982e0a3c8e0ea8",
+  "judgement": {
+    "reason": "Bottom cover is a clear synonym for the housing base of the centrifuge enclosure.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794881-XaYLYFeFkJGgqGyEDlDZ",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1118,
+      "output": 246,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.62,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_Base\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: bottom cover\n  type: enclosure part\n  function: Forms the bottom surface of the bench power supply enclosure, providing structural support and housing the bottom internal components.\n  description: The bottom cover or base plate of the enclosure."
+  }
+}

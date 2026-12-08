@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__61613007-798d-5b38-b4e3-b29ee795897b",
+  "key": "3021a538c14af90b85c5ba9888d886853aa46c21f5f749d69bd7efd858d93a21",
+  "judgement": {
+    "reason": "The generated name 'screw' clearly identifies the housing screw, matching the correct part despite being more general.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794003-QmADs2nA3mqQ4s7AGGmT",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1124,
+      "output": 252,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.84,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_Screw_2_Screw  (also: Housing_Screw_2)\nPosition in tree: Housing_Assembly/Housing_Screw_2\nKind: single part\nGenerated:\n  name: screw\n  type: fastener\n  function: secures base casing\n  description: small machine screw with Phillips drive head and threaded shaft, located at casing corners"
+  }
+}

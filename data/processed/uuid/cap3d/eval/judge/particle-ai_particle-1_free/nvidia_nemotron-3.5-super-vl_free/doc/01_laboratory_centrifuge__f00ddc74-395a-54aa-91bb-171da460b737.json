@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__f00ddc74-395a-54aa-91bb-171da460b737",
+  "key": "dff7db646d4ce3e1b3dd3edf8df07f30892772c7cd205bff6cf7189302fd41c3",
+  "judgement": {
+    "reason": "The part is a rear cooling vent in the housing; the model named it a hinge pin, a different component.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793579-0Gc9v2l2uVwBYhaz3Cpf",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "doc",
+    "tokens": {
+      "input": 1140,
+      "output": 197,
+      "reasoning": 135
+    },
+    "cost_usd": 0.0,
+    "seconds": 6.29,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_6\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: hinge pin\n  type: fastener\n  function: connects lid to housing allowing rotation\n  description: A slender cylindrical pin located at the rear of the centrifuge, serving as the pivot point for the lid assembly. The document notes the lid opens on two hinge pins, suggesting this is one of a pair."
+  }
+}

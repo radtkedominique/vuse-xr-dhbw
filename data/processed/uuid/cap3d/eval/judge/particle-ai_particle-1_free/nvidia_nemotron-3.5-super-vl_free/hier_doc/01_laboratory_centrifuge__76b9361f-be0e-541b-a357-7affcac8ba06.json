@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__76b9361f-be0e-541b-a357-7affcac8ba06",
+  "key": "f112a785c4697b998e72c6cabf76d20c3b3e3d3a254b00346e993d103f948f94",
+  "judgement": {
+    "reason": "The generated name refers to a rubber foot, while the correct part is a control button on the control panel; this is a different part.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794388-GQcRLUDnEnOzZ4PSuxQC",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1107,
+      "output": 186,
+      "reasoning": 126
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.97,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Control_Button_0\nPosition in tree: Housing_Assembly/Control_Panel\nKind: single part\nGenerated:\n  name: rubber foot\n  type: rubber foot\n  function: supports the centrifuge housing and provides stability/vibration damping\n  description: rubber foot"
+  }
+}

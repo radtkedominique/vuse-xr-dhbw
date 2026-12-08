@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__769a6423-5c65-5e29-9a39-58a409c12642",
+  "key": "6508f40c38d3ae80ed7a8e1c66f9938733da0b818af36a1ba4c13ed84af74d60",
+  "judgement": {
+    "reason": "The generated name refers to a lid/top cover, while the correct part is a side of the housing assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794043-mzxcRaKSFeHGKI0xmNin",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1115,
+      "output": 254,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 7.66,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_Side_-0.217\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: lid\n  type: cover\n  function: covers the centrifuge chamber\n  description: A large flat plate covering the top of the centrifuge assembly, likely one of two identical covers."
+  }
+}

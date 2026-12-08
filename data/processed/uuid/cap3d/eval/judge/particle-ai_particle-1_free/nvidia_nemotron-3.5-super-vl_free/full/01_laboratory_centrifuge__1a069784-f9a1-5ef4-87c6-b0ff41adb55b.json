@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__1a069784-f9a1-5ef4-87c6-b0ff41adb55b",
+  "key": "305d73c8d73c79b1076de3d6c59a311a49a826576e570d0856b4f2e6cb942331",
+  "judgement": {
+    "reason": "The name 'Rotor' is too general and could refer to the whole rotor assembly rather than specifically the rotor disc.",
+    "category": "too_generic",
+    "score": 1,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793627-hxIU6kdTBruj0phGI8IP",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1129,
+      "output": 257,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.32,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_Disc\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: Rotor\n  type: part\n  function: Holds sample tubes and spins during operation\n  description: A black circular base plate that forms the main body of the centrifuge rotor, designed to hold sample tubes (visible as white inserts in the sub-assembly)."
+  }
+}

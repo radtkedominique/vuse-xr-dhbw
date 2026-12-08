@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__f99c0832-5815-5d55-aee3-d9db20ef4201",
+  "key": "dbdb72ae6c649279062f242759bbd9ba5e35ea6b060c5e13b88ded848c25484b",
+  "judgement": {
+    "reason": "The name is a generic geometric shape and the function describes a structural post/pin, not the sample tube body.",
+    "category": "wrong_function",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794812-NEzKMHXJzgbl5lNyLQSy",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1115,
+      "output": 254,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.27,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Body_7\nPosition in tree: Rotor_Assembly/Sample_Tube_7\nKind: single part\nGenerated:\n  name: Cylinder\n  type: geometric_primitive\n  function: structural_post_or_pin\n  description: A simple vertical cylindrical part located centrally in the assembly."
+  }
+}

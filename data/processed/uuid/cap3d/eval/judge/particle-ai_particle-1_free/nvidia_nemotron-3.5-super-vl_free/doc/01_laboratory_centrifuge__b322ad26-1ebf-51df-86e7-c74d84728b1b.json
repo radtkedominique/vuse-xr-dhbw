@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__b322ad26-1ebf-51df-86e7-c74d84728b1b",
+  "key": "486e7a60b24826bdc8ff082e54d65136092664d09227dc0e0b51e5505201ad94",
+  "judgement": {
+    "reason": "The generated name refers to a hinge bracket, an adjacent lid component, not the lid latch.",
+    "category": "neighbor_part",
+    "score": 1,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793520-6IE6z4L8ErA6G1vu0G7z",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "doc",
+    "tokens": {
+      "input": 1106,
+      "output": 229,
+      "reasoning": 177
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.15,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Lid_Latch\nPosition in tree: Lid_Assembly\nKind: single part\nGenerated:\n  name: hinge bracket\n  type: housing assembly component\n  function: supports lid hinge pins\n  description: small block-like bracket located at the top corners of the housing assembly"
+  }
+}

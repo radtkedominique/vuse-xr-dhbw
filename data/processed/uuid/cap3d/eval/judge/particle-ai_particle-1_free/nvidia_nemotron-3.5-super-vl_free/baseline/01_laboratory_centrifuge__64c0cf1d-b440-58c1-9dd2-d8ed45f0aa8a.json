@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__64c0cf1d-b440-58c1-9dd2-d8ed45f0aa8a",
+  "key": "3c6a5dff1c8e0cb2b4875ee67a4ba958ec9ed33335f82a1761f8196b6bc95535",
+  "judgement": {
+    "reason": "The generated name describes a central sealing gasket, not one of the rotor's tube sockets.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793227-B4dlrOJagvP2uQKS5Jrx",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1134,
+      "output": 250,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.29,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_TubeSocket_8\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: Gasket\n  type: seal\n  function: Seals the interface between the rotor assembly and the base chamber\n  description: A flat, toroidal ring part located centrally at the bottom of the centrifuge chamber, likely preventing leakage or providing a seating surface for the rotor."
+  }
+}

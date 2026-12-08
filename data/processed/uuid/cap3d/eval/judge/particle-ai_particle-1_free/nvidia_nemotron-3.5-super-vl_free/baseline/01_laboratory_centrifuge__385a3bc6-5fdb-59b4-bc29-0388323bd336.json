@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__385a3bc6-5fdb-59b4-bc29-0388323bd336",
+  "key": "a61b65ff50c8de762d34810204778056a4fa167a9609e4119dc1470c45f34713",
+  "judgement": {
+    "reason": "The generated name 'nut' clearly refers to the rotor locking nut, and its function matches securing the rotor to the spindle.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793189-18uAJsfBHxMwvzlzStwF",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1106,
+      "output": 205,
+      "reasoning": 149
+    },
+    "cost_usd": 0.0,
+    "seconds": 3.07,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_LockingNut\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: nut\n  type: fastener\n  function: secures rotor to spindle\n  description: hexagonal block located at the top center of the centrifuge assembly"
+  }
+}

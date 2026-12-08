@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__5e9c7230-1457-511d-9e22-968a1110a9af",
+  "key": "194e850094f5ef0d0e1412d4bc0f2b776e238cbe930e6527ea88fdf170626009",
+  "judgement": {
+    "reason": "The generated name describes a structural stiffener rib, not the rear cooling vent in the housing assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793210-JxJtpa58uv6lJDbigwZz",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1158,
+      "output": 251,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 3.76,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_14\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Stiffener rib\n  type: part\n  function: Structural reinforcement for the centrifuge housing/chamber wall\n  description: A thin, vertical flat plate or rib attached to the inner wall of the centrifuge chamber. It appears to be a molded or attached feature designed to add rigidity to the housing. Based on the views, there are likely multiple identical ribs positioned symmetrically around the chamber."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "part_id": "01_laboratory_centrifuge__5f001821-e8de-503a-8b4b-342f2475c8a7",
+  "caption": {
+    "name": "spacer",
+    "type": "spacer",
+    "function": "maintains spacing or alignment between components, likely under the rotor assembly",
+    "description": "A ring-shaped mechanical part with a central hole, sitting at the base of the centrifuge chamber.",
+    "confidence": 0.85
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "baseline",
+    "variant_cfg": {
+      "input_views": "part+highlight",
+      "asset_name": true
+    },
+    "input_views": "part+highlight",
+    "group": "01_laboratory_centrifuge__d3908de4-570a-5dd5-a281-99851c192fa6",
+    "structure": null,
+    "document": null,
+    "asset_caption": null,
+    "parent_caption": null,
+    "prompt": "You see renders of one part of a 3D model of a laboratory centrifuge.\nImage 1: 8 views of the isolated part.\nImage 2: the same 8 views of the whole laboratory centrifuge, with the part highlighted in orange and the rest transparent.\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 20.0,
+    "tokens": {
+      "input": 1161,
+      "output": 1885,
+      "thinking": 1817,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795686640-y28cfGnT3cyw3smaLQ9w"
+    },
+    "created": "2026-11-26T09:51:00+00:00"
+  }
+}

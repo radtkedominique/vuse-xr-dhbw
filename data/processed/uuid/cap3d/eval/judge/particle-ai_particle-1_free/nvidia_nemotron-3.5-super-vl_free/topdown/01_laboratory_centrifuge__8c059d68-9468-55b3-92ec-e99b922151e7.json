@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__8c059d68-9468-55b3-92ec-e99b922151e7",
+  "key": "b637e6341206a345b426c14af04fe2e44b076bfc963fcc11d013b5b0d49b817b",
+  "judgement": {
+    "reason": "The generated name describes a standoff/spacer in a fan assembly, not the sample tube in the rotor assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795039-k9mu8vuVslyycEitHVEB",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1145,
+      "output": 254,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 7.15,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Sample_Tube_4\nPosition in tree: Rotor_Assembly\nKind: sub-assembly of 2 parts\nGenerated:\n  name: standoff\n  type: mechanical fastener / spacer\n  function: Mounting post or spacer for internal components, likely related to the fan assembly.\n  description: A vertical cylindrical standoff or spacer with a flanged top, likely one of multiple identical posts used within the fan sub-assembly to mount or separate components."
+  }
+}

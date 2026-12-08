@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__b322ad26-1ebf-51df-86e7-c74d84728b1b",
+  "key": "5084dbce7d840c225d35145953637ee5e50b657ee357c59f5f4dd01188e27ca4",
+  "judgement": {
+    "reason": "The generated name describes a corner cover, not the lid latch; it is a different part of the lid assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793281-KdDoQbnw6lnlVW3DX9JU",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1131,
+      "output": 254,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.75,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Lid_Latch\nPosition in tree: Lid_Assembly\nKind: single part\nGenerated:\n  name: Corner cover\n  type: cover\n  function: Protects or covers the corner of the centrifuge housing/lid\n  description: A small, rectangular block with rounded edges located at the corners of the centrifuge's top housing. Multiple identical instances likely exist (one at each corner)."
+  }
+}

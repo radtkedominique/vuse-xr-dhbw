@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__6b457431-0ff6-56b5-ba72-bc3e17232cb9",
+  "key": "5c893dd20136225867b80f7540845079111613db4397395bc794a5e6e2701fa6",
+  "judgement": {
+    "reason": "The generated name and description refer to a mounting standoff, not the sample tube cap; it is a different part.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795000-T3IFxSnQMizeC4XNPTRI",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1122,
+      "output": 255,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.5,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Cap_3\nPosition in tree: Rotor_Assembly/Sample_Tube_3\nKind: single part\nGenerated:\n  name: standoff\n  type: standoff\n  function: Mounting or spacing internal components\n  description: A short cylindrical standoff or mounting post used to space or secure internal components within the chassis."
+  }
+}

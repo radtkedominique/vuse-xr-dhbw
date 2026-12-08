@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__cf6ee2a5-73e8-5d76-afcc-14fc6b36e230",
+  "key": "63286b1bf82b569907ee7ced215bfa2d31a3059cdcfcdffa7aa37558dc0305ec",
+  "judgement": {
+    "reason": "The model named a lid sealing gasket, a different part from the LCD display on the control panel.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794459-NwXYcW1gZv4SHMKjPEmu",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1125,
+      "output": 127,
+      "reasoning": 67
+    },
+    "cost_usd": 0.0,
+    "seconds": 0.79,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): LCD_Display\nPosition in tree: Housing_Assembly/Control_Panel\nKind: single part\nGenerated:\n  name: Lid seal\n  type: Seal\n  function: Provides a seal between the lid and the rotor chamber housing when closed.\n  description: A long, thin strip located on the perimeter of the lid assembly, consistent with a sealing gasket."
+  }
+}

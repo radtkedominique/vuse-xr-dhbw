@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__6b696f6c-0e29-5ec9-b38c-6ec3e4819a15",
+  "key": "f8a89937714941e05c298d892818ed2d8b0782ebfc6a73ff5fff67b0f9c2f443",
+  "judgement": {
+    "reason": "The part is a rear cooling vent, but the generated name places it on the side panel, so it names a neighboring vent/location rather than the correct rear vent.",
+    "category": "neighbor_part",
+    "score": 1,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795002-jFaEZm407XZpLUzwc4LA",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1124,
+      "output": 266,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 3.41,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_7\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: side ventilation slot\n  type: enclosure_feature\n  function: Allows air circulation to cool internal components.\n  description: A vertical ventilation slot located on the side panel of the enclosure, likely one of several identical slots for airflow."
+  }
+}

@@ -1,0 +1,99 @@
+"""Tests für evaluate.py mit Fake-Captions und Fake-Judge-Cache in tmp_path."""
+import json
+
+import pytest
+
+from vuse_xr.cap3d import judge
+from vuse_xr.cap3d.eval_data import Caption, Part
+from vuse_xr.cap3d.evaluate import build_rows, call_cost, price_table, summarize
+
+PROMPT = judge.Prompt("v1", "system", "abc")
+JUDGE = "vendor/judge"
+
+
+def part(pid: str, node: str) -> Part:
+    return Part(part_id=pid, asset="99_test", asset_label="test", kind="mesh", node=node, names=(node,),
+                path="Base", rel_size=0.1, n_meshes=None)
+
+
+PARTS = {p.part_id: p for p in [part("99_test__a", "Knob"), part("99_test__b", "Lid"),
+                                 part("99_test__c", "Foot"), part("99_test__d", "Plate")]}
+
+
+def write_caption(root, model, variant, pid, name, tokens=None):
+    d = root / model / variant
+    d.mkdir(parents=True, exist_ok=True)
+    cap = {"name": name, "type": "t", "function": "f", "description": "d", "confidence": 0.9}
+    (d / f"{pid}.json").write_text(json.dumps({"part_id": pid, "caption": cap,
+                                               "meta": {"seconds": 2.0, "tokens": tokens or {}}}))
+    return Caption(model, variant, pid, cap, {})
+
+
+def write_judgement(jroot, c, score, category, stale=False):
+    key = judge.cache_key(judge.judge_input(PARTS[c.part_id], c.caption), PROMPT, JUDGE)
+    f = judge.cache_file(jroot, JUDGE, c)
+    f.parent.mkdir(parents=True, exist_ok=True)
+    f.write_text(json.dumps({"part_id": c.part_id, "key": "alt" if stale else key, "judgement": {
+        "reason": "r", "category": category, "score": score, "function_ok": True,
+        "hallucination": score == 0, "gt_unusable": False}}))
+
+
+@pytest.fixture
+def data(tmp_path):
+    caps, jroot = tmp_path / "captions", tmp_path / "judge"
+    tok = {"input": 1000, "output": 100, "cost": 0.002}
+    a = write_caption(caps, "m1", "base", "99_test__a", "knob", tok)       # ok, 2
+    b = write_caption(caps, "m1", "base", "99_test__b", "handle", tok)     # ok, 0
+    write_caption(caps, "m1", "base", "99_test__c", "  ", tok)             # empty
+    d = write_caption(caps, "m1", "base", "99_test__d", "plate", tok)      # Bewertung veraltet -> unjudged
+    write_judgement(jroot, a, 2, "correct")
+    write_judgement(jroot, b, 0, "other_part")
+    write_judgement(jroot, d, 2, "correct", stale=True)
+    return caps, jroot
+
+
+def test_statuses(data):
+    caps, jroot = data
+    rows = {r["part_id"]: r for r in build_rows(PARTS, caps, jroot, JUDGE, PROMPT, {})}
+    assert [rows[p]["status"] for p in sorted(rows)] == ["ok", "ok", "empty", "unjudged"]
+    assert rows["99_test__a"]["score"] == 2 and rows["99_test__c"]["category"] == "no_result"
+    assert rows["99_test__a"]["correct_names"] == "Knob" and rows["99_test__a"]["cost_usd"] == 0.002
+
+
+def test_missing_caption_is_failed(data):
+    caps, jroot = data
+    (caps / "m1" / "base" / "99_test__b.json").unlink()
+    rows = {r["part_id"]: r for r in build_rows(PARTS, caps, jroot, JUDGE, PROMPT, {})}
+    assert rows["99_test__b"]["status"] == "failed" and rows["99_test__b"]["score"] == 0
+
+
+def test_only_captioned_limits_expected_parts(data):
+    caps, jroot = data
+    extra = {**PARTS, "99_test__z": part("99_test__z", "Gear")}
+    assert len(build_rows(extra, caps, jroot, JUDGE, PROMPT, {})) == 5
+    assert len(build_rows(extra, caps, jroot, JUDGE, PROMPT, {}, only_captioned=True)) == 4
+
+
+def test_summary(data):
+    caps, jroot = data
+    s = summarize(build_rows(PARTS, caps, jroot, JUDGE, PROMPT, {}), {("m1", "base"): 0.001})[0]
+    # bewertet: a=2, b=0, c(empty)=0; d unjudged zählt nicht
+    assert (s["n"], s["ok"], s["empty"], s["unjudged"], s["failed"]) == (4, 2, 1, 1, 0)
+    assert s["mean_score"] == pytest.approx(2 / 3, abs=1e-3)
+    assert s["name_score_pct"] == pytest.approx(33.3, abs=0.1) and s["strict_pct"] == pytest.approx(33.3, abs=0.1)
+    assert s["hallucination_pct"] == 50.0 and s["cat_correct"] == 1 and s["cat_no_result"] == 1
+    assert s["cost_usd"] == pytest.approx(4 * 0.002 + 0.001)
+    assert s["usd_per_1000"] == pytest.approx(1000 * 0.009 / 4)
+
+
+def test_call_cost():
+    assert call_cost({"cost": 0.01, "input": 5}, [1, 1]) == 0.01
+    assert call_cost({"input": 1_000_000, "output": 500_000}, [0.2, 2.0]) == pytest.approx(1.2)
+    assert call_cost({"input": 1000, "output": 0, "thinking": 1000, "model_version": "gemini-3.6-flash"},
+                     [0, 10]) == pytest.approx(0.01)
+    assert call_cost({"input": 1000}, None) is None
+
+
+def test_price_table_maps_folder_names():
+    t = price_table({"M2": {"model": "qwen/qwen3-vl", "price": [1, 2]}, "M1": {"model": "qwen2.5vl:7b"}})
+    assert t["qwen_qwen3-vl"]["id"] == "M2" and t["qwen2.5vl_7b"]["id"] == "M1"

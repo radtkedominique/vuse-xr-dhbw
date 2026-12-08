@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__43d0b138-cb0e-56f9-8d49-d6cd44ac9707",
+  "key": "274994637811f213b3e302e37bb6041c2e5b8a29d5a8a9077e11e4906be179e2",
+  "judgement": {
+    "reason": "The part is a rear cooling vent, but the model names and describes a structural side wall bracket, a different part.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793195-DMAvSowQ5ziHePNGHpOD",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1159,
+      "output": 255,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.46,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_11\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Side wall bracket\n  type: structural bracket\n  function: Reinforces the interior side wall of the centrifuge housing or provides a mounting point.\n  description: A thin, vertical rectangular plate or rib attached to the interior side wall of the centrifuge housing. It appears to have a chamfered bottom corner. Given the symmetry of the housing, there is likely an identical part on the opposite side."
+  }
+}

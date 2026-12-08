@@ -1,0 +1,42 @@
+{
+  "part_id": "01_laboratory_centrifuge__20405acd-500c-5a5d-a1b3-111f7f8ab711",
+  "caption": {
+    "name": "handle",
+    "type": "part",
+    "function": "carrying",
+    "description": "A cylindrical bar located on the top edge of the unit, likely used for carrying the instrument.",
+    "confidence": 0.8
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "topdown",
+    "variant_cfg": {
+      "input_views": "part+highlight",
+      "asset_name": "predicted",
+      "parent_caption": true
+    },
+    "input_views": "part+highlight",
+    "group": null,
+    "structure": null,
+    "document": null,
+    "asset_caption": {
+      "name": "bench power supply",
+      "description": "A white benchtop electronic instrument with ventilation slots on the sides and rear, rubber feet, and a front control panel featuring a blue LCD screen and control buttons."
+    },
+    "parent_caption": null,
+    "prompt": "You see renders of one part of a 3D model of a bench power supply.\nImage 1: 8 views of the isolated part.\nImage 2: the same 8 views of the whole bench power supply, with the part highlighted in orange and the rest transparent.\n\nThe whole object was identified as: bench power supply. A white benchtop electronic instrument with ventilation slots on the sides and rear, rubber feet, and a front control panel featuring a blue LCD screen and control buttons.\nThese descriptions were generated automatically and may be wrong; use them as hints.\n\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 63.6,
+    "tokens": {
+      "input": 1222,
+      "output": 5423,
+      "thinking": 5370,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795624303-OPO6j5EywGhiLn6s5nFa"
+    },
+    "created": "2026-11-25T16:32:47+00:00"
+  }
+}

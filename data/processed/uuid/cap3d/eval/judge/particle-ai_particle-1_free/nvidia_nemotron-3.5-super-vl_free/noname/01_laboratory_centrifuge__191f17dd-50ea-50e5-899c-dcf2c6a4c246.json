@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__191f17dd-50ea-50e5-899c-dcf2c6a4c246",
+  "key": "5405c1b4e22c25a1ea523d00cc5eb61ad704230da2900de0be1bfb6b84644182",
+  "judgement": {
+    "reason": "The generated name 'housing screw' directly matches the correct part name Housing_Screw_1_Screw.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794535-D822ML7ehQpLBRKryGSd",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1126,
+      "output": 208,
+      "reasoning": 156
+    },
+    "cost_usd": 0.0,
+    "seconds": 7.09,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_Screw_1_Screw  (also: Housing_Screw_1)\nPosition in tree: Housing_Assembly/Housing_Screw_1\nKind: single part\nGenerated:\n  name: housing screw\n  type: fastener\n  function: secures base housing halves\n  description: Phillips flat head machine screw located at the corners/edges of the base enclosure"
+  }
+}

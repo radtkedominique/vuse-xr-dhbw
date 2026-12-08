@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__769a6423-5c65-5e29-9a39-58a409c12642",
+  "key": "b7be90c3ac072fcc1a81cfbbfbb6e10f86b04eedacdc8cc3495418b39397a2fc",
+  "judgement": {
+    "reason": "The generated name refers to a top cover, not the side housing panel; it is an adjacent part of the housing assembly.",
+    "category": "neighbor_part",
+    "score": 1,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793709-yErNfQDkQTpn19oaw0mV",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1117,
+      "output": 257,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.39,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_Side_-0.217\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: top cover\n  type: cover\n  function: covers the rotor chamber\n  description: A flat, rectangular panel that sits on top of the centrifuge housing to enclose the sample rotor area."
+  }
+}

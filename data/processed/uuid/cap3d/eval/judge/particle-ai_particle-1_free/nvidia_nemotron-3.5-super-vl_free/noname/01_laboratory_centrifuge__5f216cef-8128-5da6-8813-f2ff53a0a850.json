@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__5f216cef-8128-5da6-8813-f2ff53a0a850",
+  "key": "45230865c3c70a83dcb1e8ca104b1fe4784acdd64f72319a55064f010224a9ec",
+  "judgement": {
+    "reason": "The generated name 'shaft' refers to a different component, not the sample tube body in the rotor assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794610-StAC4avMXWtAV3jitxoX",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1122,
+      "output": 254,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.78,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Body_1\nPosition in tree: Rotor_Assembly/Sample_Tube_1\nKind: single part\nGenerated:\n  name: shaft\n  type: shaft\n  function: rotating axis\n  description: A central cylindrical rod within the assembly, likely serving as the rotational axis for an internal component like a fan or impeller."
+  }
+}

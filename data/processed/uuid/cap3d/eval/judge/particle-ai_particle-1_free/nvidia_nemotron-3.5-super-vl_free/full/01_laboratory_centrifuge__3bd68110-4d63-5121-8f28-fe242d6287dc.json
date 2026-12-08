@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__3bd68110-4d63-5121-8f28-fe242d6287dc",
+  "key": "4a6f0917e057094dcfa40352b000abfefc0aebee7e2cf9c52e1c12d1463de673",
+  "judgement": {
+    "reason": "The generated name refers to the overall housing/enclosure rather than specifically the housing base part.",
+    "category": "too_generic",
+    "score": 1,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793644-lGKoIr2PlAb4mxPuvmhq",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1125,
+      "output": 251,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.9,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_Base\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Housing\n  type: part\n  function: Main structural enclosure containing the centrifuge mechanism\n  description: The main white body of the centrifuge, highlighted in orange in Image 3. It contains the control panel, vents, and houses the internal components."
+  }
+}

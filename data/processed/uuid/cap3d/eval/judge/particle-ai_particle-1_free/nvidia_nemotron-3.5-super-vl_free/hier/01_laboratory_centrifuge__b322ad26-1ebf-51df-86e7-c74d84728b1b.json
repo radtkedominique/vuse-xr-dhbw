@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__b322ad26-1ebf-51df-86e7-c74d84728b1b",
+  "key": "6e17b6c0bdf55b4b0236442e169441602e0527f7973d2c6ef8508463981bccff",
+  "judgement": {
+    "reason": "The generated name refers to the lid/cover itself, not the lid latch, which is a neighboring enclosing part.",
+    "category": "neighbor_part",
+    "score": 1,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794085-QqLw5ZP0dbZTOQ3og2Jc",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1115,
+      "output": 248,
+      "reasoning": 192
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.9,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Lid_Latch\nPosition in tree: Lid_Assembly\nKind: single part\nGenerated:\n  name: top cover\n  type: cover\n  function: enclosure\n  description: A compact, block-shaped cover located on the top surface of the centrifuge assembly, likely protecting internal components or serving as a housing."
+  }
+}

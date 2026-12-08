@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__43d0b138-cb0e-56f9-8d49-d6cd44ac9707",
+  "key": "e361e8b723b5a065ab091b7a2370068e6c12f088ebeac525a4b68fa20c9c89de",
+  "judgement": {
+    "reason": "The generated name identifies a slat of the rear cooling vent, which matches the correct rear cooling vent part in the housing assembly.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793438-RFvzmHcoykWVRP6C7Yay",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "doc",
+    "tokens": {
+      "input": 1128,
+      "output": 256,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.23,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_11\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Vent slat\n  type: part\n  function: Component of the rear cooling vent, allowing airflow.\n  description: A thin, vertical rectangular slat. Likely one of multiple identical slats forming the rear cooling vent of the housing assembly."
+  }
+}

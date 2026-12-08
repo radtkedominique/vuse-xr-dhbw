@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__880c4ebf-35a9-52cf-afe7-a7be2780a099",
+  "key": "2e03e19fc2d0fd3b91b3fa1fe91cd0c15a64e0c4ce31b23c0afd92d4ce023c8a",
+  "judgement": {
+    "reason": "The generated name and description refer to an internal mounting standoff, not the cap of a sample tube in the rotor assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795032-IZiz53w9N30c7niYbMsl",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1130,
+      "output": 249,
+      "reasoning": 192
+    },
+    "cost_usd": 0.0,
+    "seconds": 8.56,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Cap_1\nPosition in tree: Rotor_Assembly/Sample_Tube_1\nKind: single part\nGenerated:\n  name: standoff\n  type: cylindrical post\n  function: Mounting or spacing component securing internal hardware.\n  description: A short cylindrical standoff or mounting post located on the top internal deck, likely spacing or securing a fan or PCB assembly."
+  }
+}

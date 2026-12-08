@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__f99c0832-5815-5d55-aee3-d9db20ef4201",
+  "key": "c0b9975a3269eb64f74775c27351f12b5a0cef979d38a81d1df546b0e6e1d702",
+  "judgement": {
+    "reason": "The model named the rotor's central hub, a different part from the sample tube body in Sample_Tube_7.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794497-7kGp2kO30pL58aj8P7kr",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1153,
+      "output": 167,
+      "reasoning": 104
+    },
+    "cost_usd": 0.0,
+    "seconds": 3.27,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Body_7\nPosition in tree: Rotor_Assembly/Sample_Tube_7\nKind: single part\nGenerated:\n  name: central hub\n  type: part\n  function: Serves as the central mounting point or spindle for the rotor assembly, around which the rotation occurs.\n  description: The part is the central vertical component of the rotor assembly, located in the middle of the rotor chamber. Based on the product data sheet, this corresponds to the central hub of the rotor."
+  }
+}

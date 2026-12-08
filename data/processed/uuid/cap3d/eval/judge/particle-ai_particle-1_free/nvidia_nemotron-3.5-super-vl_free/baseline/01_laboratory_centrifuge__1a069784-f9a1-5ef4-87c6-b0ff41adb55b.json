@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__1a069784-f9a1-5ef4-87c6-b0ff41adb55b",
+  "key": "a0964fdb7434c08c0a22ecf1530a7dba1d254410ddb95581dec3d6b8b8da00c5",
+  "judgement": {
+    "reason": "The generated name describes a cushioning disc at the rotor base, which plausibly matches the Rotor_Disc part rather than a neighboring component.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793163-iXvjlIJ6Ebnp2TY5iNNd",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1139,
+      "output": 259,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.68,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_Disc\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: Rotor Cushion\n  type: part\n  function: Vibration damping and tube protection at the bottom of the centrifuge bucket\n  description: A flat, circular disc-shaped pad located at the base of the rotor bucket. It likely serves as a cushion to hold test tubes securely and absorb shock during operation."
+  }
+}

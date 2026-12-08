@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__43d0b138-cb0e-56f9-8d49-d6cd44ac9707",
+  "key": "03007c410d635d587b0d6ce87bed8333a6ea826e313177cf8b745fd78ddafe4a",
+  "judgement": {
+    "reason": "The model names a structural stiffener/rib, not the rear cooling vent; it describes a different housing feature.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794584-mti0OMlAiSy0KNAQNa7b",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1121,
+      "output": 254,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.86,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_11\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: stiffener\n  type: structural rib\n  function: panel reinforcement\n  description: A thin vertical flat bar used to reinforce the enclosure panels. Multiple identical instances appear to exist on different faces (front and sides)."
+  }
+}

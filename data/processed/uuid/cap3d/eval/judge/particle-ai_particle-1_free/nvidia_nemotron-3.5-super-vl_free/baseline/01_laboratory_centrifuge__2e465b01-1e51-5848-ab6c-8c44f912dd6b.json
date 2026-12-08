@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__2e465b01-1e51-5848-ab6c-8c44f912dd6b",
+  "key": "39a1e5834b32a6525086248b23c2c8c48d54723faedf5308b5baa48229115c78",
+  "judgement": {
+    "reason": "The generated name refers to a lid/cover, while the correct part is a side panel of the housing assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793182-ZcAwE81gX4Mp9yMCvM05",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1123,
+      "output": 251,
+      "reasoning": 196
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.54,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_Side_0.217\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Lid\n  type: cover\n  function: covers the centrifuge chamber\n  description: A flat rectangular plate that serves as the main cover or lid for the centrifuge chamber, likely hinged or removable to allow sample loading."
+  }
+}

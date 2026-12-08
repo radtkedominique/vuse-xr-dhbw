@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__b322ad26-1ebf-51df-86e7-c74d84728b1b",
+  "key": "f1b69c7b839200a1277bc8c9df9f466f0424140ccd2b7e077eb84e4e505690c5",
+  "judgement": {
+    "reason": "The generated name 'Latch' is a direct synonym for the correct part 'Lid_Latch', and its function fits securing the lid.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794419-sdgoFTWrb9DDGGcCyuvq",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1098,
+      "output": 157,
+      "reasoning": 97
+    },
+    "cost_usd": 0.0,
+    "seconds": 3.58,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Lid_Latch\nPosition in tree: Lid_Assembly\nKind: single part\nGenerated:\n  name: Latch\n  type: Latch\n  function: Secures the lid assembly to the housing\n  description: Latch"
+  }
+}

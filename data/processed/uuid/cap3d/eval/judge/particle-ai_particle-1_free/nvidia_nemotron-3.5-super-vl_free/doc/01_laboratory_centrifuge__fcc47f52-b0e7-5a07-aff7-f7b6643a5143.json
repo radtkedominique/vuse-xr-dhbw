@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__fcc47f52-b0e7-5a07-aff7-f7b6643a5143",
+  "key": "b1f89b0700f3a329581c672ba7bb9ed7d9ca2f7cf2e1a04927c8d8c7d64ea6dc",
+  "judgement": {
+    "reason": "The correct part is a housing end, while the generated name describes a control panel fascia, a different front-panel component rather than the housing end.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793605-BJmkfYK8VVixfEK1ULBW",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "doc",
+    "tokens": {
+      "input": 1141,
+      "output": 261,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 3.19,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_End_-0.23\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Control panel fascia\n  type: part\n  function: Front faceplate housing the user interface elements such as the display and buttons.\n  description: A flat, rectangular panel located on the front of the centrifuge housing. It features a ribbed texture on its surface and serves as the mounting surface for the control interface."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__fcf9f2ef-059d-5244-bb14-4af07e0a73e0",
+  "key": "d3558a2b92b247b97bbceec0c348b128098f21cdfdc63c06829b4305d3679190",
+  "judgement": {
+    "reason": "The generated name refers to a rubber foot, while the correct part is a rear cooling vent on the housing.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795146-WvZo74Jr54LX0scnvoaY",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1100,
+      "output": 189,
+      "reasoning": 135
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.36,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_12\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: rubber foot\n  type: fastener\n  function: supports the enclosure and provides grip\n  description: rubber foot"
+  }
+}

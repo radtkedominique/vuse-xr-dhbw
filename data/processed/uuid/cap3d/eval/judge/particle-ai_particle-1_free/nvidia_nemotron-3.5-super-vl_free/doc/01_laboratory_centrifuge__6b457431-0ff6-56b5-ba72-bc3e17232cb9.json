@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__6b457431-0ff6-56b5-ba72-bc3e17232cb9",
+  "key": "e29d491b06bbc25d5723e4e6a38f86e2d846501fcd293416b83e40036c6fd071",
+  "judgement": {
+    "reason": "The model names a central rotor locking nut, a different part from the sample tube cap.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793498-vLMeN0n0mxA40lEXObmY",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "doc",
+    "tokens": {
+      "input": 1128,
+      "output": 136,
+      "reasoning": 79
+    },
+    "cost_usd": 0.0,
+    "seconds": 0.66,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Cap_3\nPosition in tree: Rotor_Assembly/Sample_Tube_3\nKind: single part\nGenerated:\n  name: locking nut\n  type: part\n  function: secures the rotor assembly to the central drive shaft\n  description: A small cylindrical component located at the center of the rotor assembly, used to fasten the rotor in place."
+  }
+}

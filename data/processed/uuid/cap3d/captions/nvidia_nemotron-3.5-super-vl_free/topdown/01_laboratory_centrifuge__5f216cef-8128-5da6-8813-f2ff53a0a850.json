@@ -1,0 +1,48 @@
+{
+  "part_id": "01_laboratory_centrifuge__5f216cef-8128-5da6-8813-f2ff53a0a850",
+  "caption": {
+    "confidence": 0.85,
+    "description": "A cylindrical vertical standoff or mounting post used to space and secure internal components like a PCB or fan within the chassis.",
+    "function": "Mounting or spacing component securing internal hardware.",
+    "name": "standoff",
+    "type": "Mounting or spacing component"
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "topdown",
+    "variant_cfg": {
+      "input_views": "part+highlight",
+      "asset_name": "predicted",
+      "parent_caption": true
+    },
+    "input_views": "part+highlight",
+    "group": "01_laboratory_centrifuge__cd9e8524-1aa5-5e13-afc1-d8c05b331885",
+    "structure": null,
+    "document": null,
+    "asset_caption": {
+      "name": "bench power supply",
+      "description": "A white benchtop electronic instrument with ventilation slots on the sides and rear, rubber feet, and a front control panel featuring a blue LCD screen and control buttons."
+    },
+    "parent_caption": {
+      "confidence": 0.85,
+      "description": "A cylindrical vertical post or standoff, likely part of the fan assembly, featuring a wider head/rim and a narrower shaft.",
+      "function": "Mounting or spacing component, likely securing a fan or internal PCB within the chassis.",
+      "name": "standoff",
+      "type": "fastener"
+    },
+    "prompt": "You see renders of one part of a 3D model of a bench power supply.\nImage 1: 8 views of the isolated part.\nImage 2: the same 8 views of the whole bench power supply, with the part highlighted in orange and the rest transparent.\n\nThe whole object was identified as: bench power supply. A white benchtop electronic instrument with ventilation slots on the sides and rear, rubber feet, and a front control panel featuring a blue LCD screen and control buttons.\nThis part belongs to a sub-assembly identified as: standoff (Mounting or spacing component, likely securing a fan or internal PCB within the chassis.). A cylindrical vertical post or standoff, likely part of the fan assembly, featuring a wider head/rim and a narrower shaft.\nThese descriptions were generated automatically and may be wrong; use them as hints.\n\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 12.1,
+    "tokens": {
+      "input": 1281,
+      "output": 1177,
+      "thinking": 1104,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795792678-Z6ZrobxLTnvxCaTNrYgi"
+    },
+    "created": "2026-11-27T15:18:10+00:00"
+  }
+}

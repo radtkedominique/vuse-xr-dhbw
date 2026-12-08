@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__b3ad185e-ac0f-5903-911b-9d78bf71c125",
+  "key": "41fc5e73acf47374d1a55751c7d989634efee6901e062ba2896f664cb921fbe4",
+  "judgement": {
+    "reason": "The generated name 'tube cap' directly matches the correct part Tube_Cap_2.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793764-zqKlVHbDrkzmitOyTrqZ",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1112,
+      "output": 120,
+      "reasoning": 71
+    },
+    "cost_usd": 0.0,
+    "seconds": 16.8,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Cap_2\nPosition in tree: Rotor_Assembly/Sample_Tube_2\nKind: single part\nGenerated:\n  name: tube cap\n  type: part\n  function: seals the centrifuge tube\n  description: dark blue cylindrical cap located on top of the sample tube"
+  }
+}

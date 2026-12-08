@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__f79ff17f-bf58-5034-a1eb-dab12484faf2",
+  "key": "0ec7d3737f2f4d9443d786f4d7e5494ad330c3db301ef7ce549eef7e72e0beea",
+  "judgement": {
+    "reason": "The generated name refers to a side panel of the housing, not the rear cooling vent.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794242-uBzoYrLVz1M6A69t4UAC",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1145,
+      "output": 249,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.69,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_19\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Side panel\n  type: part\n  function: Enclosure side cover\n  description: A thin, elongated vertical panel located on the side of the centrifuge housing, likely serving as a cover or structural stiffener. Given the structural facts indicating 20 identical parts, this is one of multiple similar panels or ribs in the assembly."
+  }
+}

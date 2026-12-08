@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__01684e36-5610-564a-bbdf-f7ce61d5cc7c",
+  "key": "f68cbed632d8ca65cd21f704592dfbc581f26d3ea9c75d9a263d6d618ffdb298",
+  "judgement": {
+    "reason": "The generated name 'Main Housing' clearly refers to the Housing_Assembly, the main outer casing of the centrifuge.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795625121-Dag3P9xbt06cZDxxLU5S",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1126,
+      "output": 166,
+      "reasoning": 111
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.84,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_Assembly\nPosition in tree: (top level)\nKind: sub-assembly of 39 parts\nGenerated:\n  name: Main Housing\n  type: enclosure\n  function: Protects internal components and provides structural support\n  description: The primary outer casing of the device, featuring ventilation slots, a control interface panel, mounting feet, and a top access opening."
+  }
+}

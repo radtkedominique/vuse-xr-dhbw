@@ -1,0 +1,38 @@
+{
+  "part_id": "01_laboratory_centrifuge__074917b0-8b85-5262-90c8-fcb929826289",
+  "caption": {
+    "name": "center post",
+    "type": "structural support",
+    "function": "vertical alignment and support within the housing",
+    "description": "A cylindrical post with a flared top flange, located centrally within the transparent assembly, likely serving as a mounting point or structural brace.",
+    "confidence": 0.85
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "noname",
+    "variant_cfg": {
+      "input_views": "part+highlight",
+      "asset_name": false
+    },
+    "input_views": "part+highlight",
+    "group": "01_laboratory_centrifuge__d3908de4-570a-5dd5-a281-99851c192fa6",
+    "structure": null,
+    "document": null,
+    "asset_caption": null,
+    "parent_caption": null,
+    "prompt": "You see renders of one part of a 3D model of an object.\nImage 1: 8 views of the isolated part.\nImage 2: the same 8 views of the whole object, with the part highlighted in orange and the rest transparent.\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 15.0,
+    "tokens": {
+      "input": 1159,
+      "output": 1538,
+      "thinking": 1469,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795685942-gzTK7x4dHwK52pIL0F9r"
+    },
+    "created": "2026-11-26T09:39:17+00:00"
+  }
+}

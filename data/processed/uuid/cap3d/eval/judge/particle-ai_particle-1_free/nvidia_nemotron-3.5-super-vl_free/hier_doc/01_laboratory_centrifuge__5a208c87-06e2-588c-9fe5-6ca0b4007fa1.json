@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__5a208c87-06e2-588c-9fe5-6ca0b4007fa1",
+  "key": "0e3c20ed5db17911c3ca8d8148a0d98587f761383ceb36b6f412e60e144c1465",
+  "judgement": {
+    "reason": "The generated name 'sample tube' directly matches the correct part Sample_Tube_6, with a fitting function and description.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794322-fuPLUzp8yaRUv2FYLFxS",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1158,
+      "output": 255,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 3.79,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Sample_Tube_6\nPosition in tree: Rotor_Assembly\nKind: sub-assembly of 2 parts\nGenerated:\n  name: sample tube\n  type: component\n  function: Holds liquid samples for centrifugation within the rotor assembly.\n  description: One of eight identical sample tubes located in the rotor assembly. It consists of a white cylindrical body and a dark blue cap, forming a sub-assembly of two meshes. It sits vertically in a tube socket within the centrifuge rotor to hold samples during separation."
+  }
+}

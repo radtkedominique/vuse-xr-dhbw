@@ -1,0 +1,38 @@
+{
+  "part_id": "01_laboratory_centrifuge__49e72537-d9bb-509b-8978-3bd155789f29",
+  "caption": {
+    "name": "stiffener",
+    "type": "structural",
+    "function": "structural support",
+    "description": "A thin vertical rectangular plate or bar located on the side/corner of the enclosure, likely used to reinforce the panel or frame.",
+    "confidence": 0.6
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "noname",
+    "variant_cfg": {
+      "input_views": "part+highlight",
+      "asset_name": false
+    },
+    "input_views": "part+highlight",
+    "group": "01_laboratory_centrifuge__01684e36-5610-564a-bbdf-f7ce61d5cc7c",
+    "structure": null,
+    "document": null,
+    "asset_caption": null,
+    "parent_caption": null,
+    "prompt": "You see renders of one part of a 3D model of an object.\nImage 1: 8 views of the isolated part.\nImage 2: the same 8 views of the whole object, with the part highlighted in orange and the rest transparent.\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 59.3,
+    "tokens": {
+      "input": 1159,
+      "output": 5464,
+      "thinking": 5399,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795688722-uYGOsiN3nqaRPcmRrqSz"
+    },
+    "created": "2026-11-26T10:26:21+00:00"
+  }
+}

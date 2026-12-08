@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__c27df6ae-dcc5-526f-912f-daad22c69a07",
+  "key": "036167c399ffdaa9854b7bd2497442b5fd675b7e13a50f6950c7172069cba889",
+  "judgement": {
+    "reason": "The generated name refers to a rubber foot on the instrument base, not the tube socket in the rotor assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795084-F7Elph3BK9EoNOrKrn4N",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1104,
+      "output": 253,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 7.22,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_TubeSocket_3\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: rubber foot\n  type: fastener\n  function: elevates and stabilizes the instrument, prevents slipping\n  description: rubber foot"
+  }
+}

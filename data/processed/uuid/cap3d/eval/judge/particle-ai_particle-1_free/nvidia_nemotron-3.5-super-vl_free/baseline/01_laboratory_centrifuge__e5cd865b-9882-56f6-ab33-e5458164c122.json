@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__e5cd865b-9882-56f6-ab33-e5458164c122",
+  "key": "50024353742fc01653022c8ed76ec0bca555b83f995c8d118cb2ceaba12a6af1",
+  "judgement": {
+    "reason": "A tube socket in the rotor is not a spacer; the generated name and function describe a different ring/washer part.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793333-EIlNGS8uGjRrIJm3Mg3B",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1119,
+      "output": 256,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.56,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_TubeSocket_7\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: spacer\n  type: spacer\n  function: maintains spacing or alignment between components\n  description: A ring-shaped part with a central hole, likely used as a spacer or washer within the centrifuge assembly."
+  }
+}

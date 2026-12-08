@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__e5cd865b-9882-56f6-ab33-e5458164c122",
+  "key": "cec2bded2586a5d1b2d6c77e81e988d673f558307f68458042b7d61cd2cecb15",
+  "judgement": {
+    "reason": "Tube adapter is a clear synonym for the rotor tube socket that holds a test tube in the rotor.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793815-vhiJX64WktOz4YbctPWS",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1134,
+      "output": 183,
+      "reasoning": 132
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.43,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_TubeSocket_7\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: Tube adapter\n  type: part\n  function: Holds or cushions test tubes within the rotor\n  description: A grey, ring-shaped component, likely a plastic or rubber insert used to secure centrifuge tubes within the rotor buckets. Multiple identical instances likely exist around the rotor."
+  }
+}

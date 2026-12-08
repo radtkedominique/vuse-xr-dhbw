@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__04321abf-6af8-5f59-9d32-e4927215182f",
+  "key": "6f5d1712f6f3b0dc9cb2d50af56da46f1530ca15e67fc0fb1d2ab27d29814070",
+  "judgement": {
+    "reason": "The generated name 'Foot' is a direct synonym for the correct part Rubber_Foot_4, and its support function fits.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794505-kWsE9fXYzvyTTdHgyvAk",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1126,
+      "output": 262,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 3.15,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rubber_Foot_4\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Foot\n  type: support\n  function: Elevates and stabilizes the enclosure base at the corner\n  description: A small cylindrical part located at the corner of the transparent enclosure's base, likely one of four identical feet used to level the device."
+  }
+}

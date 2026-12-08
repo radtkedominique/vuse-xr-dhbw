@@ -1,0 +1,38 @@
+{
+  "part_id": "01_laboratory_centrifuge__cf6ee2a5-73e8-5d76-afcc-14fc6b36e230",
+  "caption": {
+    "name": "stiffener",
+    "type": "structural reinforcement",
+    "function": "adds rigidity to the enclosure wall",
+    "description": "A flat, rectangular bar with rounded edges, likely one of several identical stiffeners attached to the vertical walls of the transparent housing.",
+    "confidence": 0.7
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "noname",
+    "variant_cfg": {
+      "input_views": "part+highlight",
+      "asset_name": false
+    },
+    "input_views": "part+highlight",
+    "group": "01_laboratory_centrifuge__50773d23-55b1-58f6-aa04-a49c7046a1d8",
+    "structure": null,
+    "document": null,
+    "asset_caption": null,
+    "parent_caption": null,
+    "prompt": "You see renders of one part of a 3D model of an object.\nImage 1: 8 views of the isolated part.\nImage 2: the same 8 views of the whole object, with the part highlighted in orange and the rest transparent.\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 57.7,
+    "tokens": {
+      "input": 1159,
+      "output": 5692,
+      "thinking": 5623,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795690406-leG7UEAH9JO68vaxx9A8"
+    },
+    "created": "2026-11-26T10:54:24+00:00"
+  }
+}

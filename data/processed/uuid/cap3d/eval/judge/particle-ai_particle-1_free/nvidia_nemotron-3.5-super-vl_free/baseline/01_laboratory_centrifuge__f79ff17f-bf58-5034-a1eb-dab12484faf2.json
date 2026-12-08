@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__f79ff17f-bf58-5034-a1eb-dab12484faf2",
+  "key": "4b6a687ea65ee46e34ac3fd8cefb097bf4011917b1498cef70c8b9bcab2a618d",
+  "judgement": {
+    "reason": "The generated name and description identify a latch/catch, while the correct part is a rear cooling vent; this is a different part and function.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793385-8jOKF4b5TOg6sd3hWnKy",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1133,
+      "output": 260,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.15,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_19\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Latch\n  type: latch\n  function: secures the lid or door of the centrifuge\n  description: A thin, flat vertical bar located on the side wall of the centrifuge base, likely acting as a strike plate or catch for the lid locking mechanism."
+  }
+}

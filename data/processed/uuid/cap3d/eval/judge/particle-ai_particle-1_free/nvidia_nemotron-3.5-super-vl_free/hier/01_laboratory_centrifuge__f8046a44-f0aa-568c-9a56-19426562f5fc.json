@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__f8046a44-f0aa-568c-9a56-19426562f5fc",
+  "key": "493124d29d4fe086a2c61514d7dfa9e4d35322113c5ab2a9239eb73bbd0ea828",
+  "judgement": {
+    "reason": "The generated name 'lid' refers to the enclosing lid assembly rather than the Lid_Seal part within it.",
+    "category": "neighbor_part",
+    "score": 1,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794244-fxcQJOLHtHc4vFoqpWit",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1113,
+      "output": 255,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.43,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Lid_Seal\nPosition in tree: Lid_Assembly\nKind: single part\nGenerated:\n  name: lid\n  type: cover\n  function: encloses the rotor chamber\n  description: A flat, ring-shaped cover that sits on top of the centrifuge housing to seal the sample area."
+  }
+}

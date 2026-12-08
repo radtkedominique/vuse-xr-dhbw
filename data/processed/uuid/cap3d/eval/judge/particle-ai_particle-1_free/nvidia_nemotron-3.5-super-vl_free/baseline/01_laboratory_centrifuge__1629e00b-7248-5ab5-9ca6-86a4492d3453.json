@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__1629e00b-7248-5ab5-9ca6-86a4492d3453",
+  "key": "e755bae34fe3612cadedc915dff5144e90d6629bccce9f21ede7c64eb8b572ee",
+  "judgement": {
+    "reason": "The part is a rear cooling vent, but the model named a side latch with a locking function, which is a different part.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793156-0AMtFA57EP4IVNCxvDx9",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1139,
+      "output": 257,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 79.35,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_2\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: side latch\n  type: part\n  function: locking mechanism for the centrifuge lid or chamber door\n  description: A thin, vertical flat bar located on the side of the centrifuge housing. It appears to be a latch or catch component, likely symmetric with a matching part on the opposite side."
+  }
+}

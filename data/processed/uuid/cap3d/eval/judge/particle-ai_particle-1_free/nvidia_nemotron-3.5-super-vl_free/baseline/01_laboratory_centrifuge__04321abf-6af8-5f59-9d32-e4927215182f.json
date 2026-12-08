@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__04321abf-6af8-5f59-9d32-e4927215182f",
+  "key": "900bd6ca6125b4ac82555931870437a6f369c809c5b537425e33a7e3c41bb63b",
+  "judgement": {
+    "reason": "The generated name 'foot' is a direct synonym for Rubber_Foot_4, and the function matches a rubber support foot.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793071-ugwdZh87H6EhwIp4UT1p",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1124,
+      "output": 171,
+      "reasoning": 114
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.13,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rubber_Foot_4\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: foot\n  type: component\n  function: supports the centrifuge base at the corners, providing stability and vibration damping\n  description: A short, black cylindrical foot located at the base corners. There are likely four identical feet in the assembly."
+  }
+}

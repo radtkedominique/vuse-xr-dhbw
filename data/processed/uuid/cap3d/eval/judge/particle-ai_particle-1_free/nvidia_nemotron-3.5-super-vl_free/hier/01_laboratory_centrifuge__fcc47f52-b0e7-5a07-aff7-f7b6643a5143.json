@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__fcc47f52-b0e7-5a07-aff7-f7b6643a5143",
+  "key": "5ee8600b400c9a70b9f2e37575623ff272207addf563e4ef52157d52b9126f38",
+  "judgement": {
+    "reason": "The generated name 'Cover' plausibly refers to the housing end panel, but it is more general and could denote a different cover on the centrifuge.",
+    "category": "too_generic",
+    "score": 1,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794262-EZpihOtwHrLedoXhEX2t",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1112,
+      "output": 264,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.5,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_End_-0.23\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Cover\n  type: part\n  function: Protective cover for the centrifuge chamber\n  description: A large flat panel covering the top or side of the centrifuge assembly."
+  }
+}

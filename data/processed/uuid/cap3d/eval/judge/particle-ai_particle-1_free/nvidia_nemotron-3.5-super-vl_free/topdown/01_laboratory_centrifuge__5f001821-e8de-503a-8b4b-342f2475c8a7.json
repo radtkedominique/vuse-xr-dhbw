@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__5f001821-e8de-503a-8b4b-342f2475c8a7",
+  "key": "5d5dc3484ce7565c5e8a11838ff99f8cf1563798a79a41f34b508e3a04376fa7",
+  "judgement": {
+    "reason": "A tube socket in the rotor is not a flat washer or fastener; the model named a different part and invented fastener hardware.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794967-QGG12Vc0cYmHQjUu39FC",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1128,
+      "output": 209,
+      "reasoning": 145
+    },
+    "cost_usd": 0.0,
+    "seconds": 7.22,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_TubeSocket_1\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: flat washer\n  type: fastener\n  function: Distributes load of a threaded fastener or acts as a spacer.\n  description: A flat, ring-shaped metal washer with a central hole, likely used as a fastener component or spacer within the assembly."
+  }
+}

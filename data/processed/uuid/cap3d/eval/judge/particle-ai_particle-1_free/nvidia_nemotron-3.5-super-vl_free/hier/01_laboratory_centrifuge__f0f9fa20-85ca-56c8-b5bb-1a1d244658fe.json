@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__f0f9fa20-85ca-56c8-b5bb-1a1d244658fe",
+  "key": "b39dc31de9a1a13c57306d9923399485f0f4f756610f1ac0db0ab28c458c2f2f",
+  "judgement": {
+    "reason": "The generated name refers to the rotor drive spindle, a different part from the sample tube body.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794219-gY4Qit8T8j94yISH71Of",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1102,
+      "output": 250,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.04,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Body_5\nPosition in tree: Rotor_Assembly/Sample_Tube_5\nKind: single part\nGenerated:\n  name: spindle\n  type: spindle\n  function: rotor drive shaft\n  description: central vertical cylindrical shaft"
+  }
+}

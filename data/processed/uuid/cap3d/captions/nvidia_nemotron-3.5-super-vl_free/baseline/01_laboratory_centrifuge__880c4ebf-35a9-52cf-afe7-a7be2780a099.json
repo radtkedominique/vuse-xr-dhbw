@@ -1,0 +1,38 @@
+{
+  "part_id": "01_laboratory_centrifuge__880c4ebf-35a9-52cf-afe7-a7be2780a099",
+  "caption": {
+    "name": "Rotor cap",
+    "type": "cover",
+    "function": "Protects the central spindle/rotor mounting point",
+    "description": "A short cylindrical cap located at the top center of the centrifuge assembly, covering the drive shaft or rotor hub.",
+    "confidence": 0.85
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "baseline",
+    "variant_cfg": {
+      "input_views": "part+highlight",
+      "asset_name": true
+    },
+    "input_views": "part+highlight",
+    "group": "01_laboratory_centrifuge__cd9e8524-1aa5-5e13-afc1-d8c05b331885",
+    "structure": null,
+    "document": null,
+    "asset_caption": null,
+    "parent_caption": null,
+    "prompt": "You see renders of one part of a 3D model of a laboratory centrifuge.\nImage 1: 8 views of the isolated part.\nImage 2: the same 8 views of the whole laboratory centrifuge, with the part highlighted in orange and the rest transparent.\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 13.0,
+    "tokens": {
+      "input": 1161,
+      "output": 1233,
+      "thinking": 1165,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795687140-pkhWe0OfzJjhiN7n9vN3"
+    },
+    "created": "2026-11-26T09:59:12+00:00"
+  }
+}

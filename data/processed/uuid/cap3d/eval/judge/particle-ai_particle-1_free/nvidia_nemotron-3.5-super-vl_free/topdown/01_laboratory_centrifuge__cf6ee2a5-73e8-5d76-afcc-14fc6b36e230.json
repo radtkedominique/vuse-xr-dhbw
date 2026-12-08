@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__cf6ee2a5-73e8-5d76-afcc-14fc6b36e230",
+  "key": "73858f81a8e24f932d2384bdf2a44f79e561087ff1d65693983a6bdef0509b19",
+  "judgement": {
+    "reason": "The part is an LCD display on the control panel, not a carrying handle; the model named a different part and even referenced a power supply.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795106-0V1qSVTfNlamuVONYRmw",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1127,
+      "output": 193,
+      "reasoning": 125
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.33,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): LCD_Display\nPosition in tree: Housing_Assembly/Control_Panel\nKind: single part\nGenerated:\n  name: handle\n  type: mechanical\n  function: Provides a grip for carrying or moving the bench power supply.\n  description: A long, rectangular bar-like component, likely a carrying handle, located on the top edge or front top edge of the enclosure."
+  }
+}

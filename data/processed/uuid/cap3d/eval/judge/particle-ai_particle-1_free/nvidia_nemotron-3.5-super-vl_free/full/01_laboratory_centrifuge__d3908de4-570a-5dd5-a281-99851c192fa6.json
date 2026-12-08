@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__d3908de4-570a-5dd5-a281-99851c192fa6",
+  "key": "ac9f93f4f773b211f44e79600a2200216e428398f2fdf10e1aaae5dc6d3ee8ba",
+  "judgement": {
+    "reason": "The generated name 'rotor' clearly refers to the Rotor_Assembly and its described function matches holding sample tubes during centrifugation.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793804-wHzaji4yqiuWtSlUauHu",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1124,
+      "output": 204,
+      "reasoning": 147
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.07,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_Assembly\nPosition in tree: (top level)\nKind: sub-assembly of 27 parts\nGenerated:\n  name: rotor\n  type: centrifuge rotor\n  function: holds sample tubes during centrifugation\n  description: A circular black base plate with multiple upright white tube holders topped with blue caps, designed to sit inside the centrifuge chamber."
+  }
+}

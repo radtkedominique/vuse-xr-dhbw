@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__64c0cf1d-b440-58c1-9dd2-d8ed45f0aa8a",
+  "key": "acf4fb25c14dd06aaa078c7ed2b821ba6486893fb6b8e7e6b98b22e7ee4bd7d2",
+  "judgement": {
+    "reason": "The generated name describes a central locking nut, not the eighth rotor tube socket; it is a different part of the rotor assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793477-yxNwISPtx2Om7IMPeII5",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "doc",
+    "tokens": {
+      "input": 1127,
+      "output": 257,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.69,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_TubeSocket_8\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: locking nut\n  type: part\n  function: secures the rotor assembly to the central drive shaft\n  description: A ring-shaped fastener located at the center of the rotor chamber, sitting atop the central hub to lock the rotor in place."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__03845ea5-6294-5fd6-af77-e37fd55377c3",
+  "key": "eedf3afc9293da5aaae727ad6788e84ff2789c19605917bba12c99e6aa9264b3",
+  "judgement": {
+    "reason": "The generated name identifies a foot/support, while the correct part is a rear cooling vent in the housing assembly; the function also wrongly references a bench power supply.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794822-ujtGi2H3p6uLtJnnGYBA",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1130,
+      "output": 264,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.61,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_5\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Foot\n  type: enclosure_component\n  function: Provides support and elevation for the bench power supply, protecting the enclosure surface and allowing airflow.\n  description: A thin vertical component located at the corners of the enclosure, likely serving as a foot or support."
+  }
+}

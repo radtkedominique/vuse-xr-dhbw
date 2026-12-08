@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__cd9e8524-1aa5-5e13-afc1-d8c05b331885",
+  "key": "0ea171fe36d68057cacc9c86669a1ca37c1b40c9a8b4ca5148335073efb6bddc",
+  "judgement": {
+    "reason": "The generated name 'centrifuge tube' is a clear synonym for the sample tube in the rotor assembly.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793316-GzCw6Q13Kt8IzOIBLHfA",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1133,
+      "output": 215,
+      "reasoning": 163
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.33,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Sample_Tube_1\nPosition in tree: Rotor_Assembly\nKind: sub-assembly of 2 parts\nGenerated:\n  name: centrifuge tube\n  type: component\n  function: Holds liquid samples during centrifugation\n  description: A cylindrical tube with a dark blue rim or cap, positioned vertically within the rotor chamber. It is one of potentially multiple identical sample holders in the assembly."
+  }
+}

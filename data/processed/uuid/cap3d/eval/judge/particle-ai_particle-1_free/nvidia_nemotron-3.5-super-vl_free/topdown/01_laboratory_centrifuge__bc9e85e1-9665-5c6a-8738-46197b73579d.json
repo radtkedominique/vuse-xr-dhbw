@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__bc9e85e1-9665-5c6a-8738-46197b73579d",
+  "key": "03869767203533fe6e6bf2509687a287193a4d93fc784d0df9468a9f0d83316c",
+  "judgement": {
+    "reason": "The generated name and description refer to a fan spacer in the cooling fan assembly, not the rotor tube socket in the rotor assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795073-FXEuyiOA4VFniQlngcgn",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1141,
+      "output": 257,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.94,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_TubeSocket_4\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: fan spacer\n  type: mechanical fastener/spacer\n  function: Spacing or mounting component for the internal cooling fan.\n  description: A thick, ring-shaped spacer or washer, likely made of plastic or metal, used within the fan assembly. It appears to be a mounting spacer located centrally on the top chassis."
+  }
+}

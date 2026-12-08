@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__b0b2b213-55af-5c4d-9dbc-4e75429143e1",
+  "key": "d2b395c1e717f7b77529151f072b22927816161f40312d088e9e0d1cad9e9808",
+  "judgement": {
+    "reason": "The central hub is the rotor's mounting hub, not the motor; the model named the adjacent drive motor and invented a fan/blower.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794705-kjTWIAiNAJm7U74Hlvb2",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1115,
+      "output": 225,
+      "reasoning": 158
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.61,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_CentralHub\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: motor\n  type: cylinder\n  function: central drive unit\n  description: A solid cylindrical component located in the center of the assembly, likely housing the motor for a fan or blower."
+  }
+}

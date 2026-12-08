@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__9cb9d545-5fdf-5995-af4b-a54c5c3a3dae",
+  "key": "0b809797bc898b04f82f36377fc0875aebc91030fd3d6eb48532f312e41b00cc",
+  "judgement": {
+    "reason": "The generated name refers to a mounting standoff, not the rear cooling vent, so it names a different part.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795054-4t1SgDeVemXN3y1ENoJC",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1099,
+      "output": 254,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 6.9,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_10\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: standoff\n  type: fastener\n  function: mounting post for internal components\n  description: standoff"
+  }
+}

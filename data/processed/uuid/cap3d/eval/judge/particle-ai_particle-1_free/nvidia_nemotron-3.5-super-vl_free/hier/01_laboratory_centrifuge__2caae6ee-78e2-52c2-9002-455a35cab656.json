@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__2caae6ee-78e2-52c2-9002-455a35cab656",
+  "key": "a5af5fe75840bb11c1d78df88f9904564fbc609e17e26e5d07dfc71515d0c493",
+  "judgement": {
+    "reason": "The generated name 'lid' clearly refers to the Lid_OuterShell, a more general synonym for the same part.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793898-kxvHqcY1jzQj3hppNftI",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1120,
+      "output": 192,
+      "reasoning": 136
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.33,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Lid_OuterShell\nPosition in tree: Lid_Assembly\nKind: single part\nGenerated:\n  name: lid\n  type: cover\n  function: encloses the centrifuge chamber\n  description: A flat, rectangular cover with rounded corners that sits on top of the centrifuge base, forming the closure for the sample chamber."
+  }
+}

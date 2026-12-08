@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__526cb6f1-9921-5507-b360-06163e258764",
+  "key": "107baa8f27e6925a4e3ff937a967321e9a0f188045652575ca72c5b198e05e0f",
+  "judgement": {
+    "reason": "The part is a rear cooling vent, but the model named a rubber foot, a different component of the housing.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794321-0AIRqjF50D6ruovRPXdT",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1187,
+      "output": 148,
+      "reasoning": 86
+    },
+    "cost_usd": 0.0,
+    "seconds": 6.76,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_1\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: rubber foot\n  type: housing component\n  function: Provides support and stability for the centrifuge base, likely damping vibrations during operation.\n  description: The part is a thin, elongated bar located at the base corners of the centrifuge housing, consistent with a foot used for stability and vibration damping. The document lists 'rubber feet' as a component of the housing assembly. Although the structural facts mention 20 identical parts (which is high for a standard 4-foot centrifuge), the visual location and document terminology strongly support this identification."
+  }
+}

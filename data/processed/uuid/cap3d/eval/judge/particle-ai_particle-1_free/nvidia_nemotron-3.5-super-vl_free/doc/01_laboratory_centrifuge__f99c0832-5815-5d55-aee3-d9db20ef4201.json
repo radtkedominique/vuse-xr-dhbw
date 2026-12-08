@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__f99c0832-5815-5d55-aee3-d9db20ef4201",
+  "key": "d6d409b7925c0f99592d846fc67970cf595e2508f208009cec708abbfd4d1b7a",
+  "judgement": {
+    "reason": "The generated name and function describe a socket in the rotor that holds a sample tube, not the body of the sample tube itself.",
+    "category": "neighbor_part",
+    "score": 1,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793603-8Vj3ASwAshBEABUajWeP",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "doc",
+    "tokens": {
+      "input": 1131,
+      "output": 258,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.53,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Body_7\nPosition in tree: Rotor_Assembly/Sample_Tube_7\nKind: single part\nGenerated:\n  name: tube socket\n  type: component\n  function: holds a sample tube in the rotor assembly\n  description: A vertical cylindrical socket located in the rotor assembly, designed to hold a sample tube. There are eight identical sockets around the central hub."
+  }
+}

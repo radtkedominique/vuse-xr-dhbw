@@ -1,0 +1,39 @@
+{
+  "part_id": "01_laboratory_centrifuge__f8046a44-f0aa-568c-9a56-19426562f5fc",
+  "caption": {
+    "name": "lid",
+    "type": "cover",
+    "function": "encloses the rotor chamber",
+    "description": "A flat, ring-shaped cover that sits on top of the centrifuge housing to seal the sample area.",
+    "confidence": 0.95
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "hier",
+    "variant_cfg": {
+      "input_views": "part+highlight",
+      "asset_name": true,
+      "hierarchy": true
+    },
+    "input_views": "part+highlight",
+    "group": "01_laboratory_centrifuge__483fe218-cae4-580f-8576-b6a1025f14ca",
+    "structure": "Structure facts from the CAD scene graph:\nLevel 2 of 3 in the assembly tree.\nParent sub-assembly contains 3 parts; no other part there has identical dimensions.\nSize: 79.8 % of the whole object, rank 2 of 3 among siblings. Shape: flat (25:25:1).",
+    "document": null,
+    "asset_caption": null,
+    "parent_caption": null,
+    "prompt": "You see renders of one part of a 3D model of a laboratory centrifuge.\nImage 1: 8 views of the isolated part.\nImage 2: the same 8 views of the whole laboratory centrifuge, with the part highlighted in orange and the rest transparent.\n\nStructure facts from the CAD scene graph:\nLevel 2 of 3 in the assembly tree.\nParent sub-assembly contains 3 parts; no other part there has identical dimensions.\nSize: 79.8 % of the whole object, rank 2 of 3 among siblings. Shape: flat (25:25:1).\nUse these structure facts as hints.\n\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 19.9,
+    "tokens": {
+      "input": 1238,
+      "output": 2002,
+      "thinking": 1943,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795702490-69rsDoznxmuC91tPIBDB"
+    },
+    "created": "2026-11-26T14:15:10+00:00"
+  }
+}

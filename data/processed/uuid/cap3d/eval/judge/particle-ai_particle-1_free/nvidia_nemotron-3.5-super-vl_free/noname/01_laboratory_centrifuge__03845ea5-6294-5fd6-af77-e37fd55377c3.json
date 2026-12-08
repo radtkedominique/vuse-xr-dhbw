@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__03845ea5-6294-5fd6-af77-e37fd55377c3",
+  "key": "4ac77e38d4cf7ade65bbfe79840290403fa4e313eedaeede9a0f84652ad79e11",
+  "judgement": {
+    "reason": "The generated name describes a corner bracket, not the rear cooling vent; it names a different part of the housing assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794504-mzloXpfn1zOZvgURW7vi",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1152,
+      "output": 255,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.41,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_5\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: corner bracket\n  type: bracket\n  function: structural reinforcement or corner protection\n  description: A thin, vertical rectangular plate located at the vertical corners of the enclosure assembly. It appears to be a flat bar, possibly chamfered at one end, used to reinforce or trim the corner joints of the box-like object. Multiple identical instances likely exist at other corners."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__9a23ff39-430f-5709-805e-fb97241dd733",
+  "key": "8262c45ace5463207e9bef04e40b9e7f6f4f7189d0c89de277235f37c2fe131b",
+  "judgement": {
+    "reason": "The model names a grommet/bushing for cable or mounting use, not the rotor tube socket; the function and description point to a different internal component.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795046-stOPcn385W3kxfdGP9SB",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1170,
+      "output": 263,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.81,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_TubeSocket_5\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: Grommet\n  type: mechanical_fastener_or_seal\n  function: Likely serves as a grommet for cable protection or a bushing/spacer for mounting internal components.\n  description: A grey, ring-shaped component, likely a rubber or plastic grommet or bushing. It appears to be a thick washer-like object with a central hole, possibly used for cable entry, vibration isolation, or as a spacer within the chassis."
+  }
+}

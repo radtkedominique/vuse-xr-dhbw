@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__37fdb9ce-8d48-5615-a085-86889c78c514",
+  "key": "15bf08bb6968a42356e970d2f624f2e84d967f2401e5712d2ec4baa697195019",
+  "judgement": {
+    "reason": "The generated name 'hinge pin' is a direct synonym for the correct part Lid_Hinge_Pin_0.145, and the function matches a lid hinge pin.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793433-ynmUs3sNAKP8UUbzHV0F",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "doc",
+    "tokens": {
+      "input": 1112,
+      "output": 164,
+      "reasoning": 98
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.1,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Lid_Hinge_Pin_0.145\nPosition in tree: (top level)\nKind: single part\nGenerated:\n  name: hinge pin\n  type: fastener\n  function: connects lid assembly to housing assembly allowing rotation\n  description: small cylindrical pin located at the edge of the lid assembly"
+  }
+}

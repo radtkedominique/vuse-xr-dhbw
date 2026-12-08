@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__f6c1112d-20c2-5a0b-8b53-f329a687b74e",
+  "key": "30f8f01e999e95c0964c89f08a69d3c98ba273645bf24608f3c1c0c91b36ea75",
+  "judgement": {
+    "reason": "The generated name 'centrifuge tube' clearly refers to the sample tube in the rotor assembly.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793379-UADgk1l6rO3TdSN1c8i5",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1122,
+      "output": 180,
+      "reasoning": 130
+    },
+    "cost_usd": 0.0,
+    "seconds": 0.81,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Sample_Tube_2\nPosition in tree: Rotor_Assembly\nKind: sub-assembly of 2 parts\nGenerated:\n  name: centrifuge tube\n  type: component\n  function: holds liquid samples during centrifugation\n  description: A cylindrical tube with a rimmed top, located vertically within the rotor slots of the centrifuge assembly."
+  }
+}

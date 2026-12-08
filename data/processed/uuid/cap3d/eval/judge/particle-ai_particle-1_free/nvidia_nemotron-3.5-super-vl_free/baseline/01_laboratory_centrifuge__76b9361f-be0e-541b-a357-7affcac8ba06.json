@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__76b9361f-be0e-541b-a357-7affcac8ba06",
+  "key": "da8e65c3372c343c36119c2bf216f976a313878b2618ac8a7e5dcd4622a608fe",
+  "judgement": {
+    "reason": "The model named a foot, a different part of the centrifuge, not the control button on the control panel.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793248-gmIQEifowHS8gsfngNHC",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1124,
+      "output": 261,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.35,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Control_Button_0\nPosition in tree: Housing_Assembly/Control_Panel\nKind: single part\nGenerated:\n  name: foot\n  type: part\n  function: supports the centrifuge base and provides stability/vibration damping\n  description: A short cylindrical foot located at the corners of the centrifuge base. There are likely four identical feet."
+  }
+}

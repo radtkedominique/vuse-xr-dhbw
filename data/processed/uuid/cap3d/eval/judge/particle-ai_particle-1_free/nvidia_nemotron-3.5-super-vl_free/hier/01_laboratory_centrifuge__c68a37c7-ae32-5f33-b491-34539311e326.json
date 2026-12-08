@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__c68a37c7-ae32-5f33-b491-34539311e326",
+  "key": "a88003caec34d4f4babd22ed7904d56ac4ee5fc26d29fb119cfcc7df64b43ff2",
+  "judgement": {
+    "reason": "The generated name and description refer to a structural stiffener/rib, not the rear cooling vent; this is a different part of the housing.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794149-yzLBVZHiVPfWoFg77XRm",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1117,
+      "output": 260,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 3.17,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_3\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: stiffener\n  type: structural rib\n  function: reinforces housing panel\n  description: elongated vertical bar located on the side wall of the centrifuge chamber, one of 20 identical reinforcing ribs"
+  }
+}

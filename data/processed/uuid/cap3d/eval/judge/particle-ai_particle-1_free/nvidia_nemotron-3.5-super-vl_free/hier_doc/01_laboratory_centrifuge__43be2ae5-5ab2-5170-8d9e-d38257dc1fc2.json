@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__43be2ae5-5ab2-5170-8d9e-d38257dc1fc2",
+  "key": "ff64c3d1fdf419b6931996fabf44a7685ff5b7b84ff39883c6ef1fbeb9d4a98b",
+  "judgement": {
+    "reason": "The generated name describes the rotor's central hub, not the body of sample tube 4.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794302-ip7TqGxovPzoRKP8Qcg7",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1127,
+      "output": 232,
+      "reasoning": 181
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.2,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Body_4\nPosition in tree: Rotor_Assembly/Sample_Tube_4\nKind: single part\nGenerated:\n  name: central hub\n  type: part\n  function: central mounting point for the rotor assembly\n  description: A compact cylindrical component located at the center of the rotor chamber, serving as the main hub for the centrifuge rotor."
+  }
+}

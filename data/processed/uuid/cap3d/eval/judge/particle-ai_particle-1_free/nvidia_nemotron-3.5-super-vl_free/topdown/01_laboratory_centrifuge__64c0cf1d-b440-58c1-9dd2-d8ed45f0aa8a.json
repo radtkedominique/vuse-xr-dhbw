@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__64c0cf1d-b440-58c1-9dd2-d8ed45f0aa8a",
+  "key": "e6e49e1fbacdd3eea0bbb225bd31c7dd66f42013df190c81f424364bdf63fc70",
+  "judgement": {
+    "reason": "The generated name describes a chassis rubber foot, not the rotor tube socket in the rotor assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794992-Ji81abAwlWrcvRa9GJ8C",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1130,
+      "output": 250,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.78,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_TubeSocket_8\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: rubber foot\n  type: fastener / hardware\n  function: Provides elevation, protection, and grip for the instrument on a surface.\n  description: A small, ring-shaped component located at the corners of the chassis, likely serving as a protective bumper or grip."
+  }
+}

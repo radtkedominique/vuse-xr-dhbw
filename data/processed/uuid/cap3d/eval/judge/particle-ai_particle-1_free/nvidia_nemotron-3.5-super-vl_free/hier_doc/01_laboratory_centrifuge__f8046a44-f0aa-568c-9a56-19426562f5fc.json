@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__f8046a44-f0aa-568c-9a56-19426562f5fc",
+  "key": "c3d89bf13808f54829f732280730b66b4d09a858d3fd0f9bb83703b2661876eb",
+  "judgement": {
+    "reason": "The generated name 'seal' clearly refers to the Lid_Seal in the lid assembly, and the function matches.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794496-PpXQ2eHtSqGy4S0ma0Wu",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1129,
+      "output": 187,
+      "reasoning": 131
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.23,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Lid_Seal\nPosition in tree: Lid_Assembly\nKind: single part\nGenerated:\n  name: seal\n  type: part\n  function: Provides a sealing surface between the lid and the rotor chamber to contain samples during operation.\n  description: A flat, ring-shaped seal or gasket located at the top opening of the centrifuge chamber, part of the lid assembly."
+  }
+}

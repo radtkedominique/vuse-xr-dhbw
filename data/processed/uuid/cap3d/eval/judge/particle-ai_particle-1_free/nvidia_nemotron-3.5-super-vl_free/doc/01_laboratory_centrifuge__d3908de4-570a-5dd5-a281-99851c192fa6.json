@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__d3908de4-570a-5dd5-a281-99851c192fa6",
+  "key": "a46d98a23dff4f093cc11bfd6d31212d1c8203146435a6b5d54bb3ef985766e1",
+  "judgement": {
+    "reason": "The generated name exactly matches the correct rotor assembly and its function fits the part.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793567-DOc3F0uos2mNRsja2KGQ",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "doc",
+    "tokens": {
+      "input": 1129,
+      "output": 137,
+      "reasoning": 90
+    },
+    "cost_usd": 0.0,
+    "seconds": 6.38,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_Assembly\nPosition in tree: (top level)\nKind: sub-assembly of 27 parts\nGenerated:\n  name: Rotor assembly\n  type: Rotor assembly\n  function: Holds eight sample tubes and rotates to separate samples by centrifugation\n  description: A circular black disc with eight upright white tube sockets topped with blue caps, located inside the rotor chamber."
+  }
+}

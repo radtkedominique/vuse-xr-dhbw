@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__fcf9f2ef-059d-5244-bb14-4af07e0a73e0",
+  "key": "5c1e89fb6d6473fbe9051e14e0041e32d252ad5915bbdac8d8ec293f70afe51d",
+  "judgement": {
+    "reason": "The generated name 'vent slat' clearly refers to the rear cooling vent part, matching the correct vent component.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793844-MC9EkjiWfYVSlw49rJKq",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1130,
+      "output": 253,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.8,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_12\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: vent slat\n  type: part\n  function: part of the ventilation grille allowing airflow\n  description: A single thin vertical slat from the vent grille assembly on the rear or side panel. There are multiple identical slats in the assembly."
+  }
+}

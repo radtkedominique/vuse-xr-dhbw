@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__880c4ebf-35a9-52cf-afe7-a7be2780a099",
+  "key": "fae8f8c58e268baa6ecda66fd54255fb40ca2a45c785d51f92cbb8996196e56d",
+  "judgement": {
+    "reason": "The generated name refers to a rotor nut at the rotor center, not the cap of sample tube 1.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794057-YvWr3wW9HWtV1PCW4prw",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1113,
+      "output": 253,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.48,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Cap_1\nPosition in tree: Rotor_Assembly/Sample_Tube_1\nKind: single part\nGenerated:\n  name: rotor nut\n  type: fastener\n  function: secures rotor to drive shaft\n  description: short cylindrical nut located at the center of the rotor assembly"
+  }
+}

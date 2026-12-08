@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__5f001821-e8de-503a-8b4b-342f2475c8a7",
+  "key": "fba065d818163e7db676d4248d50ee97a118d9f14c62b08c885f4697c5dd8d3f",
+  "judgement": {
+    "reason": "The generated name describes a spacer at the base of the chamber, not the rotor tube socket in the rotor assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793213-Qv4TinA6aGsUKMRbp77I",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1123,
+      "output": 254,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.57,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_TubeSocket_1\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: spacer\n  type: spacer\n  function: maintains spacing or alignment between components, likely under the rotor assembly\n  description: A ring-shaped mechanical part with a central hole, sitting at the base of the centrifuge chamber."
+  }
+}

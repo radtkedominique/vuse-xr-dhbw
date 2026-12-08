@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__2e465b01-1e51-5848-ab6c-8c44f912dd6b",
+  "key": "24f614e4a2aada29be15f78720880b78406a89d5360ccabbef82fc9ed5adc231",
+  "judgement": {
+    "reason": "The correct part is a side panel of the housing, but the generated name and description refer to the top lid, a different adjacent part.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793425-WKkITBMRIuAbYdt12YWR",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "doc",
+    "tokens": {
+      "input": 1145,
+      "output": 259,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.99,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_Side_0.217\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Lid\n  type: Lid assembly outer shell\n  function: Covers the rotor chamber and sample tubes during operation, opens on hinge pins.\n  description: A flat, rectangular panel forming the top cover of the centrifuge housing. It is highlighted in orange in the assembly views, sitting atop the main body and covering the rotor chamber area."
+  }
+}

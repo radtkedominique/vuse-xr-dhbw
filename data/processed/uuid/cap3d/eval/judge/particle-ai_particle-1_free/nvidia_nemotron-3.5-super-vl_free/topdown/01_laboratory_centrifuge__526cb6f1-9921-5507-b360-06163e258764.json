@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__526cb6f1-9921-5507-b360-06163e258764",
+  "key": "e1b58c87be242011bc4c1f65392bb80284e7005125ae1d558c5da87221467778",
+  "judgement": {
+    "reason": "The generated name refers to a side enclosure panel, not the rear cooling vent; it is an adjacent housing part.",
+    "category": "neighbor_part",
+    "score": 1,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794939-C39URIIFhvnNYsXpwIEl",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1139,
+      "output": 255,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 7.41,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_1\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: side panel\n  type: enclosure component\n  function: Forms the side wall of the instrument enclosure, likely featuring ventilation slots for cooling internal components.\n  description: A thin vertical side panel of the enclosure, likely one of a pair (left/right), forming the wall of the bench power supply casing."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__03845ea5-6294-5fd6-af77-e37fd55377c3",
+  "key": "1ee6fb200e987bc007db7b972a1ba84b15dbc707cb9a7094f796ef5255fe80c1",
+  "judgement": {
+    "reason": "The model named the sample tubes in the rotor, not the rear cooling vent on the housing.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793847-lr18VcEbTwZ2JfOKmr6f",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1112,
+      "output": 217,
+      "reasoning": 159
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.34,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_5\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Centrifuge tube\n  type: tube\n  function: Holds samples during centrifugation\n  description: One of 20 identical elongated tubes located vertically within the rotor chamber."
+  }
+}

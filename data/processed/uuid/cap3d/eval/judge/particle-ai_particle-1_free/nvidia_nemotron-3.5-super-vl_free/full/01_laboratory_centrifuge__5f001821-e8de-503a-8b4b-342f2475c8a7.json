@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__5f001821-e8de-503a-8b4b-342f2475c8a7",
+  "key": "21e2eba0e7b003fb9d4582dd0e1529dc79e1fd056854d6e60cb0607af15508f2",
+  "judgement": {
+    "reason": "Names a cushion at the base of the tube holders rather than the rotor tube socket itself; right region but wrong part/function.",
+    "category": "neighbor_part",
+    "score": 1,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793677-j1XsTKVhCUdLCXoCd4it",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1112,
+      "output": 258,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.76,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_TubeSocket_1\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: tube cushion\n  type: part\n  function: cushions test tubes in rotor\n  description: grey ring-shaped cushion located at the base of tube holders in the rotor assembly"
+  }
+}

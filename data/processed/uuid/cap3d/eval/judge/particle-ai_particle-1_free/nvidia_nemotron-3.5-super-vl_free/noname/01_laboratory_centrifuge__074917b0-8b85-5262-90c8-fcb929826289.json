@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__074917b0-8b85-5262-90c8-fcb929826289",
+  "key": "51241b23f43d8ffd6a927c8cf0fffe0ee811daa0a63b6955cde8db50c90c325e",
+  "judgement": {
+    "reason": "The generated name 'center post' refers to a central structural post, not the sample tube in the rotor assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794510-qNLPFLJJA6rgFwu8YmQX",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1130,
+      "output": 254,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.43,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Sample_Tube_8\nPosition in tree: Rotor_Assembly\nKind: sub-assembly of 2 parts\nGenerated:\n  name: center post\n  type: structural support\n  function: vertical alignment and support within the housing\n  description: A cylindrical post with a flared top flange, located centrally within the transparent assembly, likely serving as a mounting point or structural brace."
+  }
+}

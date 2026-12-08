@@ -1,0 +1,23 @@
+{
+  "asset": "01_laboratory_centrifuge",
+  "caption": {
+    "name": "bench power supply",
+    "description": "A white benchtop electronic instrument with ventilation slots on the sides and rear, rubber feet, and a front control panel featuring a blue LCD screen and control buttons."
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "prompt": "You see renders of a 3D model of a technical object.\nImage 1: 8 views of the whole object.\nIdentify what the object is as an engineer would name it. Answer only with JSON matching the schema.",
+    "seconds": 23.5,
+    "tokens": {
+      "input": 577,
+      "output": 1182,
+      "thinking": 1133,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795624247-SwuBwObE5Aw6buGgnhTl"
+    },
+    "created": "2026-11-25T16:31:10+00:00"
+  }
+}

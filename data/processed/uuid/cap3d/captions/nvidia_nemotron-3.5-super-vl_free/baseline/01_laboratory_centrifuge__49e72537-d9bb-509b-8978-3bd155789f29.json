@@ -1,0 +1,38 @@
+{
+  "part_id": "01_laboratory_centrifuge__49e72537-d9bb-509b-8978-3bd155789f29",
+  "caption": {
+    "name": "Stiffening rib",
+    "type": "housing",
+    "function": "structural reinforcement",
+    "description": "A thin vertical plate attached to the interior wall of the centrifuge chamber, likely one of several identical ribs providing structural support.",
+    "confidence": 0.6
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "baseline",
+    "variant_cfg": {
+      "input_views": "part+highlight",
+      "asset_name": true
+    },
+    "input_views": "part+highlight",
+    "group": "01_laboratory_centrifuge__01684e36-5610-564a-bbdf-f7ce61d5cc7c",
+    "structure": null,
+    "document": null,
+    "asset_caption": null,
+    "parent_caption": null,
+    "prompt": "You see renders of one part of a 3D model of a laboratory centrifuge.\nImage 1: 8 views of the isolated part.\nImage 2: the same 8 views of the whole laboratory centrifuge, with the part highlighted in orange and the rest transparent.\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 51.8,
+    "tokens": {
+      "input": 1161,
+      "output": 6115,
+      "thinking": 6050,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795686440-ITb9wba5A3YFDc6rBwtk"
+    },
+    "created": "2026-11-26T09:48:12+00:00"
+  }
+}

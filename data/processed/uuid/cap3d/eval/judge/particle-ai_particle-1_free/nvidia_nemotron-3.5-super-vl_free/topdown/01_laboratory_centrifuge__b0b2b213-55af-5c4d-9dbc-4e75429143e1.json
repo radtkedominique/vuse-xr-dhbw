@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__b0b2b213-55af-5c4d-9dbc-4e75429143e1",
+  "key": "b2337b99ef53688d2c058eb091bd1c61c84def62d93f3062bf9aa32069377887",
+  "judgement": {
+    "reason": "The rotor central hub is not a cooling fan; the model named a different component.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795056-JKmetCQcv9XS060YrIRn",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1097,
+      "output": 248,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.04,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_CentralHub\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: fan\n  type: fan\n  function: Cooling or ventilation for internal electronics.\n  description: cooling fan"
+  }
+}

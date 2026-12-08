@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__f72b6248-3f97-56be-afa5-347b80f46083",
+  "key": "914033a50c401ae38a109e265615c7cac2f5e0fff9126d34bc5e164927af4656",
+  "judgement": {
+    "reason": "The model describes a chassis rubber foot, not the tube socket in the rotor assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795138-ZddseAEKN57MQG5rCtI5",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1177,
+      "output": 250,
+      "reasoning": 194
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.66,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_TubeSocket_6\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: rubber foot\n  type: fastener\n  function: Support and vibration isolation\n  description: A grey, ring-shaped component resembling a rubber foot or bumper. Based on the highlight in the assembly views, it appears to be located at the corners of the chassis, consistent with the 'rubber feet' mentioned in the object description. It likely provides support, elevation, and vibration isolation. The automatic hint suggesting a 'fan' component is likely incorrect given the visual shape and typical power supply construction."
+  }
+}

@@ -37,6 +37,7 @@ import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import dataclass
+from http.client import HTTPException
 from pathlib import Path
 
 from ..log import add_log_args, setup_logging
@@ -209,7 +210,8 @@ def call_openrouter(system: str, user: str, model: str, jc: dict) -> dict:
             if e.code not in RETRY_STATUS or attempt == retries:
                 raise RuntimeError(f"HTTP {e.code}: {detail}") from e
             reason = f"HTTP {e.code}"
-        except (TimeoutError, urllib.error.URLError) as e:
+        except (TimeoutError, urllib.error.URLError, ConnectionError, HTTPException) as e:
+            # ConnectionError/HTTPException: Verbindung ohne Antwort geschlossen (RemoteDisconnected) o. ä.
             if attempt == retries:
                 raise RuntimeError(f"keine Antwort: {e}") from e
             reason = type(e).__name__

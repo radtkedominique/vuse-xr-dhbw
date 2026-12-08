@@ -1,0 +1,38 @@
+{
+  "part_id": "01_laboratory_centrifuge__d3908de4-570a-5dd5-a281-99851c192fa6",
+  "caption": {
+    "name": "rotor",
+    "type": "centrifuge rotor",
+    "function": "holds sample tubes during centrifugation",
+    "description": "A circular black base plate with multiple upright white tube holders topped with blue caps, designed to sit inside the centrifuge chamber.",
+    "confidence": 0.95
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "full",
+    "variant_cfg": {
+      "input_views": "asset+part+highlight+group",
+      "asset_name": true
+    },
+    "input_views": "asset+part+highlight+group",
+    "group": null,
+    "structure": null,
+    "document": null,
+    "asset_caption": null,
+    "parent_caption": null,
+    "prompt": "You see renders of one part of a 3D model of a laboratory centrifuge.\nImage 1: 8 views of the whole laboratory centrifuge.\nImage 2: 8 views of the isolated part.\nImage 3: the same 8 views of the whole laboratory centrifuge, with the part highlighted in orange and the rest transparent.\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 16.9,
+    "tokens": {
+      "input": 1693,
+      "output": 1498,
+      "thinking": 1432,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795696309-mEAZ1MI52nOAiNdRTDTD"
+    },
+    "created": "2026-11-26T12:32:06+00:00"
+  }
+}

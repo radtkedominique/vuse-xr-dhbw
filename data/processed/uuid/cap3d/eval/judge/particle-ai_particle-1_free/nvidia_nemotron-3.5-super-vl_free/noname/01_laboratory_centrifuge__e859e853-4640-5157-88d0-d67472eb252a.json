@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__e859e853-4640-5157-88d0-d67472eb252a",
+  "key": "7b960829e99a1a804b506e778abda1d948d94f9bfd37725cb0c8f31d0665d596",
+  "judgement": {
+    "reason": "The generated name describes a side-panel trim strip, not the rear cooling vent in the housing assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794786-9sMqb0VqC4cnjyGE1Rvc",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1146,
+      "output": 252,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 7.71,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_4\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: side strip\n  type: part\n  function: structural reinforcement or trim on the side panel\n  description: A thin, vertical rectangular plate or strip located on the side wall of the enclosure. Given its appearance on both left and right sides in different views, there are likely multiple identical parts (e.g., left and right side strips)."
+  }
+}

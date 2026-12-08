@@ -1,0 +1,38 @@
+{
+  "part_id": "01_laboratory_centrifuge__385a3bc6-5fdb-59b4-bc29-0388323bd336",
+  "caption": {
+    "name": "hex nut",
+    "type": "fastener",
+    "function": "secures fan impeller to motor shaft",
+    "description": "A hexagonal block-shaped fastener located at the top center of the assembly, likely threading onto the central motor shaft to hold the fan components in place.",
+    "confidence": 0.9
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "noname",
+    "variant_cfg": {
+      "input_views": "part+highlight",
+      "asset_name": false
+    },
+    "input_views": "part+highlight",
+    "group": "01_laboratory_centrifuge__d3908de4-570a-5dd5-a281-99851c192fa6",
+    "structure": null,
+    "document": null,
+    "asset_caption": null,
+    "parent_caption": null,
+    "prompt": "You see renders of one part of a 3D model of an object.\nImage 1: 8 views of the isolated part.\nImage 2: the same 8 views of the whole object, with the part highlighted in orange and the rest transparent.\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 12.3,
+    "tokens": {
+      "input": 1159,
+      "output": 1240,
+      "thinking": 1168,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795688515-FyZDTOLaLl4EV1tPLGsF"
+    },
+    "created": "2026-11-26T10:22:07+00:00"
+  }
+}

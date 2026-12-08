@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__f0f9fa20-85ca-56c8-b5bb-1a1d244658fe",
+  "key": "9753c3e4296bbcae659a9418f7ac84ede21c7165e1799ecfa7e8772c821c39f1",
+  "judgement": {
+    "reason": "The generated name refers to a central rotating shaft, not the body of sample tube 5.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794790-uq0EJ442v6nw4mCq3x7x",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1120,
+      "output": 245,
+      "reasoning": 194
+    },
+    "cost_usd": 0.0,
+    "seconds": 3.34,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Body_5\nPosition in tree: Rotor_Assembly/Sample_Tube_5\nKind: single part\nGenerated:\n  name: shaft\n  type: cylinder\n  function: rotating axis or central support\n  description: A vertical cylindrical component located centrally within the assembly, likely serving as a rotational axis or structural post."
+  }
+}

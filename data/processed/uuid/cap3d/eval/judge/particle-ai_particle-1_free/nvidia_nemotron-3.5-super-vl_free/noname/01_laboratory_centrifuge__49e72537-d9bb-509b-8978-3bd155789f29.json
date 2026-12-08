@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__49e72537-d9bb-509b-8978-3bd155789f29",
+  "key": "63e7c2024bcb67a02904ef227f9b964c77100ac4e22330934174487b58545312",
+  "judgement": {
+    "reason": "The generated name describes a structural stiffener, not the rear cooling vent; it names a different housing part.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794591-qMzKIs9QZRPXp1VD0qsc",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1121,
+      "output": 253,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.69,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_9\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: stiffener\n  type: structural\n  function: structural support\n  description: A thin vertical rectangular plate or bar located on the side/corner of the enclosure, likely used to reinforce the panel or frame."
+  }
+}

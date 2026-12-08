@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__47b0b6fe-2c44-50b7-ba8f-06c92c3a3e9e",
+  "key": "07b849323f112675e2610bcec6a6285bf978c1313cb4c2694c003ef2c48b0727",
+  "judgement": {
+    "reason": "The generated name describes a rotor receptacle that holds a sample tube, not the sample tube body itself.",
+    "category": "neighbor_part",
+    "score": 1,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794309-TpK6UAnkHqnyKzT2VZ3P",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1120,
+      "output": 252,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 6.92,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Body_3\nPosition in tree: Rotor_Assembly/Sample_Tube_3\nKind: single part\nGenerated:\n  name: tube socket\n  type: component\n  function: Holds a sample tube during centrifugation.\n  description: One of the vertical receptacles in the rotor assembly designed to hold a sample tube."
+  }
+}

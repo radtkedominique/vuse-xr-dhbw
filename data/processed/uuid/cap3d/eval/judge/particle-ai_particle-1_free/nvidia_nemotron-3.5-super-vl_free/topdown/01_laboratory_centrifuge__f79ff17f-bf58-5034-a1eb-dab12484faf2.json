@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__f79ff17f-bf58-5034-a1eb-dab12484faf2",
+  "key": "a5c0b6566d95618d095d07829faa65fa73851f4c10bca518cf9e024a61d85e25",
+  "judgement": {
+    "reason": "The part is a rear cooling vent; the model named a side carrying handle, a different (and likely nonexistent) part, and even referenced a bench power supply.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795139-pqOmpfkA0c4iBEVQrj33",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1145,
+      "output": 172,
+      "reasoning": 99
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.15,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_19\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: side handle\n  type: enclosure component\n  function: Provides a grip for carrying or moving the bench power supply.\n  description: A thin vertical bar located on the side of the enclosure, likely a carrying handle or grip. Given its appearance on opposite sides in different views, it is likely one of a pair of identical side handles."
+  }
+}

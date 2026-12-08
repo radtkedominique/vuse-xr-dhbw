@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__5e9c7230-1457-511d-9e22-968a1110a9af",
+  "key": "591e174ba36c145751239f12cc09cb579cc8eff1dc3a603494b3030940c4a0d4",
+  "judgement": {
+    "reason": "The generated name describes a corner trim, not the rear cooling vent; it names a different housing component.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794954-9CUZ7MEGnNsOtioabngd",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1138,
+      "output": 252,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 7.06,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_14\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: corner trim\n  type: enclosure component\n  function: Protects the corners of the enclosure and provides a finished edge.\n  description: A thin vertical strip located at the corners of the enclosure, likely serving as a protective trim or edge guard. There appear to be multiple identical parts at each corner."
+  }
+}

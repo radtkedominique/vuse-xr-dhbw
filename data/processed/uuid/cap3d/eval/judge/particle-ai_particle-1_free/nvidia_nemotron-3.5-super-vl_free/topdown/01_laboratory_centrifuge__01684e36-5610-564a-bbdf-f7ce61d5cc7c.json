@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__01684e36-5610-564a-bbdf-f7ce61d5cc7c",
+  "key": "6f6265797d95707180f1acff7a824fce600f1a22cf8b78384b505e221f85feaf",
+  "judgement": {
+    "reason": "The generated name 'enclosure' is a clear synonym for the housing assembly, though the description incorrectly refers to a bench power supply.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795625127-gpj4FCkx0y68Gfh0STQK",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1122,
+      "output": 257,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 3.18,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_Assembly\nPosition in tree: (top level)\nKind: sub-assembly of 39 parts\nGenerated:\n  name: enclosure\n  type: part\n  function: houses internal components\n  description: The main outer casing of the bench power supply, featuring ventilation slots, rubber feet, and a front panel area for the display and controls."
+  }
+}

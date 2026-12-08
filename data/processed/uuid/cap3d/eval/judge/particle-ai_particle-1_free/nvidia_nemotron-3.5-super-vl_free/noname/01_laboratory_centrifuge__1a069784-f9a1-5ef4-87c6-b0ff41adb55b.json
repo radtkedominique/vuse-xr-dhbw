@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__1a069784-f9a1-5ef4-87c6-b0ff41adb55b",
+  "key": "134d53521b1e6e735aa0c83e643718ed995dc1bfea5f760e944f31d8dd74a01e",
+  "judgement": {
+    "reason": "The generated name refers to a structural base plate inside the housing, not the rotor disc in the rotor assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794537-1B6h9zzimgcJYwezehfF",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1106,
+      "output": 253,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.58,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_Disc\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: base plate\n  type: plate\n  function: structural base\n  description: A flat, circular disk serving as the bottom component inside a housing assembly."
+  }
+}

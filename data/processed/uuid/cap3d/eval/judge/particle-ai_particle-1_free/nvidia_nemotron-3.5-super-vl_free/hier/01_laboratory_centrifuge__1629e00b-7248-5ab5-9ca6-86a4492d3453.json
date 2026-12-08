@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__1629e00b-7248-5ab5-9ca6-86a4492d3453",
+  "key": "5f16bfb1bc417b88834e45a2cf399f2377fb5a0872737484989e196098f636a3",
+  "judgement": {
+    "reason": "The generated name describes a structural side strut, not the rear cooling vent; it names a different part of the housing assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793875-jiuHr3jGotE6FywFNyiD",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1138,
+      "output": 257,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.84,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_2\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: side support strut\n  type: structural bar\n  function: housing reinforcement or guide\n  description: An elongated vertical bar located on the side of the centrifuge housing, likely serving as a structural stiffener or support. It is one of 20 identical parts in the parent sub-assembly."
+  }
+}

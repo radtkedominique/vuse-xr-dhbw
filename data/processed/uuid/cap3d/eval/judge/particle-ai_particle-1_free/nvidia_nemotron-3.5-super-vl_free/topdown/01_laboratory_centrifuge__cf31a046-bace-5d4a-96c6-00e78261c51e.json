@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__cf31a046-bace-5d4a-96c6-00e78261c51e",
+  "key": "db7c777e8d098cfc996e82469d3718b56cb4821c2b2d59ba629d7cdf22c1e39c",
+  "judgement": {
+    "reason": "The generated name refers to a handle, which is a different part from the control fascia on the control panel.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795105-JpAtdCoxvDQnEcCcJoZ3",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1095,
+      "output": 233,
+      "reasoning": 179
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.35,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Control_Fascia\nPosition in tree: Housing_Assembly/Control_Panel\nKind: single part\nGenerated:\n  name: Handle\n  type: mechanical\n  function: gripping or carrying\n  description: Handle"
+  }
+}

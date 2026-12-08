@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__cdd68e25-cf67-55c0-98b4-f7591629dc5d",
+  "key": "b402e46eabe30ca4476600c384c588da4fa68e775ff038084121302bb0c42e41",
+  "judgement": {
+    "reason": "The part is a control button on the control panel, not a rubber foot at the base.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794456-h8ousLrvzeT90Pnp1LHf",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1140,
+      "output": 250,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 8.37,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Control_Button_1\nPosition in tree: Housing_Assembly/Control_Panel\nKind: single part\nGenerated:\n  name: rubber foot\n  type: part\n  function: Supports the centrifuge and provides stability/vibration damping.\n  description: A small, compact cylindrical part located at the corners of the base, consistent with a foot or bumper. The document lists 'rubber feet' as a component of the housing assembly."
+  }
+}

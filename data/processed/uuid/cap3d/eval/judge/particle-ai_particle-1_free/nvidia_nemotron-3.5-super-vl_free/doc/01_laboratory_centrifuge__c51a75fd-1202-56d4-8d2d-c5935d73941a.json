@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__c51a75fd-1202-56d4-8d2d-c5935d73941a",
+  "key": "3a04cce61cbe7ce527194dad160c2ef3dce652742399ec9fdb76cf021bfb4a19",
+  "judgement": {
+    "reason": "The generated name 'rubber foot' directly matches the correct part Rubber_Foot_2, and the function and description fit a centrifuge support foot.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793544-DpLzxruiSfvzcUscUMr8",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "doc",
+    "tokens": {
+      "input": 1114,
+      "output": 141,
+      "reasoning": 79
+    },
+    "cost_usd": 0.0,
+    "seconds": 6.21,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rubber_Foot_2\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: rubber foot\n  type: housing assembly component\n  function: supports and stabilizes the centrifuge base, protects surfaces\n  description: small cylindrical foot located at the bottom corners of the housing base"
+  }
+}

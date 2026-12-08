@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__20405acd-500c-5a5d-a1b3-111f7f8ab711",
+  "key": "4716d0b12aec002f4d9f212bc2efc8cb80fa6e1814bea05177ed2e6c4e7057da",
+  "judgement": {
+    "reason": "It identifies a pin, but only by shape and not as the lid hinge pin, so it is too coarse to distinguish the correct part.",
+    "category": "too_generic",
+    "score": 1,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794538-WG16FKuXk4gjvFEdjdGj",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1127,
+      "output": 261,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.86,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Lid_Hinge_Pin_-0.145\nPosition in tree: (top level)\nKind: single part\nGenerated:\n  name: Cylindrical pin\n  type: fastener\n  function: alignment or attachment\n  description: A small, straight cylindrical rod located on the top rim of the assembly, likely serving as a locating pin, latch pin, or small handle."
+  }
+}

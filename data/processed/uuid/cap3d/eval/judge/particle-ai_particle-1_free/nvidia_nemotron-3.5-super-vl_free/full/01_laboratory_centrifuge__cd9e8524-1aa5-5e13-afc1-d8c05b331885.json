@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__cd9e8524-1aa5-5e13-afc1-d8c05b331885",
+  "key": "ba2ee70b82724605575015b75f8109991d14a80a09cd9a6cedf78f033271beb7",
+  "judgement": {
+    "reason": "The generated name describes a holder that holds a sample tube, not the sample tube itself.",
+    "category": "neighbor_part",
+    "score": 1,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793792-sG1MBMGmQ5y53FSnInRX",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1132,
+      "output": 250,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.55,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Sample_Tube_1\nPosition in tree: Rotor_Assembly\nKind: sub-assembly of 2 parts\nGenerated:\n  name: tube holder\n  type: component\n  function: holds test tubes in the rotor\n  description: A cylindrical component with a flared top rim, designed to hold a test tube. It is one of multiple identical holders arranged around the central rotor base."
+  }
+}

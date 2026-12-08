@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__76b9361f-be0e-541b-a357-7affcac8ba06",
+  "key": "01100aecd270eeb9a5cbf3cfc617fec17938f838cea0956ed460c72f353a0fbb",
+  "judgement": {
+    "reason": "The generated name 'knob' refers to a different type of control than the correct control button, though it is on the same control panel.",
+    "category": "neighbor_part",
+    "score": 1,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795020-75Eu5AFxjxpWW1T9uSM6",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1120,
+      "output": 261,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 7.13,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Control_Button_0\nPosition in tree: Housing_Assembly/Control_Panel\nKind: single part\nGenerated:\n  name: knob\n  type: control knob\n  function: User input control for the power supply parameters.\n  description: A cylindrical control knob located on the front panel, likely used for adjusting voltage or current settings."
+  }
+}

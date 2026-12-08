@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__ba8d7587-ba47-5751-91a5-5a9b2c13a7b8",
+  "key": "19bbea836700322a7a1605b87dacb20a87a8d43125a256554cd926db692a38f9",
+  "judgement": {
+    "reason": "The generated name describes a housing cover panel, which matches the housing end cover part in the housing assembly.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794104-xKFQpet3sP5ld8pOVyu4",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1142,
+      "output": 251,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 7.78,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_End_0.23\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: side cover\n  type: housing_component\n  function: protective_enclosure\n  description: A flat, rectangular panel with ventilation ribs, located on the side of the centrifuge housing. It is one of two identical parts, likely forming a pair of side covers for the left and right flanks of the machine base."
+  }
+}

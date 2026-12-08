@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__b47d75fd-0320-5b0f-aa04-c10b1fd2a081",
+  "key": "c6f177fce388499790ce422869b8c4b55966ad5a1d21cf1673389faa9055fb5a",
+  "judgement": {
+    "reason": "The generated name and function describe a structural support post, not the sample tube body; it is a different part with a wrong purpose.",
+    "category": "wrong_function",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794712-igksrhVAxRPDfzTl8oVD",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1120,
+      "output": 258,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.01,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Body_8\nPosition in tree: Rotor_Assembly/Sample_Tube_8\nKind: single part\nGenerated:\n  name: cylindrical post\n  type: structural\n  function: vertical support or alignment\n  description: A simple vertical cylinder located centrally within the assembly, likely serving as a mounting post or structural support."
+  }
+}

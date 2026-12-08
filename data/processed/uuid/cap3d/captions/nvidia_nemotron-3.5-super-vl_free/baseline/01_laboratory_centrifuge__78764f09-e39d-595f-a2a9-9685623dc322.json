@@ -1,0 +1,38 @@
+{
+  "part_id": "01_laboratory_centrifuge__78764f09-e39d-595f-a2a9-9685623dc322",
+  "caption": {
+    "name": "side wall guide",
+    "type": "part",
+    "function": "vertical support or guide on the chamber wall",
+    "description": "A thin, vertical rectangular strip located on the side walls of the centrifuge chamber. Likely serves as a structural rib, guide, or support for internal components. Multiple identical instances appear to exist on opposite sides.",
+    "confidence": 0.4
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "baseline",
+    "variant_cfg": {
+      "input_views": "part+highlight",
+      "asset_name": true
+    },
+    "input_views": "part+highlight",
+    "group": "01_laboratory_centrifuge__01684e36-5610-564a-bbdf-f7ce61d5cc7c",
+    "structure": null,
+    "document": null,
+    "asset_caption": null,
+    "parent_caption": null,
+    "prompt": "You see renders of one part of a 3D model of a laboratory centrifuge.\nImage 1: 8 views of the isolated part.\nImage 2: the same 8 views of the whole laboratory centrifuge, with the part highlighted in orange and the rest transparent.\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 33.4,
+    "tokens": {
+      "input": 1161,
+      "output": 3876,
+      "thinking": 3792,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795687106-SRXLaexU0arLj51hIr5L"
+    },
+    "created": "2026-11-26T09:58:59+00:00"
+  }
+}

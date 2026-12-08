@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__c27df6ae-dcc5-526f-912f-daad22c69a07",
+  "key": "c97a25da60dbe4d22742db9963c1040b293fa95a2748b091eedfc03e8127ba14",
+  "judgement": {
+    "reason": "The generated name 'washer' describes a different fastener part, not the rotor tube socket.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794119-aQ3Ad35BGvnOPIED9fuJ",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1111,
+      "output": 249,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.66,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_TubeSocket_3\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: washer\n  type: fastener\n  function: distributes load or acts as a spacer\n  description: flat ring with central hole, one of 8 identical parts"
+  }
+}

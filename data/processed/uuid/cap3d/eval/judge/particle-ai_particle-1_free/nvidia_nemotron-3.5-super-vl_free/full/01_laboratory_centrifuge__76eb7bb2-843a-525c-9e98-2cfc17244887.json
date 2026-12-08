@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__76eb7bb2-843a-525c-9e98-2cfc17244887",
+  "key": "043270ad2e5361349ae1a8e5c0f39135a7d4e3449e750a6496b413f2d9e20460",
+  "judgement": {
+    "reason": "Names the cap of the centrifuge sample tube, matching Tube_Cap_7 exactly.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793711-abf1k0kjXxYc1DAz1cnt",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1150,
+      "output": 102,
+      "reasoning": 46
+    },
+    "cost_usd": 0.0,
+    "seconds": 0.7,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Cap_7\nPosition in tree: Rotor_Assembly/Sample_Tube_7\nKind: single part\nGenerated:\n  name: Centrifuge tube cap\n  type: fastener\n  function: Seals the top of a centrifuge tube or rotor bucket to contain samples during spinning.\n  description: A small, dark blue cylindrical cap that fits onto the top of a white tube or bucket sub-assembly. It is located on the rotor assembly inside the centrifuge chamber."
+  }
+}

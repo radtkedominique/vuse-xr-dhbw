@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__76255d1d-1ad8-5061-b098-63e8875148ca",
+  "key": "b1ea759edfbc1ab0ed2978d0d145d8d986997eefa0a444be636514c2e1821fe1",
+  "judgement": {
+    "reason": "The generated name refers to the sample tube, which is the parent/enclosing part of the tube cap, not the cap itself.",
+    "category": "neighbor_part",
+    "score": 1,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793706-x7NSKLomcNTZH1MylXw7",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1132,
+      "output": 259,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 8.14,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Cap_5\nPosition in tree: Rotor_Assembly/Sample_Tube_5\nKind: single part\nGenerated:\n  name: centrifuge tube\n  type: component\n  function: holds samples for centrifugation\n  description: A cylindrical tube, likely with a cap (seen in sub-assembly), used to hold liquid samples. Multiple identical tubes are likely present in the rotor."
+  }
+}

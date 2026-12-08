@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__657ac4a9-2616-5a43-9d93-6fd19902a963",
+  "key": "56e466bb6ac88d14fbf65a5bb9b70dedb33d27da0a748f345404fcab219395a0",
+  "judgement": {
+    "reason": "The generated name identifies a foot or bumper, which is a different part from the hinge bracket.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794625-acOmTUdiGjvNKwFxQHEJ",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1121,
+      "output": 250,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.09,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Hinge_Bracket_0.145\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: foot\n  type: foot\n  function: elevates or protects the enclosure\n  description: A small rectangular block with rounded edges attached to the corner of the transparent enclosure, likely serving as a foot or bumper."
+  }
+}

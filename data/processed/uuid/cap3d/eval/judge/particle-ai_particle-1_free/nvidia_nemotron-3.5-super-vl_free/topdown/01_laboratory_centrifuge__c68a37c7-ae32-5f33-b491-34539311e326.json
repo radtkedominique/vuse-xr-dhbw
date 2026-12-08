@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__c68a37c7-ae32-5f33-b491-34539311e326",
+  "key": "3b773402abd29b09c65f6ec60f2a9816fd65e9dda0bdf247bdf38820829e51e2",
+  "judgement": {
+    "reason": "The generated name 'ventilation slat' clearly refers to the rear cooling vent part and its airflow function fits.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795098-QgfpA2NdzOD8zesd1zEQ",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1104,
+      "output": 220,
+      "reasoning": 166
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.92,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_3\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: ventilation slat\n  type: enclosure_feature\n  function: allows airflow for cooling internal components\n  description: ventilation slat"
+  }
+}

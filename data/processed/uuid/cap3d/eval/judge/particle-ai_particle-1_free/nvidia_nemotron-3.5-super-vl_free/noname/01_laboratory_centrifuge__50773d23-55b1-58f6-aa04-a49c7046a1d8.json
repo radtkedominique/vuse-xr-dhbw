@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__50773d23-55b1-58f6-aa04-a49c7046a1d8",
+  "key": "daf70590f90d05e1cb2d97b890dcf8acaaa4ea9b181026c59708cd7dda7339a8",
+  "judgement": {
+    "reason": "The generated name exactly matches the correct part name, Control_Panel.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794593-b4TwGy9yhkllkl8TCIFq",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1121,
+      "output": 142,
+      "reasoning": 97
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.24,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Control_Panel\nPosition in tree: Housing_Assembly\nKind: sub-assembly of 4 parts\nGenerated:\n  name: control panel\n  type: interface\n  function: user interface with display and buttons\n  description: A horizontal black panel featuring a cyan display window and two control buttons, located on the front face of the appliance."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__769a6423-5c65-5e29-9a39-58a409c12642",
+  "key": "af6c0e7c5b23fad78c6f72f4db982c90e31fd64241c3f36addaae65bae8fc58a",
+  "judgement": {
+    "reason": "The generated name 'side panel' is a clear synonym for the housing side part.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793501-1NWtelHmtzIBqwd9ifkr",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "doc",
+    "tokens": {
+      "input": 1118,
+      "output": 175,
+      "reasoning": 127
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.27,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_Side_-0.217\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: side panel\n  type: housing panel\n  function: forms part of the centrifuge housing enclosure\n  description: A flat rectangular panel forming part of the housing assembly, likely a side or end panel."
+  }
+}

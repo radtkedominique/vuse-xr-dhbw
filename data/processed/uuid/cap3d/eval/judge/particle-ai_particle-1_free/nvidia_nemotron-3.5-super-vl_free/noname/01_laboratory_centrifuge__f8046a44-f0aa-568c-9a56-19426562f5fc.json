@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__f8046a44-f0aa-568c-9a56-19426562f5fc",
+  "key": "48b2dd3b07061449907ae557d26e0fb725024aa188fbe589c9b2bf94ce88de24",
+  "judgement": {
+    "reason": "Gasket is a clear synonym for the lid seal, and the sealing function matches.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794811-i5kpgB8VnitBEklYhZS2",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1128,
+      "output": 208,
+      "reasoning": 160
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.74,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Lid_Seal\nPosition in tree: Lid_Assembly\nKind: single part\nGenerated:\n  name: Gasket\n  type: seal\n  function: sealing\n  description: A flat, annular ring component highlighted in orange, positioned on the top rim of the housing assembly. It likely serves as a sealing or mating surface between the main body and a cover or lid."
+  }
+}

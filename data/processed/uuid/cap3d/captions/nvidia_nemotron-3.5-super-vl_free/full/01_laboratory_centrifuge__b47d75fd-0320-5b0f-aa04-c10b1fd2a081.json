@@ -1,0 +1,38 @@
+{
+  "part_id": "01_laboratory_centrifuge__b47d75fd-0320-5b0f-aa04-c10b1fd2a081",
+  "caption": {
+    "name": "Centrifuge tube",
+    "type": "part",
+    "function": "Holds liquid samples during centrifugation",
+    "description": "A cylindrical tube with a rounded bottom, shown isolated in white and as part of a sub-assembly with a blue cap. Highlighted in orange inside the centrifuge chamber.",
+    "confidence": 0.85
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "full",
+    "variant_cfg": {
+      "input_views": "asset+part+highlight+group",
+      "asset_name": true
+    },
+    "input_views": "asset+part+highlight+group",
+    "group": "01_laboratory_centrifuge__074917b0-8b85-5262-90c8-fcb929826289",
+    "structure": null,
+    "document": null,
+    "asset_caption": null,
+    "parent_caption": null,
+    "prompt": "You see renders of one part of a 3D model of a laboratory centrifuge.\nImage 1: 8 views of the whole laboratory centrifuge.\nImage 2: 8 views of the isolated part.\nImage 3: the same 8 views of the whole laboratory centrifuge, with the part highlighted in orange and the rest transparent.\nImage 4: 8 views of the sub-assembly of the laboratory centrifuge that contains the part (part not highlighted).\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 31.3,
+    "tokens": {
+      "input": 2237,
+      "output": 3135,
+      "thinking": 3058,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795695884-0VdBqVqYZJNgH7QG9qYa"
+    },
+    "created": "2026-11-26T12:25:14+00:00"
+  }
+}

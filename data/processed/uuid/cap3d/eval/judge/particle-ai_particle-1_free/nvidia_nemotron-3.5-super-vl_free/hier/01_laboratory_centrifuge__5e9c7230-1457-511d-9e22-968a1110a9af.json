@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__5e9c7230-1457-511d-9e22-968a1110a9af",
+  "key": "5ee0616962bf886efa7f176f9fba445d69e36203f18afda29aa6f1a9be182242",
+  "judgement": {
+    "reason": "The generated name describes a screw fastener, not the rear cooling vent part.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793983-cOMuJ3xlpV8IKYUaPAGJ",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1123,
+      "output": 229,
+      "reasoning": 182
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.33,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_14\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Screw\n  type: fastener\n  function: secures housing components\n  description: A long, thin threaded fastener used to assemble the centrifuge housing. There are 20 identical screws in the parent sub-assembly."
+  }
+}

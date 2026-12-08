@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__6b696f6c-0e29-5ec9-b38c-6ec3e4819a15",
+  "key": "ae82f458a5c9e848f4ed25c2caf1488b42bdcf1c621611f3786ab000c6e0977a",
+  "judgement": {
+    "reason": "The generated name refers to a hinge pin, which is a different part from the rear cooling vent in the housing assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794383-KRijTLn5vNchQSEMB8yw",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1130,
+      "output": 225,
+      "reasoning": 169
+    },
+    "cost_usd": 0.0,
+    "seconds": 6.89,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_7\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: hinge pin\n  type: hinge pin\n  function: Serves as a pivot point for the centrifuge lid assembly.\n  description: A long, thin cylindrical rod located vertically along the side edge of the housing/lid interface, consistent with a hinge pin."
+  }
+}

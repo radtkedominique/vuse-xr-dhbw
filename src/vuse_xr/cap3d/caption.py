@@ -70,6 +70,7 @@ import time
 import urllib.error
 import urllib.request
 from datetime import datetime, timezone
+from http.client import HTTPException
 from pathlib import Path
 
 from PIL import Image
@@ -368,7 +369,8 @@ def call_with_retry(backend: str, prompt: str, images: list[bytes], cc: dict,
             if e.code not in RETRY_STATUS or attempt == retries:
                 raise RuntimeError(f"HTTP {e.code}: {detail}") from e
             reason = f"HTTP {e.code}"
-        except (TimeoutError, urllib.error.URLError) as e:
+        except (TimeoutError, urllib.error.URLError, ConnectionError, HTTPException) as e:
+            # ConnectionError/HTTPException: Verbindung ohne Antwort geschlossen (RemoteDisconnected) o. ä.
             if attempt == retries:
                 raise RuntimeError(f"keine Antwort: {e}") from e
             reason = type(e).__name__

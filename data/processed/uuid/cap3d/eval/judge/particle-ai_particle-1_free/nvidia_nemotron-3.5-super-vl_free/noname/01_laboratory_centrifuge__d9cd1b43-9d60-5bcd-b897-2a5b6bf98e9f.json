@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__d9cd1b43-9d60-5bcd-b897-2a5b6bf98e9f",
+  "key": "1442fd2584ce3a281673a6311a1c2386b476a57daf707144cb4dbba2c38038e0",
+  "judgement": {
+    "reason": "The generated name describes a structural corner stiffener, not the rear cooling vent in the housing assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794764-dJi8sODWCHFNfLy4Ihpa",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1133,
+      "output": 251,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 7.58,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_0\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: corner stiffener\n  type: structural rib\n  function: reinforces the vertical corner of the enclosure\n  description: A thin, vertical rectangular plate located at the corner of the box-like assembly. It appears to be a separate component used to add rigidity to the corner joint."
+  }
+}

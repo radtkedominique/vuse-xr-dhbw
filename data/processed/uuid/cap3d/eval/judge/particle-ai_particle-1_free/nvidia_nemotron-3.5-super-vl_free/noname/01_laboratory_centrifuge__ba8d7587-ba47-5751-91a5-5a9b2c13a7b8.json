@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__ba8d7587-ba47-5751-91a5-5a9b2c13a7b8",
+  "key": "9c59bf30447fb776450a2e8a4e7c2609583796d3c1ba4736af9a32ebfa9ac2aa",
+  "judgement": {
+    "reason": "The generated name 'front panel' plausibly refers to the housing end cover in the housing assembly, matching the correct part's role as an end panel.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794714-NXyU378cI59SOSnAmZhj",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1127,
+      "output": 261,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.65,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_End_0.23\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: front panel\n  type: cover\n  function: covers the front face of the base, likely protecting internal components or serving as a decorative faceplate\n  description: A rectangular plate with horizontal ridges, mounted on the front face of the appliance base."
+  }
+}

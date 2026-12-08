@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__ba8d7587-ba47-5751-91a5-5a9b2c13a7b8",
+  "key": "8cad5beb6818bcfc410227053861e6089a69f19421c827ed03a2edebdf148761",
+  "judgement": {
+    "reason": "The generated name refers to a side panel, while the correct part is a housing end panel; this is a neighboring housing panel rather than the same part.",
+    "category": "neighbor_part",
+    "score": 1,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794426-9Euu0EA8tNdtT9M0nNWW",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1137,
+      "output": 263,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.41,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_End_0.23\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: side panel\n  type: housing panel\n  function: Covers the side of the centrifuge base, likely providing ventilation or structural closure.\n  description: A flat, vented side panel of the housing assembly, likely one of a symmetric pair (left/right) given the identical dimensions hint."
+  }
+}

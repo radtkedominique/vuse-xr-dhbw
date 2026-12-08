@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__6142f2fb-c385-5364-acdf-f1a104167bfa",
+  "key": "104f4262ad5967ec915955fd25dddafb952bb42635e53291b339867a4fe6cd00",
+  "judgement": {
+    "reason": "The generated name describes a fastener/standoff, not the sample tube sub-assembly in the rotor.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794617-YoKFf13esW3n35AMV8yC",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1116,
+      "output": 252,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 7.82,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Sample_Tube_7\nPosition in tree: Rotor_Assembly\nKind: sub-assembly of 2 parts\nGenerated:\n  name: standoff\n  type: fastener\n  function: spacing\n  description: A cylindrical post with a flanged top, likely used to separate or support components within the assembly."
+  }
+}

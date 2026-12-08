@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__37fdb9ce-8d48-5615-a085-86889c78c514",
+  "key": "c4fd86d9da6bcccb2a0f2e24b9e1fe6ce04f989e42601b124ce9fc7f1470e91a",
+  "judgement": {
+    "reason": "The generated name 'Pin' is a general synonym for the correct hinge pin and the description matches a lid hinge pin.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793926-HlrPUJ9AWOTFCQEnJvkn",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1140,
+      "output": 254,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 17.92,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Lid_Hinge_Pin_0.145\nPosition in tree: (top level)\nKind: single part\nGenerated:\n  name: Pin\n  type: part\n  function: Fastening or locating component, likely a hinge or latch pin on the rim\n  description: A cylindrical pin located on the periphery of the centrifuge assembly. It is one of two identical parts, suggesting a symmetric function such as a hinge or latch mechanism."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__76eb7bb2-843a-525c-9e98-2cfc17244887",
+  "key": "7ea9deeff130a88f6d4917751a2fc6d1f80529b8d84bc2c67df2c66ab1e43793",
+  "judgement": {
+    "reason": "The generated name refers to a mounting standoff, not the cap of sample tube 7.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795022-GSCNaJ93TceARd1FgBO1",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1106,
+      "output": 250,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.38,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Cap_7\nPosition in tree: Rotor_Assembly/Sample_Tube_7\nKind: single part\nGenerated:\n  name: standoff\n  type: standoff\n  function: mounting post or spacer for internal components\n  description: standoff"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__47b0b6fe-2c44-50b7-ba8f-06c92c3a3e9e",
+  "key": "11fa65c689c3b8fb4ac1f34832c19dd0f45c269bd20534319a4355bd7bfc8ddb",
+  "judgement": {
+    "reason": "The generated name describes a fastener/standoff, not the sample tube body in the rotor assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794891-ktbRnlrQiYdhONoUqEFV",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1104,
+      "output": 251,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.75,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Body_3\nPosition in tree: Rotor_Assembly/Sample_Tube_3\nKind: single part\nGenerated:\n  name: standoff\n  type: fastener\n  function: spacing or securing internal components\n  description: cylindrical mounting post"
+  }
+}

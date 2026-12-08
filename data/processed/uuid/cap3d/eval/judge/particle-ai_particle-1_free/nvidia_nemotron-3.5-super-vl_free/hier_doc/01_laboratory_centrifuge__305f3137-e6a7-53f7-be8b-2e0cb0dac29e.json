@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__305f3137-e6a7-53f7-be8b-2e0cb0dac29e",
+  "key": "b3396df2161c437c379b97e3916d8ce6855aaf5ea515b3c4dc47fc25b55d1c90",
+  "judgement": {
+    "reason": "The generated name refers to a side panel of the housing, not the hinge bracket part.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794297-jIHRKwRTAHPm1nNRgrzA",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1131,
+      "output": 249,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.4,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Hinge_Bracket_-0.145\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: side panel\n  type: housing_component\n  function: forms the side enclosure of the centrifuge housing\n  description: A compact block-shaped part forming the side of the housing assembly. There are two identical side panels (left and right) in the assembly."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__fcf9f2ef-059d-5244-bb14-4af07e0a73e0",
+  "key": "69d8fd322da0f8fca399d808795684d030fae0aa659b2ab3d8bd4719355c3238",
+  "judgement": {
+    "reason": "Vent slat is a specific synonym for the rear cooling vent part, and the function matches airflow cooling.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794502-lWNrFU17dnA6kjitu5cS",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1122,
+      "output": 252,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.84,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_12\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Vent slat\n  type: Housing component\n  function: Allows airflow for cooling the centrifuge motor or chamber.\n  description: One of 20 identical elongated slats forming the rear cooling vent on the housing assembly."
+  }
+}

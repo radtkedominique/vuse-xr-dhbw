@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__d9cd1b43-9d60-5bcd-b897-2a5b6bf98e9f",
+  "key": "f9f4bc10b7f32a2acbb7755e28d054f1d6616eea27b24ca358cd837b16118dda",
+  "judgement": {
+    "reason": "The generated name describes the rear cooling vent as a ventilation slot, which is the same part and function.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795115-Oev1Lw8fMKWHb7khBR44",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1100,
+      "output": 185,
+      "reasoning": 133
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.5,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_0\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: ventilation slot\n  type: feature\n  function: allows airflow for cooling internal components\n  description: ventilation slot"
+  }
+}

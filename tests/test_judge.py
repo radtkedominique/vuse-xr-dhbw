@@ -164,3 +164,22 @@ def test_daily_limit_stops_without_retries(tmp_path, api, monkeypatch):
     with pytest.raises(judge.BudgetExceeded, match="Tageslimit"):
         judge.judge_one(PART, CAP, PROMPT, "vendor/judge", {**JC, "retries": 3}, tmp_path)
     assert len(calls) == 1
+
+
+def test_remote_disconnect_is_retried(tmp_path, api, monkeypatch):
+    import http.client
+    monkeypatch.setattr(judge.time, "sleep", lambda s: None)
+    calls, answers = api
+    answers.append(response(GOOD))
+    real = judge.http
+    state = {"n": 0}
+
+    def flaky(url, body, headers, timeout):
+        state["n"] += 1
+        if state["n"] == 1:
+            raise http.client.RemoteDisconnected("closed")
+        return real(url, body, headers, timeout)
+
+    monkeypatch.setattr(judge, "http", flaky)
+    r = judge.judge_one(PART, CAP, PROMPT, "vendor/judge", {**JC, "retries": 2}, tmp_path)
+    assert r["judgement"] == GOOD and state["n"] == 2

@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__d3908de4-570a-5dd5-a281-99851c192fa6",
+  "key": "ff522c071e30442b3800461cc94059ba5be4012377b042f670276a65acb73243",
+  "judgement": {
+    "reason": "The generated name 'rotor' clearly refers to the Rotor_Assembly, the centrifuge's rotating sample-holding sub-assembly.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793323-rn8oAaFN28KMCwjqG7iG",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1129,
+      "output": 182,
+      "reasoning": 116
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.43,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_Assembly\nPosition in tree: (top level)\nKind: sub-assembly of 27 parts\nGenerated:\n  name: rotor\n  type: centrifuge rotor\n  function: holds sample tubes during rotation\n  description: A circular base with multiple upright posts designed to hold test tubes or microcentrifuge tubes. It is the primary rotating component of the centrifuge assembly."
+  }
+}

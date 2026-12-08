@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__43be2ae5-5ab2-5170-8d9e-d38257dc1fc2",
+  "key": "32f52084d70c0bd44c4879a35b6406446b21ebd694e330c6c08d0545951e0f70",
+  "judgement": {
+    "reason": "The generated name 'Centrifuge tube' clearly refers to the sample tube body in the rotor assembly.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793193-oC4g1X92EEUsTKi7q89g",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1124,
+      "output": 146,
+      "reasoning": 95
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.84,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Body_4\nPosition in tree: Rotor_Assembly/Sample_Tube_4\nKind: single part\nGenerated:\n  name: Centrifuge tube\n  type: component\n  function: Holds liquid samples during centrifugation\n  description: A cylindrical part located within the rotor assembly, likely one of several identical tubes arranged around the central axis."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__64c0cf1d-b440-58c1-9dd2-d8ed45f0aa8a",
+  "key": "7ad4035dbcd3b17e125f07ba841e45d2c0b9be3381fffa71953c41e59766b99d",
+  "judgement": {
+    "reason": "The generated name is a clear synonym for the rotor tube socket, matching the part's location and function.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793684-rJxsgjVDV7rgUHSRHl7Q",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1135,
+      "output": 154,
+      "reasoning": 102
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.24,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_TubeSocket_8\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: rotor tube bushing\n  type: bushing\n  function: holds and centers centrifuge tubes in the rotor\n  description: A grey ring-shaped bushing located at the base of the tube holders in the rotor assembly. There are multiple identical instances of this part around the rotor."
+  }
+}

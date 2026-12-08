@@ -1,0 +1,38 @@
+{
+  "part_id": "01_laboratory_centrifuge__e5cd865b-9882-56f6-ab33-e5458164c122",
+  "caption": {
+    "name": "spacer",
+    "type": "spacer",
+    "function": "maintains distance between components",
+    "description": "A flat, ring-shaped part with a central hole, likely used to separate or align internal components within the assembly.",
+    "confidence": 0.85
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "noname",
+    "variant_cfg": {
+      "input_views": "part+highlight",
+      "asset_name": false
+    },
+    "input_views": "part+highlight",
+    "group": "01_laboratory_centrifuge__d3908de4-570a-5dd5-a281-99851c192fa6",
+    "structure": null,
+    "document": null,
+    "asset_caption": null,
+    "parent_caption": null,
+    "prompt": "You see renders of one part of a 3D model of an object.\nImage 1: 8 views of the isolated part.\nImage 2: the same 8 views of the whole object, with the part highlighted in orange and the rest transparent.\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 30.5,
+    "tokens": {
+      "input": 1159,
+      "output": 3445,
+      "thinking": 3380,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795690768-EXqwN2PXd1WsA4zHQq1X"
+    },
+    "created": "2026-11-26T10:59:58+00:00"
+  }
+}

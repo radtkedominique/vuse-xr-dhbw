@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__f8046a44-f0aa-568c-9a56-19426562f5fc",
+  "key": "5fec002ca9b99a32985528e3991fcf2fe9f3f058ee3937bb18db3ec0c4dfae22",
+  "judgement": {
+    "reason": "Sealing Ring is a clear synonym for the lid seal and its sealing function matches.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793387-GPK6q9ANN2xYqFGbFmh4",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1121,
+      "output": 203,
+      "reasoning": 155
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.34,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Lid_Seal\nPosition in tree: Lid_Assembly\nKind: single part\nGenerated:\n  name: Sealing Ring\n  type: gasket\n  function: seals the top chamber opening\n  description: A flat, circular ring located at the top rim of the centrifuge chamber, likely providing a seal for the lid or housing."
+  }
+}

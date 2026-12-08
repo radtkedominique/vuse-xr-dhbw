@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__b0b2b213-55af-5c4d-9dbc-4e75429143e1",
+  "key": "1e2c283cf3c39953fa054f6d57c23219f14f2f2b8499d7bcb48debe80b4eca4c",
+  "judgement": {
+    "reason": "The central hub is a structural rotor component, not a tube holder; the generated name identifies a different part.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794083-8RyCKfreKP3I9pCrnMeu",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1122,
+      "output": 253,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 6.97,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_CentralHub\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: Centrifuge tube holder\n  type: part\n  function: Holds sample tubes within the rotor assembly\n  description: A compact cylindrical holder located centrally within the rotor sub-assembly, likely unique in dimensions within the parent assembly."
+  }
+}

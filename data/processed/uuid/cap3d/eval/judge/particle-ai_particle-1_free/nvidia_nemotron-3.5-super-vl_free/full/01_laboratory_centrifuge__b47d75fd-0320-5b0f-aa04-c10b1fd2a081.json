@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__b47d75fd-0320-5b0f-aa04-c10b1fd2a081",
+  "key": "ef1aca460caa6694ee200abae02acc8c7066013aba0e50db619aa8def78017e5",
+  "judgement": {
+    "reason": "The generated name 'Centrifuge tube' clearly refers to the tube body in the sample tube assembly.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793765-0OOyn718TmOk1ZdUXxvz",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1138,
+      "output": 250,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.94,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Body_8\nPosition in tree: Rotor_Assembly/Sample_Tube_8\nKind: single part\nGenerated:\n  name: Centrifuge tube\n  type: part\n  function: Holds liquid samples during centrifugation\n  description: A cylindrical tube with a rounded bottom, shown isolated in white and as part of a sub-assembly with a blue cap. Highlighted in orange inside the centrifuge chamber."
+  }
+}

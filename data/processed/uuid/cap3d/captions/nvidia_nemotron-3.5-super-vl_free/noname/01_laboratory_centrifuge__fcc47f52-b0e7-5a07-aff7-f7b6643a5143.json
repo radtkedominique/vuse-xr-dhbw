@@ -1,0 +1,38 @@
+{
+  "part_id": "01_laboratory_centrifuge__fcc47f52-b0e7-5a07-aff7-f7b6643a5143",
+  "caption": {
+    "name": "lid",
+    "type": "cover",
+    "function": "encloses the top of the container assembly",
+    "description": "A flat, rectangular plate with rounded corners that serves as a cover or lid for the container. It appears to sit on top of the assembly, enclosing the internal grid structure.",
+    "confidence": 0.8
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "noname",
+    "variant_cfg": {
+      "input_views": "part+highlight",
+      "asset_name": false
+    },
+    "input_views": "part+highlight",
+    "group": "01_laboratory_centrifuge__01684e36-5610-564a-bbdf-f7ce61d5cc7c",
+    "structure": null,
+    "document": null,
+    "asset_caption": null,
+    "parent_caption": null,
+    "prompt": "You see renders of one part of a 3D model of an object.\nImage 1: 8 views of the isolated part.\nImage 2: the same 8 views of the whole object, with the part highlighted in orange and the rest transparent.\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 1801.7,
+    "tokens": {
+      "input": 1159,
+      "output": 8585,
+      "thinking": 8509,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795694084-XIzgbaB4eDFJAVpfPV7C"
+    },
+    "created": "2026-11-26T11:56:05+00:00"
+  }
+}

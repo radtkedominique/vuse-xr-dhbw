@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__93eec4aa-e933-5096-82dd-5611e3f37631",
+  "key": "e6a86491bd238cabf0351a63394f693b74c82ce36335f3cb4af4ba6c4a921e7a",
+  "judgement": {
+    "reason": "The generated name describes a rotor sleeve or cup that holds the tube, not the sample tube body itself.",
+    "category": "neighbor_part",
+    "score": 1,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793270-s6DmJnkVzVJBsy6YIXMU",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1133,
+      "output": 253,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 7.09,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Body_2\nPosition in tree: Rotor_Assembly/Sample_Tube_2\nKind: single part\nGenerated:\n  name: tube holder\n  type: component\n  function: holds sample tubes in the rotor\n  description: A cylindrical sleeve or cup located on the rotor, designed to hold a centrifuge tube vertically during operation. Multiple identical instances likely exist around the central axis."
+  }
+}

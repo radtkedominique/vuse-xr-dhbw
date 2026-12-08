@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__50773d23-55b1-58f6-aa04-a49c7046a1d8",
+  "key": "15cf91779f3382309e94a57285a2699898067bf88454c9c38b08064edd58fa31",
+  "judgement": {
+    "reason": "Generated name 'Control panel' matches the correct part name Control_Panel exactly.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794315-oaHv4jOIjZPev2aKQyOy",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1144,
+      "output": 81,
+      "reasoning": 27
+    },
+    "cost_usd": 0.0,
+    "seconds": 0.96,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Control_Panel\nPosition in tree: Housing_Assembly\nKind: sub-assembly of 4 parts\nGenerated:\n  name: Control panel\n  type: sub-assembly\n  function: User interface for operating the centrifuge, containing the display and control buttons.\n  description: A long, horizontal front-facing assembly featuring a black fascia, a central cyan LCD display area, and two circular buttons. It is located on the front of the centrifuge housing."
+  }
+}

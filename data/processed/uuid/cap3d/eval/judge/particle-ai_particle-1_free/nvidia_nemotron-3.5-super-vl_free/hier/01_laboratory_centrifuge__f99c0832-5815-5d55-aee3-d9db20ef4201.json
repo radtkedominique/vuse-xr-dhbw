@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__f99c0832-5815-5d55-aee3-d9db20ef4201",
+  "key": "9e6cf433851bd8ed612d7c9cb916eab5645b6b0ee884c43a0c6b483d36ddb560",
+  "judgement": {
+    "reason": "The generated name 'centrifuge tube' clearly refers to the sample tube body in the rotor assembly.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794261-2mk2VEA11RzrzwjhTy34",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1128,
+      "output": 146,
+      "reasoning": 95
+    },
+    "cost_usd": 0.0,
+    "seconds": 16.93,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Body_7\nPosition in tree: Rotor_Assembly/Sample_Tube_7\nKind: single part\nGenerated:\n  name: centrifuge tube\n  type: tube\n  function: holds sample for centrifugation\n  description: A cylindrical tube located within the rotor assembly, highlighted in orange. It appears to be a standard sample container used in the centrifuge."
+  }
+}

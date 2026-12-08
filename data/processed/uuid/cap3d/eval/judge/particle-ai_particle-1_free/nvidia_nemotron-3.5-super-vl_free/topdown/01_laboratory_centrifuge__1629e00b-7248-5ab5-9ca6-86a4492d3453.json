@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__1629e00b-7248-5ab5-9ca6-86a4492d3453",
+  "key": "a6aec46922e808d1de32b8ebe9ec4e4a54d1b1ec2e338d376f88ed687fe72091",
+  "judgement": {
+    "reason": "The part is a rear cooling vent, but the model named it a rubber foot and described it as support for a bench power supply, a different part and wrong context.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794866-ILL6CfkEmNbFrsof1dba",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1132,
+      "output": 265,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.34,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_2\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: rubber foot\n  type: enclosure component\n  function: Provides support, elevation, and grip for the bench power supply on a surface.\n  description: A thin vertical strip located at the rear corners of the enclosure, likely one of the rubber feet or corner bumpers."
+  }
+}

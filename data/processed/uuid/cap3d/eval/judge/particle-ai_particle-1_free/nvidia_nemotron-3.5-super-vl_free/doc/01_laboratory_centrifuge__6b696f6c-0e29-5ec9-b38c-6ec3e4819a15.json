@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__6b696f6c-0e29-5ec9-b38c-6ec3e4819a15",
+  "key": "b5857c67ba5f4ec873e20c08fe59e8fd3307f400a8b66ae4f057dc38495620bc",
+  "judgement": {
+    "reason": "The generated name refers to a side housing panel, not the rear cooling vent, so it names a different part.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793498-iVAfbTD8E0RbhacXVPOV",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "doc",
+    "tokens": {
+      "input": 1149,
+      "output": 244,
+      "reasoning": 189
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.17,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_7\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: side panel\n  type: housing assembly\n  function: encloses the side of the centrifuge housing\n  description: A thin vertical panel forming part of the housing assembly. Based on the document, this corresponds to the 'side panels' of the housing assembly. Since there appear to be identical panels on both left and right sides, confidence is lowered."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__64d0e556-66a7-5c3c-a700-ed1138da50b6",
+  "key": "0cb600a880df92fd066bf33eced17be0799cab94e95ff3d35040aa2135104819",
+  "judgement": {
+    "reason": "The generated name refers to the lid/cover, while the correct part is the upper rim of the chamber; it is an adjacent enclosing part rather than the rim itself.",
+    "category": "neighbor_part",
+    "score": 1,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794367-7eQUeDawf6rJ4dt04uDo",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1137,
+      "output": 266,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.74,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Chamber_Upper_Rim\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Lid\n  type: Part\n  function: Covers the rotor chamber to contain samples during operation and likely provides a sealing surface.\n  description: The part is the main cover or top of the centrifuge chamber, appearing as a large, flat ring that sits on the housing to enclose the rotor area."
+  }
+}

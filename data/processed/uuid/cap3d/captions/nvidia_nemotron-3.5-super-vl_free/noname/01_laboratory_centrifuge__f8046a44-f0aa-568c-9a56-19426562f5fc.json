@@ -1,0 +1,38 @@
+{
+  "part_id": "01_laboratory_centrifuge__f8046a44-f0aa-568c-9a56-19426562f5fc",
+  "caption": {
+    "name": "Gasket",
+    "type": "seal",
+    "function": "sealing",
+    "description": "A flat, annular ring component highlighted in orange, positioned on the top rim of the housing assembly. It likely serves as a sealing or mating surface between the main body and a cover or lid.",
+    "confidence": 0.75
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "noname",
+    "variant_cfg": {
+      "input_views": "part+highlight",
+      "asset_name": false
+    },
+    "input_views": "part+highlight",
+    "group": "01_laboratory_centrifuge__483fe218-cae4-580f-8576-b6a1025f14ca",
+    "structure": null,
+    "document": null,
+    "asset_caption": null,
+    "parent_caption": null,
+    "prompt": "You see renders of one part of a 3D model of an object.\nImage 1: 8 views of the isolated part.\nImage 2: the same 8 views of the whole object, with the part highlighted in orange and the rest transparent.\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 1284.1,
+    "tokens": {
+      "input": 1159,
+      "output": 2334,
+      "thinking": 2258,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795692300-nTmZAgEdHjHOMW0LeEV3"
+    },
+    "created": "2026-11-26T11:25:30+00:00"
+  }
+}

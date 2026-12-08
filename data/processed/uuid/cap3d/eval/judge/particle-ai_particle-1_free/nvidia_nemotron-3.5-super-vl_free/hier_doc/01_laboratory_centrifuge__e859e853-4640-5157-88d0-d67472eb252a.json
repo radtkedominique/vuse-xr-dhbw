@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__e859e853-4640-5157-88d0-d67472eb252a",
+  "key": "d6e0cb4f2da1eb5250120c1b8b16cb78c94299a802f07ea69b1954c395082001",
+  "judgement": {
+    "reason": "The part is a rear cooling vent, not a hinge bracket; the generated name and function describe a different housing component.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794482-0hWsdY93mx84wHsFc81J",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1160,
+      "output": 255,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.87,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_4\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: hinge bracket\n  type: bracket\n  function: Supports the hinge mechanism for the lid.\n  description: The part is a thin, elongated vertical bar located on the side/corner of the centrifuge housing. Given the document terms and its position on the housing assembly, it corresponds to a hinge bracket. Note that structural facts indicate 20 identical parts exist, suggesting this is one of multiple similar brackets."
+  }
+}

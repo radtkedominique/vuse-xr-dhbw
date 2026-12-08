@@ -1,0 +1,48 @@
+{
+  "part_id": "01_laboratory_centrifuge__9c728ae2-08b9-5ab4-9fd4-ad8fc7e31731",
+  "caption": {
+    "confidence": 0.9,
+    "description": "A short cylindrical standoff or spacer used for structural support within the fan sub-assembly, likely spacing the top cover or chassis components.",
+    "function": "Structural support or spacing within the fan sub-assembly.",
+    "name": "Standoff",
+    "type": "Cylindrical Standoff"
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "topdown",
+    "variant_cfg": {
+      "input_views": "part+highlight",
+      "asset_name": "predicted",
+      "parent_caption": true
+    },
+    "input_views": "part+highlight",
+    "group": "01_laboratory_centrifuge__5a208c87-06e2-588c-9fe5-6ca0b4007fa1",
+    "structure": null,
+    "document": null,
+    "asset_caption": {
+      "name": "bench power supply",
+      "description": "A white benchtop electronic instrument with ventilation slots on the sides and rear, rubber feet, and a front control panel featuring a blue LCD screen and control buttons."
+    },
+    "parent_caption": {
+      "confidence": 0.6,
+      "description": "A cylindrical vertical post with a flanged or capped top, likely used as a spacer or support within the chassis. Based on the hint, it is part of the fan assembly, possibly a mounting post or standoff for the fan or nearby components.",
+      "function": "Structural support or spacing within the fan sub-assembly.",
+      "name": "Standoff",
+      "type": "Mechanical fastener/spacer"
+    },
+    "prompt": "You see renders of one part of a 3D model of a bench power supply.\nImage 1: 8 views of the isolated part.\nImage 2: the same 8 views of the whole bench power supply, with the part highlighted in orange and the rest transparent.\n\nThe whole object was identified as: bench power supply. A white benchtop electronic instrument with ventilation slots on the sides and rear, rubber feet, and a front control panel featuring a blue LCD screen and control buttons.\nThis part belongs to a sub-assembly identified as: Standoff (Structural support or spacing within the fan sub-assembly.). A cylindrical vertical post with a flanged or capped top, likely used as a spacer or support within the chassis. Based on the hint, it is part of the fan assembly, possibly a mounting post or standoff for the fan or nearby components.\nThese descriptions were generated automatically and may be wrong; use them as hints.\n\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 19.1,
+    "tokens": {
+      "input": 1300,
+      "output": 2211,
+      "thinking": 2132,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795792831-iph8ou7nRtRchG5eYicF"
+    },
+    "created": "2026-11-27T15:20:50+00:00"
+  }
+}

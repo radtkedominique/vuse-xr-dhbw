@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__e5cd865b-9882-56f6-ab33-e5458164c122",
+  "key": "810d19dc9c03431088bf81115f853d316cedd76f9cb4bf643fab3733caa302d7",
+  "judgement": {
+    "reason": "The model named a spacer, a different component with a different function, not the rotor tube socket.",
+    "category": "wrong_function",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794779-CK9whaSxbNIO8HUxOFr6",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1118,
+      "output": 251,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 7.36,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_TubeSocket_7\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: spacer\n  type: spacer\n  function: maintains distance between components\n  description: A flat, ring-shaped part with a central hole, likely used to separate or align internal components within the assembly."
+  }
+}

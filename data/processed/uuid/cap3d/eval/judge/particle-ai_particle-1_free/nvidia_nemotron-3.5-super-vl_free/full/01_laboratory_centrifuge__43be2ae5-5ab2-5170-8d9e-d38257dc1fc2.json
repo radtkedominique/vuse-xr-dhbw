@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__43be2ae5-5ab2-5170-8d9e-d38257dc1fc2",
+  "key": "93723c5d1789b413ee45c6ade514b8a0f3b5181571c1feb71bce30e05ba3592a",
+  "judgement": {
+    "reason": "The generated name 'centrifuge tube' clearly refers to the sample tube body, a valid synonym for Tube_Body_4.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793652-raU3YeLYqsYr1o4qUHIM",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1158,
+      "output": 256,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 9.33,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Body_4\nPosition in tree: Rotor_Assembly/Sample_Tube_4\nKind: single part\nGenerated:\n  name: centrifuge tube\n  type: component\n  function: holds liquid samples during centrifugation\n  description: A cylindrical tube, likely a microcentrifuge tube, shown isolated in white and as part of a sub-assembly with a dark blue cap. Highlighted in orange inside the centrifuge chamber, indicating it sits vertically in the rotor. Multiple identical tubes likely exist in the assembly."
+  }
+}

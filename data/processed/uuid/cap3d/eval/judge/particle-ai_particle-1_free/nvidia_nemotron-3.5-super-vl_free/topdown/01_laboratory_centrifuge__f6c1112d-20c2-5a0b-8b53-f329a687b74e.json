@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__f6c1112d-20c2-5a0b-8b53-f329a687b74e",
+  "key": "6b13ebac1248cca192cd878b5176cbe9a1e5f6005127fc86a1bf666dba95fbdb",
+  "judgement": {
+    "reason": "The generated name refers to a fastener/spacer, not the sample tube in the rotor assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795133-3arsROrP4ui9GkPdvIXs",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1104,
+      "output": 250,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 4.03,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Sample_Tube_2\nPosition in tree: Rotor_Assembly\nKind: sub-assembly of 2 parts\nGenerated:\n  name: standoff\n  type: fastener\n  function: mounting post or spacer for internal components\n  description: standoff"
+  }
+}

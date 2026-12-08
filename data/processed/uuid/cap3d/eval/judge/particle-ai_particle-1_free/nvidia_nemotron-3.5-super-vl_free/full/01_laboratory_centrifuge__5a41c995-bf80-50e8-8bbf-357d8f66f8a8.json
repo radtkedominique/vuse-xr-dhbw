@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__5a41c995-bf80-50e8-8bbf-357d8f66f8a8",
+  "key": "16da4d727278a46f64a36fff848bbe807cfe334d1cfef3589ee024f0c855a330",
+  "judgement": {
+    "reason": "The generated name refers to the spinning rotor, not the floor of the rotor chamber.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793673-AeIs0a2Ae9We73oIWJNA",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1106,
+      "output": 244,
+      "reasoning": 195
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.8,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_Chamber_Floor\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Rotor\n  type: part\n  function: spins samples\n  description: A flat, circular disc component located inside the centrifuge chamber."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__c39b4fe2-1276-5fd5-94f8-d4a30aac0814",
+  "key": "988cd1c5720bcc23d976d2cbd05a746c186bb7c0980f17a2400c20ea14ff3948",
+  "judgement": {
+    "reason": "The generated name refers to a rubber foot, while the correct part is a rear cooling vent on the housing assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795093-STi56JdQPuZHzn5onQOe",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1117,
+      "output": 254,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.64,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_16\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: rubber foot\n  type: fastener\n  function: Provides stability, prevents sliding, and protects surfaces.\n  description: A thin, vertical rubber foot or bumper located at the corner of the enclosure."
+  }
+}

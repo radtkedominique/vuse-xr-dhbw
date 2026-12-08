@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__e5cd865b-9882-56f6-ab33-e5458164c122",
+  "key": "7c7682aba200c90f7bd0c8dd6f9be4a86929f84e6d8422bc92aba9679590c3c0",
+  "judgement": {
+    "reason": "The generated name refers to a central locking nut, not the rotor tube socket; it names a different part of the rotor assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793571-kyLCR7MvQNTrSXHEgNBE",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "doc",
+    "tokens": {
+      "input": 1123,
+      "output": 257,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.43,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_TubeSocket_7\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: locking nut\n  type: Rotor assembly\n  function: Secures the rotor assembly to the central spindle\n  description: A faceted ring-shaped component with a central hole, located at the center of the rotor assembly."
+  }
+}

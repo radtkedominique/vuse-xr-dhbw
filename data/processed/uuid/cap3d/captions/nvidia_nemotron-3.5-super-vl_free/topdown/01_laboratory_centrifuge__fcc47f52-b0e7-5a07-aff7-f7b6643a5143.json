@@ -1,0 +1,48 @@
+{
+  "part_id": "01_laboratory_centrifuge__fcc47f52-b0e7-5a07-aff7-f7b6643a5143",
+  "caption": {
+    "confidence": 0.95,
+    "description": "The front panel of the bench power supply enclosure, serving as the mounting surface for the display and control interface.",
+    "function": "Houses the user interface components (LCD screen, buttons) and forms the front face of the instrument's casing.",
+    "name": "front panel",
+    "type": "panel"
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "topdown",
+    "variant_cfg": {
+      "input_views": "part+highlight",
+      "asset_name": "predicted",
+      "parent_caption": true
+    },
+    "input_views": "part+highlight",
+    "group": "01_laboratory_centrifuge__01684e36-5610-564a-bbdf-f7ce61d5cc7c",
+    "structure": null,
+    "document": null,
+    "asset_caption": {
+      "name": "bench power supply",
+      "description": "A white benchtop electronic instrument with ventilation slots on the sides and rear, rubber feet, and a front control panel featuring a blue LCD screen and control buttons."
+    },
+    "parent_caption": {
+      "name": "enclosure",
+      "type": "part",
+      "function": "houses internal components",
+      "description": "The main outer casing of the bench power supply, featuring ventilation slots, rubber feet, and a front panel area for the display and controls.",
+      "confidence": 0.95
+    },
+    "prompt": "You see renders of one part of a 3D model of a bench power supply.\nImage 1: 8 views of the isolated part.\nImage 2: the same 8 views of the whole bench power supply, with the part highlighted in orange and the rest transparent.\n\nThe whole object was identified as: bench power supply. A white benchtop electronic instrument with ventilation slots on the sides and rear, rubber feet, and a front control panel featuring a blue LCD screen and control buttons.\nThis part belongs to a sub-assembly identified as: enclosure (houses internal components). The main outer casing of the bench power supply, featuring ventilation slots, rubber feet, and a front panel area for the display and controls.\nThese descriptions were generated automatically and may be wrong; use them as hints.\n\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 7.8,
+    "tokens": {
+      "input": 1267,
+      "output": 736,
+      "thinking": 656,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795792527-DiqwfgUCYHAZCMgxNDZ4"
+    },
+    "created": "2026-11-27T15:15:35+00:00"
+  }
+}

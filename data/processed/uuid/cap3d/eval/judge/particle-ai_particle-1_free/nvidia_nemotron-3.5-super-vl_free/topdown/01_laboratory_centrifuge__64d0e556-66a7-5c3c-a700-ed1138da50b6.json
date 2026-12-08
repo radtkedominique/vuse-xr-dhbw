@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__64d0e556-66a7-5c3c-a700-ed1138da50b6",
+  "key": "f1e523d5822a53af915ecc17ccf4e359ff19f00886ad9508f070aab4ceb3b773",
+  "judgement": {
+    "reason": "'Top trim ring' is a clear synonym for the upper rim at the top of the chamber housing.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794995-r3pesiCqTcv6xVmTn7gO",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1128,
+      "output": 251,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 3.52,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Chamber_Upper_Rim\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: top trim ring\n  type: trim\n  function: Cosmetic trim or edge protection for the top opening of the enclosure.\n  description: A flat, ring-shaped component located at the top edge of the enclosure, likely serving as a cosmetic trim or edge cover."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__5f001821-e8de-503a-8b4b-342f2475c8a7",
+  "key": "49594f05401fc69df060b5f565007d854b029321d17bd8b0189cc19d28c87684",
+  "judgement": {
+    "reason": "The generated name describes a central locking nut, not the rotor tube socket; it names a different part of the rotor assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793472-iuIm9V6unLMFEgpuuRTs",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "doc",
+    "tokens": {
+      "input": 1127,
+      "output": 256,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.19,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_TubeSocket_1\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: locking nut\n  type: Rotor assembly\n  function: Secures the rotor assembly to the central hub\n  description: A faceted ring-shaped component located at the center of the rotor assembly, used to fasten the rotor in place."
+  }
+}

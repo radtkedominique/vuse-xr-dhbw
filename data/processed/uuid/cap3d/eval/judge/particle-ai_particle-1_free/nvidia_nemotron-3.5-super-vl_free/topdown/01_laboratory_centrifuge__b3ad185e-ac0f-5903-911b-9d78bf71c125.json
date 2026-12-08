@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__b3ad185e-ac0f-5903-911b-9d78bf71c125",
+  "key": "b407abf5db8c46ed17aa1f3bfa4179b3cda86878326ccf76b8b5503db817ecd1",
+  "judgement": {
+    "reason": "The generated name 'standoff' describes a fastener/spacer, not the sample tube cap, and the description invents a bench power supply assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795061-raxEzWELWNAO39k2WQ5N",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1132,
+      "output": 252,
+      "reasoning": 190
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.73,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Cap_2\nPosition in tree: Rotor_Assembly/Sample_Tube_2\nKind: single part\nGenerated:\n  name: standoff\n  type: fastener\n  function: Spacing or mounting internal components\n  description: A short cylindrical standoff or mounting post, likely one of several identical spacers used to separate internal components or panels within the bench power supply assembly."
+  }
+}

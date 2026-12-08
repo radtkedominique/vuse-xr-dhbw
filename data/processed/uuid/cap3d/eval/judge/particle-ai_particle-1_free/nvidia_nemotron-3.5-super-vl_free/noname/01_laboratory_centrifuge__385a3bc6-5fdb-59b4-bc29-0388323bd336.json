@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__385a3bc6-5fdb-59b4-bc29-0388323bd336",
+  "key": "7202b15cf231e8184da85abb9df448bd86bc6c6d85bdb0e9230aa3b557a20810",
+  "judgement": {
+    "reason": "The name 'hex nut' plausibly refers to the rotor locking nut, but the stated function and description describe securing a fan impeller, which is the wrong purpose.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794571-HGNeB9heD2kfSpKgi53p",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1127,
+      "output": 264,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 8.56,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_LockingNut\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: hex nut\n  type: fastener\n  function: secures fan impeller to motor shaft\n  description: A hexagonal block-shaped fastener located at the top center of the assembly, likely threading onto the central motor shaft to hold the fan components in place."
+  }
+}

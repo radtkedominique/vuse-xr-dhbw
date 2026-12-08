@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__b0b2b213-55af-5c4d-9dbc-4e75429143e1",
+  "key": "1257a13b627ae1e8413106bab620363f93d90e9f7b8d1c14636e80b444ddb81e",
+  "judgement": {
+    "reason": "The generated name 'central hub' is a direct synonym of Rotor_CentralHub and clearly identifies the same part.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793519-tEij6gWCfCbxkVmlDs0r",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "doc",
+    "tokens": {
+      "input": 1127,
+      "output": 121,
+      "reasoning": 66
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.4,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_CentralHub\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: central hub\n  type: part\n  function: Central component of the rotor assembly around which the disc and tube sockets are arranged.\n  description: A cylindrical part located at the center of the rotor assembly, serving as the mounting point for the rotor disc."
+  }
+}

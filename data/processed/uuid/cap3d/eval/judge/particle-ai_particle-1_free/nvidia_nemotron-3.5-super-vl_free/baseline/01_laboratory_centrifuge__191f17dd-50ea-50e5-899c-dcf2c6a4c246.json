@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__191f17dd-50ea-50e5-899c-dcf2c6a4c246",
+  "key": "dae13716eb37eaeea44784c05dfb79238fab669abcc961cf870e007638ec83f4",
+  "judgement": {
+    "reason": "The generated name 'Screw' is a general synonym for the specified housing screw and clearly points to the same fastener.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793161-LAKxX3J3MXnE0x5RrKb5",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1145,
+      "output": 181,
+      "reasoning": 126
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.5,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_Screw_1_Screw  (also: Housing_Screw_1)\nPosition in tree: Housing_Assembly/Housing_Screw_1\nKind: single part\nGenerated:\n  name: Screw\n  type: Fastener\n  function: Secures the centrifuge housing/casing components together\n  description: A threaded fastener with a Phillips drive head, likely a machine screw, used at multiple points around the perimeter of the device's outer shell."
+  }
+}

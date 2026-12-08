@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__657ac4a9-2616-5a43-9d93-6fd19902a963",
+  "key": "1dc35fb0ce18799c56130739d82884d5c03d4a3c3bd4521f67dfc3fbc7dc9f2d",
+  "judgement": {
+    "reason": "The part is a hinge bracket in the housing assembly, not a foot; the generated name identifies a different component.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794998-ayi17tVxh1D426227gMg",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1165,
+      "output": 254,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.73,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Hinge_Bracket_0.145\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Foot\n  type: enclosure_component\n  function: Provides stability, protects the enclosure surface, and potentially allows for stacking of units.\n  description: A small rectangular block located at a corner of the enclosure, likely serving as a foot or bumper. Given the hint 'rubber feet' and its position at the corners, it is identified as a foot. Since there are likely multiple identical feet at the corners, confidence is moderated."
+  }
+}

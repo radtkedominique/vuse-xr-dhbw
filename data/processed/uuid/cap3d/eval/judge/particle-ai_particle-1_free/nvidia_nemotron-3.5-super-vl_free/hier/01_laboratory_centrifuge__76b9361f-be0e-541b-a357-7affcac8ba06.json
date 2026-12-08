@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__76b9361f-be0e-541b-a357-7affcac8ba06",
+  "key": "98c20c73959f2603a47a3c094e7a179d8c63c5259dbcdf72d81b42808e897481",
+  "judgement": {
+    "reason": "The model named a support foot, a different part of the centrifuge, not the control button on the control panel.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794045-eFumZYwoOkfVtPmnwcaF",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1144,
+      "output": 188,
+      "reasoning": 125
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.88,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Control_Button_0\nPosition in tree: Housing_Assembly/Control_Panel\nKind: single part\nGenerated:\n  name: foot\n  type: foot\n  function: support\n  description: A small cylindrical foot located at the corner of the centrifuge base, likely one of four support feet. Given the structural facts indicating identical dimensions for two siblings, this is likely one of a pair of matching feet (e.g., front or rear pair)."
+  }
+}

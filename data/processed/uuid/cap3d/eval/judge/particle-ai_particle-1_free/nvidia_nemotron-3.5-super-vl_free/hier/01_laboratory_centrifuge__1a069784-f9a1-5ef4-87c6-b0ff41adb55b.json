@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__1a069784-f9a1-5ef4-87c6-b0ff41adb55b",
+  "key": "34c8c2034c7fcdd12dfb968dd69fba3f737e3aed0a81e63de4a827e2ef795bd5",
+  "judgement": {
+    "reason": "The generated name 'Rotor' clearly refers to the rotor disc, a more general synonym for Rotor_Disc, and the function fits.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793892-d715b45JIzQTtrRjMXyM",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1137,
+      "output": 259,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 7.03,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_Disc\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: Rotor\n  type: rotor\n  function: holds sample tubes and spins during operation\n  description: A large, flat, circular disc-shaped component located centrally within the centrifuge housing. It is the largest part in its sub-assembly (57% size rank) and serves as the primary rotating element."
+  }
+}

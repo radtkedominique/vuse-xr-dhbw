@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__76b9361f-be0e-541b-a357-7affcac8ba06",
+  "key": "d10ac57d0e621bafc4952feb0a2d2aee18044b2043679d06940366ca708bf5a5",
+  "judgement": {
+    "reason": "A bushing supporting a rotating shaft is a different part, not the control button on the control panel.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794633-XvO9wn55ZL8G4sRMZqeq",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1099,
+      "output": 234,
+      "reasoning": 174
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.79,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Control_Button_0\nPosition in tree: Housing_Assembly/Control_Panel\nKind: single part\nGenerated:\n  name: bushing\n  type: bushing\n  function: supports rotating shaft\n  description: cylindrical sleeve"
+  }
+}

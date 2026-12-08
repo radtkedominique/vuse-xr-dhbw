@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__cf6ee2a5-73e8-5d76-afcc-14fc6b36e230",
+  "key": "7e115c71c6f414f0257a66b2a476adbaa8f2f2c3cce61760a5873a1c74438c98",
+  "judgement": {
+    "reason": "The model describes a cushion inside the rotor bucket, not the LCD display on the control panel.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793321-fKZET7uQl4Ap9TzpZIvl",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1145,
+      "output": 257,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.04,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): LCD_Display\nPosition in tree: Housing_Assembly/Control_Panel\nKind: single part\nGenerated:\n  name: cushion\n  type: cushion\n  function: holds and cushions samples inside the rotor bucket\n  description: A flat, rectangular pad or block located inside the centrifuge bucket/rotor assembly. It appears to be a cushion or insert used to secure test tubes or microplates during operation. Multiple identical instances likely exist around the rotor."
+  }
+}

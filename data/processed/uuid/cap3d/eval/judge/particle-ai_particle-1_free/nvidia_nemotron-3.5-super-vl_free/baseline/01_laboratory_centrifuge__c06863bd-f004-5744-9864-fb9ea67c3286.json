@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__c06863bd-f004-5744-9864-fb9ea67c3286",
+  "key": "faaef538bf1f1649142fb24a709f1106fb1bc004791a94fd9dc5297f44b0e178",
+  "judgement": {
+    "reason": "The generated name and description refer to a base foot, while the correct part is a rear cooling vent on the housing assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793299-913dBdEkT5mNDFjuENzu",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1129,
+      "output": 256,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.52,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_18\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Foot\n  type: mechanical\n  function: Support and stability at the base corners\n  description: A small vertical rectangular block located at the four corners of the centrifuge base, likely serving as a foot or bumper to stabilize the unit and protect surfaces."
+  }
+}

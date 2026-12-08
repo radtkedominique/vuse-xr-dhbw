@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__5a41c995-bf80-50e8-8bbf-357d8f66f8a8",
+  "key": "35e088e34d81c2477a762b1f4a94dc8e4b4e3e27a0555817455b2be527184fdb",
+  "judgement": {
+    "reason": "The generated name and description clearly refer to the floor/base of the rotor chamber, matching Rotor_Chamber_Floor.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793982-h6SJxFtcAc7Jh3fl8R03",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1122,
+      "output": 188,
+      "reasoning": 132
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.28,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_Chamber_Floor\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: base plate\n  type: structural component\n  function: forms the bottom surface of the rotor chamber or sample holder\n  description: A large, flat, circular disc serving as the base or floor of the centrifuge assembly."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__6b457431-0ff6-56b5-ba72-bc3e17232cb9",
+  "key": "fb675660a67deba134e71a0e5b3aa643e4b49f2abe82c77c9b936bbc7075bc3f",
+  "judgement": {
+    "reason": "The generated name refers to a central rotor cap, not the cap of sample tube 3.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793234-lsBOiPXVVUe2Lkk8mbvl",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1127,
+      "output": 250,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.08,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Cap_3\nPosition in tree: Rotor_Assembly/Sample_Tube_3\nKind: single part\nGenerated:\n  name: Rotor Cap\n  type: cover\n  function: covers the central rotor spindle or nut\n  description: A short, cylindrical cap located at the top center of the centrifuge assembly, sitting atop the central rotor hub."
+  }
+}

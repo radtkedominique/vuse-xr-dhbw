@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__191f17dd-50ea-50e5-899c-dcf2c6a4c246",
+  "key": "a84ec3e1daced5df85d9ce3492aa0cdee0808eb95d2868b5b5ba38e87b09f5f9",
+  "judgement": {
+    "reason": "The generated name 'Screw' clearly identifies the same screw part in the housing assembly, just without the housing qualifier.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794283-deyJuqR3AvMjXbfb1y2j",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1139,
+      "output": 255,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.04,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_Screw_1_Screw  (also: Housing_Screw_1)\nPosition in tree: Housing_Assembly/Housing_Screw_1\nKind: single part\nGenerated:\n  name: Screw\n  type: fastener\n  function: secures housing or base components\n  description: A small machine screw with a Phillips head and threaded shaft, likely one of a pair used to assemble the centrifuge housing or base."
+  }
+}

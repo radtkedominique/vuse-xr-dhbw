@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__483fe218-cae4-580f-8576-b6a1025f14ca",
+  "key": "956f7a20da37b9618a8080e106b8c7745cc248c5a25b73d3c08fc83328e91789",
+  "judgement": {
+    "reason": "The generated name 'lid' clearly refers to the Lid_Assembly and correctly describes the top cover sub-assembly.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793975-H5cAVD5UbyPW2C2bUFTS",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1140,
+      "output": 170,
+      "reasoning": 116
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.02,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Lid_Assembly\nPosition in tree: (top level)\nKind: sub-assembly of 3 parts\nGenerated:\n  name: lid\n  type: cover\n  function: encloses the rotor chamber\n  description: The top cover of the centrifuge, shown highlighted in orange. It appears to be a sub-assembly consisting of the main lid panel and small attachment features (likely hinges or latches) visible in the isolated views."
+  }
+}

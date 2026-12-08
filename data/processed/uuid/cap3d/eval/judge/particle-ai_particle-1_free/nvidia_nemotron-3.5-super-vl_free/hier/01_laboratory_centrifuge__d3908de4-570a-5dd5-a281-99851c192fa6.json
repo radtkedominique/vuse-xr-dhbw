@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__d3908de4-570a-5dd5-a281-99851c192fa6",
+  "key": "195ea9ec3b56a9637215bb6b90cb4e2b2e81116ea1e64f4b050e9741daa0765d",
+  "judgement": {
+    "reason": "The generated name 'centrifuge rotor' directly matches the Rotor_Assembly sub-assembly and its stated function fits.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794164-KD7756D3U7PYrWiRJdWs",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1125,
+      "output": 169,
+      "reasoning": 114
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.5,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_Assembly\nPosition in tree: (top level)\nKind: sub-assembly of 27 parts\nGenerated:\n  name: centrifuge rotor\n  type: rotor assembly\n  function: holds sample tubes during centrifugation\n  description: A circular sub-assembly featuring a central hub and multiple upright tube holders arranged radially, designed to spin samples at high speed."
+  }
+}

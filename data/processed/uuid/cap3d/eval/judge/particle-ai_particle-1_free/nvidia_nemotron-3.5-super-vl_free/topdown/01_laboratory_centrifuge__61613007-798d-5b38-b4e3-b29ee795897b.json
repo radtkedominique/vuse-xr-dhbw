@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__61613007-798d-5b38-b4e3-b29ee795897b",
+  "key": "6c11bdf8248dc4a6aa242a5d97943a4475e4b68e09f4344102542e59e2cc4b95",
+  "judgement": {
+    "reason": "The generated name 'machine screw' is a general synonym for the housing screw and clearly identifies the same fastener.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794990-vyGg6me1o09W1gBfKIGc",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1126,
+      "output": 252,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.74,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_Screw_2_Screw  (also: Housing_Screw_2)\nPosition in tree: Housing_Assembly/Housing_Screw_2\nKind: single part\nGenerated:\n  name: machine screw\n  type: hardware\n  function: Fastener for the enclosure assembly\n  description: A Phillips head machine screw used to fasten the enclosure halves together."
+  }
+}

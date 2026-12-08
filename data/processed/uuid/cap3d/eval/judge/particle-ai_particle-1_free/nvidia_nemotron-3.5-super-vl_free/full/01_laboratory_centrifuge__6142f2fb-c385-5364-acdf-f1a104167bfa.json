@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__6142f2fb-c385-5364-acdf-f1a104167bfa",
+  "key": "f52d5f879a2e7042c50a3520f823e3f987fe82ed7ac41ab7677b9488b8f34389",
+  "judgement": {
+    "reason": "The generated name describes a holder that contains sample tubes, not the sample tube itself.",
+    "category": "neighbor_part",
+    "score": 1,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793681-pp3UIebUnKncTcvIM0kD",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1130,
+      "output": 249,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.44,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Sample_Tube_7\nPosition in tree: Rotor_Assembly\nKind: sub-assembly of 2 parts\nGenerated:\n  name: tube holder\n  type: component\n  function: holds sample tubes in the rotor\n  description: A cylindrical holder with a white body and dark blue top rim, one of several identical units arranged in a circular pattern on the centrifuge rotor."
+  }
+}

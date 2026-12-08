@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__c369c3bc-93f1-5a0e-b2ff-d91d01c880b8",
+  "key": "116f5f58e1ce137f7509eda06c4130860f79c7327988aeb246e1af43d3213dab",
+  "judgement": {
+    "reason": "Names a rotor-level cap rather than the cap on sample tube 8; the described spindle-covering function belongs to a different part.",
+    "category": "neighbor_part",
+    "score": 1,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793303-U71U07cduUFHiEIAO3e8",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1122,
+      "output": 266,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.83,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Cap_8\nPosition in tree: Rotor_Assembly/Sample_Tube_8\nKind: single part\nGenerated:\n  name: rotor cap\n  type: fastener\n  function: secures the rotor to the drive shaft\n  description: A small cylindrical cap located at the top center of the rotor assembly, covering the spindle."
+  }
+}

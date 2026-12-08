@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__cdd68e25-cf67-55c0-98b4-f7591629dc5d",
+  "key": "cfcf9e58791e4cf2087daa58e309ce72b0c21649830fc27cbfc2fd58d4039b79",
+  "judgement": {
+    "reason": "The model named a base foot, a different part from the control panel button.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793795-tlZQfmpdIwJjy7vCRfXp",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1114,
+      "output": 139,
+      "reasoning": 84
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.24,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Control_Button_1\nPosition in tree: Housing_Assembly/Control_Panel\nKind: single part\nGenerated:\n  name: foot\n  type: fastener\n  function: support\n  description: A small cylindrical foot located at the corners of the centrifuge base to support the unit and protect surfaces."
+  }
+}

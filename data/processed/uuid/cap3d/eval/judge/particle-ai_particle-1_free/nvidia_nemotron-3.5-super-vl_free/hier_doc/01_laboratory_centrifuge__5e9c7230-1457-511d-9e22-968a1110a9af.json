@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__5e9c7230-1457-511d-9e22-968a1110a9af",
+  "key": "60c3300f97cc002bbb52771eafb20a284db0744e84403feb1101e45f96b0c7aa",
+  "judgement": {
+    "reason": "The generated name refers to a screw, a different part, not the rear cooling vent.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794337-o5lyDPGy06P4pP3VqnSP",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1101,
+      "output": 238,
+      "reasoning": 188
+    },
+    "cost_usd": 0.0,
+    "seconds": 6.94,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_14\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Screw\n  type: Fastener\n  function: Fastener holding housing components together\n  description: Screw"
+  }
+}

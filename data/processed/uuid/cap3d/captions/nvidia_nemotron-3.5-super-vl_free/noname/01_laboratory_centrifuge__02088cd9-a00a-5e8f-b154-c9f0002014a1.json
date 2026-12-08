@@ -1,0 +1,38 @@
+{
+  "part_id": "01_laboratory_centrifuge__02088cd9-a00a-5e8f-b154-c9f0002014a1",
+  "caption": {
+    "name": "standoff",
+    "type": "mounting post",
+    "function": "secures internal components or PCB within the enclosure",
+    "description": "A vertical cylindrical post with a wider top flange, highlighted in orange. It sits inside the transparent enclosure and likely serves as a mounting point. Multiple identical posts appear to exist in the assembly.",
+    "confidence": 0.9
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "noname",
+    "variant_cfg": {
+      "input_views": "part+highlight",
+      "asset_name": false
+    },
+    "input_views": "part+highlight",
+    "group": "01_laboratory_centrifuge__d3908de4-570a-5dd5-a281-99851c192fa6",
+    "structure": null,
+    "document": null,
+    "asset_caption": null,
+    "parent_caption": null,
+    "prompt": "You see renders of one part of a 3D model of an object.\nImage 1: 8 views of the isolated part.\nImage 2: the same 8 views of the whole object, with the part highlighted in orange and the rest transparent.\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 26.9,
+    "tokens": {
+      "input": 1159,
+      "output": 1279,
+      "thinking": 1196,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795624129-qZrlULrnxVNaCDENN55p"
+    },
+    "created": "2026-11-25T16:29:16+00:00"
+  }
+}

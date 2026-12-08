@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__3bd68110-4d63-5121-8f28-fe242d6287dc",
+  "key": "576aa91c20d42730373a79fc9b406c1416348d5cf6a659dc9f6ad52c53f125ca",
+  "judgement": {
+    "reason": "'base' is a direct synonym for Housing_Base and the description matches the bottom plate of the housing assembly.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793436-k63AkqimRSx3whWILz9u",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "doc",
+    "tokens": {
+      "input": 1125,
+      "output": 169,
+      "reasoning": 115
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.33,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_Base\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: base\n  type: housing assembly component\n  function: forms the bottom floor of the rotor chamber/housing\n  description: A flat, square plate with rounded corners located at the bottom of the centrifuge chamber, serving as the base of the housing assembly."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__64d0e556-66a7-5c3c-a700-ed1138da50b6",
+  "key": "b7ccb28a6be044e9b7b026025af95fadd8aca494816f8eccac79b46b283e1b61",
+  "judgement": {
+    "reason": "The generated name 'lid' describes a cover enclosing the chamber, not the chamber's upper rim; it is an adjacent/enclosing part.",
+    "category": "neighbor_part",
+    "score": 1,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794007-yHjKAEC48MoWrIOyWS3M",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1110,
+      "output": 261,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.98,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Chamber_Upper_Rim\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: lid\n  type: cover\n  function: encloses the centrifuge chamber\n  description: A flat, ring-shaped cover that sits on top of the centrifuge housing."
+  }
+}

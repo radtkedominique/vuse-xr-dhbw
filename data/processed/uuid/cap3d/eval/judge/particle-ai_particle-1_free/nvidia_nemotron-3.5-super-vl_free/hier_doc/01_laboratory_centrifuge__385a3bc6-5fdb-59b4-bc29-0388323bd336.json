@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__385a3bc6-5fdb-59b4-bc29-0388323bd336",
+  "key": "6b2d9c0c2f7054b4399f1aeffc5a590832ac40419dcbda8e8e60150082e54947",
+  "judgement": {
+    "reason": "Locking nut is a direct synonym for Rotor_LockingNut, the fastener securing the rotor.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794300-PzIXkXXLjlwKkSan3xDl",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1122,
+      "output": 84,
+      "reasoning": 26
+    },
+    "cost_usd": 0.0,
+    "seconds": 0.71,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_LockingNut\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: locking nut\n  type: fastener\n  function: secures the rotor assembly to the central spindle\n  description: A small hexagonal nut located at the top center of the centrifuge, used to fasten the rotor in place."
+  }
+}

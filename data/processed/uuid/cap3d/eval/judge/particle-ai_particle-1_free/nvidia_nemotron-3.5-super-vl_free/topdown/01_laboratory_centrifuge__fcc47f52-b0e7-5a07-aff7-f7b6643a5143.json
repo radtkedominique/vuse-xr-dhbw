@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__fcc47f52-b0e7-5a07-aff7-f7b6643a5143",
+  "key": "a32e0e002da445dc0472fd08a132417f7cda0cd316a8ac717813997f8cb9da2b",
+  "judgement": {
+    "reason": "The name 'front panel' plausibly matches the housing end/front casing part, but the description wrongly identifies the object as a bench power supply.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795145-oP4rz43LaLuFIQdNg4uw",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1134,
+      "output": 260,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.64,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_End_-0.23\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: front panel\n  type: panel\n  function: Houses the user interface components (LCD screen, buttons) and forms the front face of the instrument's casing.\n  description: The front panel of the bench power supply enclosure, serving as the mounting surface for the display and control interface."
+  }
+}

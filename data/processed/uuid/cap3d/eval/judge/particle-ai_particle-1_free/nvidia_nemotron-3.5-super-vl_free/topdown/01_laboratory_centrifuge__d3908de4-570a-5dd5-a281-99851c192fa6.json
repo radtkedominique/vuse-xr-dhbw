@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__d3908de4-570a-5dd5-a281-99851c192fa6",
+  "key": "9567aa056dc90f61ed267064920c964f6fe29938f6d7fab5ef7d5f411b62321f",
+  "judgement": {
+    "reason": "The generated name 'fan' identifies a cooling component, not the centrifuge rotor assembly; the function and description also describe a different part.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795113-od4M10rCc1t6BIVACPxP",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1140,
+      "output": 259,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 8.07,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_Assembly\nPosition in tree: (top level)\nKind: sub-assembly of 27 parts\nGenerated:\n  name: fan\n  type: mechanical\n  function: Cooling or ventilation for internal electronics.\n  description: A circular internal component, likely a cooling fan or blower assembly, located centrally within the chassis. It features a black base with multiple vertical posts and blue tops, consistent with a fan guard or blade structure."
+  }
+}

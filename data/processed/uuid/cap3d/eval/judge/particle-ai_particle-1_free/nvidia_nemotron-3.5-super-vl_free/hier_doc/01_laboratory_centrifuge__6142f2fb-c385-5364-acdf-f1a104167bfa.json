@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__6142f2fb-c385-5364-acdf-f1a104167bfa",
+  "key": "ecb5a1eafd48409f5d88acd94400ed4af773b42a40678af1c77d430e8293afaf",
+  "judgement": {
+    "reason": "The generated name 'sample tube' clearly matches the correct part Sample_Tube_7, a sample tube sub-assembly in the rotor.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794342-liN5dibqUIkCUPI3YXrL",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1144,
+      "output": 258,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.61,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Sample_Tube_7\nPosition in tree: Rotor_Assembly\nKind: sub-assembly of 2 parts\nGenerated:\n  name: sample tube\n  type: component\n  function: Holds liquid samples for separation by rotation in the centrifuge.\n  description: One of the eight identical sample tubes located in the rotor assembly. It consists of a body and a cap, matching the document's description of 'sample tubes (body plus cap)'."
+  }
+}

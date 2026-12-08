@@ -1,0 +1,38 @@
+{
+  "part_id": "01_laboratory_centrifuge__43be2ae5-5ab2-5170-8d9e-d38257dc1fc2",
+  "caption": {
+    "name": "standoff",
+    "type": "cylinder",
+    "function": "spacing",
+    "description": "A vertical cylindrical post used to separate or support components within the assembly.",
+    "confidence": 0.9
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "noname",
+    "variant_cfg": {
+      "input_views": "part+highlight",
+      "asset_name": false
+    },
+    "input_views": "part+highlight",
+    "group": "01_laboratory_centrifuge__8c059d68-9468-55b3-92ec-e99b922151e7",
+    "structure": null,
+    "document": null,
+    "asset_caption": null,
+    "parent_caption": null,
+    "prompt": "You see renders of one part of a 3D model of an object.\nImage 1: 8 views of the isolated part.\nImage 2: the same 8 views of the whole object, with the part highlighted in orange and the rest transparent.\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 23.9,
+    "tokens": {
+      "input": 1159,
+      "output": 2637,
+      "thinking": 2587,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795688592-s94B5efcq6k3dnvl3Qmy"
+    },
+    "created": "2026-11-26T10:23:36+00:00"
+  }
+}

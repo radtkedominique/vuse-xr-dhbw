@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__c27df6ae-dcc5-526f-912f-daad22c69a07",
+  "key": "4be41f64d6aef6529fb2012cb52c73348bb13d1f1c744e8ccde347fc04d336f2",
+  "judgement": {
+    "reason": "The generated name describes a cushioning/sealing ring at the base of the tube holders, not the tube socket itself.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793774-h4z1lQ3Z6PqtYOJOJAgn",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1168,
+      "output": 255,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.84,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_TubeSocket_3\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: Rotor grommet\n  type: part\n  function: Cushioning or sealing ring at the base of tube holders in the centrifuge rotor\n  description: A grey, ring-shaped component located at the base of the white tube holders within the black rotor assembly. It appears to act as a cushion or seal for the test tubes. Since there are multiple identical tubes in the rotor, this refers to one instance of this repeated part."
+  }
+}

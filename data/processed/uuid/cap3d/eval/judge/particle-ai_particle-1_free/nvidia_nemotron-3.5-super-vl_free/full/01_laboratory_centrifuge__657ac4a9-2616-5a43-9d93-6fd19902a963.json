@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__657ac4a9-2616-5a43-9d93-6fd19902a963",
+  "key": "0149ec35ee8defd3e035e081f47931505ccba49df34e2e1a2a2fa1b3abf596dd",
+  "judgement": {
+    "reason": "The generated name refers to a lid latch, an adjacent lid-securing part, not the hinge bracket.",
+    "category": "neighbor_part",
+    "score": 1,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793694-l5KAPnOxnoTYtcprsPhi",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1128,
+      "output": 254,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 7.49,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Hinge_Bracket_0.145\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: lid latch\n  type: fastener\n  function: secures the centrifuge lid to the base\n  description: A small rectangular block located at the corners of the top rim, likely one of several identical latches used to clamp the lid shut."
+  }
+}

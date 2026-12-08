@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__c51a75fd-1202-56d4-8d2d-c5935d73941a",
+  "key": "403cbc76214d99922aa70694d35f153e332169273bdec6be151c69b6447a3caa",
+  "judgement": {
+    "reason": "The generated name 'foot' is a direct synonym for the correct part Rubber_Foot_2, and the support function fits.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793313-DzZ4h7ccV6dbbh1B1yoV",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1091,
+      "output": 154,
+      "reasoning": 97
+    },
+    "cost_usd": 0.0,
+    "seconds": 6.3,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rubber_Foot_2\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: foot\n  type: foot\n  function: support\n  description: cylindrical foot"
+  }
+}

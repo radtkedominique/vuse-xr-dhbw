@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__126b7851-0216-5000-86bc-1174b0ee192f",
+  "key": "8832a8b583a6b6f763979e4c575b190c509bc528752860f6a66b82d3f703bff3",
+  "judgement": {
+    "reason": "The model names a drive coupling on the motor shaft, not the cap of sample tube 4; a centrifuge has no blade assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794518-nWw017hjyPGO0cD7MDKW",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1113,
+      "output": 135,
+      "reasoning": 68
+    },
+    "cost_usd": 0.0,
+    "seconds": 8.39,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Cap_4\nPosition in tree: Rotor_Assembly/Sample_Tube_4\nKind: single part\nGenerated:\n  name: drive coupling\n  type: coupling\n  function: transmits rotational motion from motor to blade assembly\n  description: short cylindrical component located centrally on the output shaft"
+  }
+}

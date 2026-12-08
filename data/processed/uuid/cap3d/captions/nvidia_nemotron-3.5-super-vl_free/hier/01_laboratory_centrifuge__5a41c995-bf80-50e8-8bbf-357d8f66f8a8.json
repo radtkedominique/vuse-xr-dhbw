@@ -1,0 +1,39 @@
+{
+  "part_id": "01_laboratory_centrifuge__5a41c995-bf80-50e8-8bbf-357d8f66f8a8",
+  "caption": {
+    "name": "base plate",
+    "type": "structural component",
+    "function": "forms the bottom surface of the rotor chamber or sample holder",
+    "description": "A large, flat, circular disc serving as the base or floor of the centrifuge assembly.",
+    "confidence": 0.9
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "hier",
+    "variant_cfg": {
+      "input_views": "part+highlight",
+      "asset_name": true,
+      "hierarchy": true
+    },
+    "input_views": "part+highlight",
+    "group": "01_laboratory_centrifuge__01684e36-5610-564a-bbdf-f7ce61d5cc7c",
+    "structure": "Structure facts from the CAD scene graph:\nLevel 2 of 3 in the assembly tree.\nParent sub-assembly contains 36 parts; no other part there has identical dimensions.\nSize: 75.8 % of the whole object, rank 7 of 36 among siblings. Shape: flat (15:15:1).",
+    "document": null,
+    "asset_caption": null,
+    "parent_caption": null,
+    "prompt": "You see renders of one part of a 3D model of a laboratory centrifuge.\nImage 1: 8 views of the isolated part.\nImage 2: the same 8 views of the whole laboratory centrifuge, with the part highlighted in orange and the rest transparent.\n\nStructure facts from the CAD scene graph:\nLevel 2 of 3 in the assembly tree.\nParent sub-assembly contains 36 parts; no other part there has identical dimensions.\nSize: 75.8 % of the whole object, rank 7 of 36 among siblings. Shape: flat (15:15:1).\nUse these structure facts as hints.\n\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 11.6,
+    "tokens": {
+      "input": 1240,
+      "output": 1504,
+      "thinking": 1440,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795698834-yFOTIY2eSUzNCjl4wToO"
+    },
+    "created": "2026-11-26T13:14:06+00:00"
+  }
+}

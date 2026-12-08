@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__76eb7bb2-843a-525c-9e98-2cfc17244887",
+  "key": "004c7b62563b8843318b83b07cb555560ea1d6efe1fe859e1d680a3450efa284",
+  "judgement": {
+    "reason": "The model describes a central spindle cap on the drive shaft, not the cap of sample tube 7 in the rotor.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793251-WVrYjpavtcnTiKhGQykr",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1130,
+      "output": 215,
+      "reasoning": 152
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.83,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Cap_7\nPosition in tree: Rotor_Assembly/Sample_Tube_7\nKind: single part\nGenerated:\n  name: spindle cap\n  type: cover\n  function: covers the top of the central drive shaft/spindle\n  description: A short, cylindrical cap located at the top center of the centrifuge rotor assembly, sitting directly on the spindle axis."
+  }
+}

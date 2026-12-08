@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__483fe218-cae4-580f-8576-b6a1025f14ca",
+  "key": "e27462cbb20b5982899d68f0401a9f31718fa8b82c72c5f7ef44ded967d559d5",
+  "judgement": {
+    "reason": "'Top cover' is a clear synonym for the lid assembly of the centrifuge.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794893-4hYVDugP7Fh6jszfqAR5",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1105,
+      "output": 142,
+      "reasoning": 94
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.17,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Lid_Assembly\nPosition in tree: (top level)\nKind: sub-assembly of 3 parts\nGenerated:\n  name: top cover\n  type: housing\n  function: encloses the top of the instrument and protects internal components\n  description: top cover"
+  }
+}

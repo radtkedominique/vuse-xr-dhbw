@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__c06863bd-f004-5744-9864-fb9ea67c3286",
+  "key": "80e75518c95be93bae626b6129fdf155e4fa5b2d5f1d4b68ea4a6ccec389dc11",
+  "judgement": {
+    "reason": "The generated name refers to a corner bracket, not the rear cooling vent; it names a different housing component.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795075-PelghYlcBIjaBRZ7eFyq",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1114,
+      "output": 253,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 3.41,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_18\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: corner bracket\n  type: enclosure_component\n  function: Structural reinforcement or corner protection for the enclosure.\n  description: A thin vertical bracket located at the corners of the enclosure."
+  }
+}

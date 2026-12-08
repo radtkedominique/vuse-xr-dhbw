@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__78764f09-e39d-595f-a2a9-9685623dc322",
+  "key": "c91851bb8b2e44e034130ca1525195148de804a351e69ef24da66ba28c469166",
+  "judgement": {
+    "reason": "The generated name refers to a side panel stiffener, not the rear cooling vent; it names a different housing part.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794391-kaZJ01DSDoQhb0ztVFnM",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1106,
+      "output": 255,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.66,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_13\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: side panel stiffener\n  type: structural part\n  function: structural reinforcement of the housing side panel\n  description: side panel stiffener"
+  }
+}

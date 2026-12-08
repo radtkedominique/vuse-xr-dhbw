@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__074917b0-8b85-5262-90c8-fcb929826289",
+  "key": "28284c84eb8c92ba1d8ab27771242089a312c3d9ac6885077addb8e3ddda95eb",
+  "judgement": {
+    "reason": "The generated name describes an internal chassis standoff, not the sample tube in the rotor assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794863-7tUyHYp9284sPttDXgSk",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1154,
+      "output": 250,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.62,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Sample_Tube_8\nPosition in tree: Rotor_Assembly\nKind: sub-assembly of 2 parts\nGenerated:\n  name: standoff\n  type: mechanical fastener / spacer\n  function: Structural support / spacing for internal components\n  description: A cylindrical mounting post or standoff located internally within the chassis. It features a white body with a distinct darker top rim (visible in isolation) and appears to serve as a structural support or spacer for internal components, likely a PCB or cover."
+  }
+}

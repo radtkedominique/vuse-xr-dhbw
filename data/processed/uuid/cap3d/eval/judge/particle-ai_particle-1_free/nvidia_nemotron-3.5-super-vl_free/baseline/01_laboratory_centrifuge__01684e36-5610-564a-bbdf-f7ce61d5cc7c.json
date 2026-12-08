@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__01684e36-5610-564a-bbdf-f7ce61d5cc7c",
+  "key": "37a94419ed7e1988955de0b1fbe1999bd32246cef574f5dd569344aa4535bed8",
+  "judgement": {
+    "reason": "The generated name 'Main Housing' clearly refers to the whole housing assembly, matching Housing_Assembly.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795625045-oddl5Yrm5IGJBOLlPpR1",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1142,
+      "output": 176,
+      "reasoning": 125
+    },
+    "cost_usd": 0.0,
+    "seconds": 17.21,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_Assembly\nPosition in tree: (top level)\nKind: sub-assembly of 39 parts\nGenerated:\n  name: Main Housing\n  type: enclosure\n  function: Protective outer shell containing the motor, rotor chamber, and control interface\n  description: The primary structural enclosure of the centrifuge, featuring a top opening for the rotor, side ventilation grilles, feet for stability, and a front control panel with a display and buttons."
+  }
+}

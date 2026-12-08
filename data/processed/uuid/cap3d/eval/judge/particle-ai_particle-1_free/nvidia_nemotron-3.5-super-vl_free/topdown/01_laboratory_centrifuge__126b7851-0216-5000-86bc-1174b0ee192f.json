@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__126b7851-0216-5000-86bc-1174b0ee192f",
+  "key": "ab66bc2eddd4fa78d46c1de6fdff94a6761295447b6b01eb56cac23e3a39b23f",
+  "judgement": {
+    "reason": "The model names an internal mounting post near the fan, not the sample tube cap.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794865-0pLy2pzuQdVX4hEsfFQ3",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1130,
+      "output": 255,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.32,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Cap_4\nPosition in tree: Rotor_Assembly/Sample_Tube_4\nKind: single part\nGenerated:\n  name: standoff\n  type: standoff\n  function: Mounting post or spacer for internal components\n  description: A cylindrical mounting post or spacer used to separate or secure internal components, likely one of several identical posts near the fan assembly."
+  }
+}

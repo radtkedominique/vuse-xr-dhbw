@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__f00ddc74-395a-54aa-91bb-171da460b737",
+  "key": "50f3f622d9de05cc28a08760cacf3ce38a2b3a667d25d412206a355505430277",
+  "judgement": {
+    "reason": "The part is a rear cooling vent, but the generated name specifies a side ventilation grille, indicating a different vent location.",
+    "category": "neighbor_part",
+    "score": 1,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795123-Y5rUzijvPX04BpE8UnHK",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1141,
+      "output": 257,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.59,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_6\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Side ventilation grille\n  type: enclosure_feature\n  function: Ventilation\n  description: A thin, vertical rectangular strip located on the side panel of the enclosure. It appears to be a ventilation grille or vent cover, likely one of several identical parts used for airflow on the sides of the unit."
+  }
+}

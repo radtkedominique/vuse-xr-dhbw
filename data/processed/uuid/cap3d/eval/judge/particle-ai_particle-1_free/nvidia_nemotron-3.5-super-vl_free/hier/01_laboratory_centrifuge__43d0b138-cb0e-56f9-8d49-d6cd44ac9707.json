@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__43d0b138-cb0e-56f9-8d49-d6cd44ac9707",
+  "key": "0ba4e7b6fd516519ec2af07345a4e518e479b959b1a2bba83a7cef7868bacea7",
+  "judgement": {
+    "reason": "The model named a machine screw, but the correct part is a rear cooling vent; this is a different component.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793936-Whwo5wIZQARVIOGf0AF7",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1120,
+      "output": 254,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.26,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_11\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: machine screw\n  type: fastener\n  function: secures housing or sub-assembly components\n  description: elongated threaded fastener with a flat/countersunk head, one of 20 identical parts in the assembly"
+  }
+}

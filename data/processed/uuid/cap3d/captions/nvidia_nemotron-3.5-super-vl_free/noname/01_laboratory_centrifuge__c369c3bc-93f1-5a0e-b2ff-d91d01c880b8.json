@@ -1,0 +1,38 @@
+{
+  "part_id": "01_laboratory_centrifuge__c369c3bc-93f1-5a0e-b2ff-d91d01c880b8",
+  "caption": {
+    "name": "standoff",
+    "type": "fastener",
+    "function": "spacing",
+    "description": "A short cylindrical spacer located at the top corner of the internal assembly, likely used to separate or support components within the enclosure. Multiple identical parts likely exist at the corners.",
+    "confidence": 0.7
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "noname",
+    "variant_cfg": {
+      "input_views": "part+highlight",
+      "asset_name": false
+    },
+    "input_views": "part+highlight",
+    "group": "01_laboratory_centrifuge__074917b0-8b85-5262-90c8-fcb929826289",
+    "structure": null,
+    "document": null,
+    "asset_caption": null,
+    "parent_caption": null,
+    "prompt": "You see renders of one part of a 3D model of an object.\nImage 1: 8 views of the isolated part.\nImage 2: the same 8 views of the whole object, with the part highlighted in orange and the rest transparent.\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 70.1,
+    "tokens": {
+      "input": 1159,
+      "output": 2713,
+      "thinking": 2643,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795690195-E9IkIkc3oQNX5Xpelgnh"
+    },
+    "created": "2026-11-26T10:50:40+00:00"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__76255d1d-1ad8-5061-b098-63e8875148ca",
+  "key": "8d753670bac43b0054a23b2d03eb7265d94b2ece3dbf4dd4aa0252c0285278a6",
+  "judgement": {
+    "reason": "A standoff is a different part, not the sample tube cap; the fan sub-assembly claim is invented.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795011-PUf0IC7YDEiBp5XBL9NV",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1116,
+      "output": 254,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 6.58,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Cap_5\nPosition in tree: Rotor_Assembly/Sample_Tube_5\nKind: single part\nGenerated:\n  name: standoff\n  type: fastener\n  function: Provides spacing and mounting support within the fan sub-assembly.\n  description: A short, cylindrical mounting post or spacer."
+  }
+}

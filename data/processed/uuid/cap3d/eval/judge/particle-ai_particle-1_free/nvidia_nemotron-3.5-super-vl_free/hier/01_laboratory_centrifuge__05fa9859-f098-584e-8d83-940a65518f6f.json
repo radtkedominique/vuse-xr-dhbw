@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__05fa9859-f098-584e-8d83-940a65518f6f",
+  "key": "087e29801d3c0ea6196cf83b08fb0f35fa00129acfaffe7764310e7d73688c31",
+  "judgement": {
+    "reason": "The generated name 'foot' clearly refers to the rubber foot, matching the correct part and its vibration-damping support function.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793866-M4SXcIBeda4Bpii7ZrhD",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1101,
+      "output": 186,
+      "reasoning": 130
+    },
+    "cost_usd": 0.0,
+    "seconds": 17.1,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rubber_Foot_3\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: foot\n  type: rubber foot\n  function: vibration damping and support\n  description: small cylindrical foot located at the base corners"
+  }
+}

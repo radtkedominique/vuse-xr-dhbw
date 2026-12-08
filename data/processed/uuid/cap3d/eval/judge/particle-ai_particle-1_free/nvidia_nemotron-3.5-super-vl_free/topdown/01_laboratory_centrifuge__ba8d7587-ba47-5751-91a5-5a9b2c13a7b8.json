@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__ba8d7587-ba47-5751-91a5-5a9b2c13a7b8",
+  "key": "61d993fd6a9453fe281848c736bc79a499c95f72903534e5e9725caa590776ea",
+  "judgement": {
+    "reason": "The correct part is an end housing/panel, while the generated name refers to a side panel, a neighboring enclosure part.",
+    "category": "neighbor_part",
+    "score": 1,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795070-gi178P3JawADDRkFMpxM",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1127,
+      "output": 257,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 7.1,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_End_0.23\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Side Panel\n  type: enclosure_part\n  function: Houses internal components and provides ventilation on the side of the bench power supply.\n  description: A vented side panel of the enclosure, likely one of two identical side covers featuring horizontal ventilation slots."
+  }
+}

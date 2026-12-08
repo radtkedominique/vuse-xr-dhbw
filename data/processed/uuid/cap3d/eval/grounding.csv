@@ -1,0 +1,582 @@
+part_id,asset,model,variant,query,rank,n_candidates,hit1,hit3,rr,random_hit1,top1
+01_laboratory_centrifuge__01684e36-5610-564a-bbdf-f7ce61d5cc7c,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,housing assembly,8,83,0,0,0.125,0.012,Foot
+01_laboratory_centrifuge__02088cd9-a00a-5e8f-b154-c9f0002014a1,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,sample tube,3,83,0,1,0.3333,0.0964,tube holder
+01_laboratory_centrifuge__03845ea5-6294-5fd6-af77-e37fd55377c3,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rear cooling vent,1,83,1,1,1.0,0.241,Side Panel
+01_laboratory_centrifuge__04321abf-6af8-5f59-9d32-e4927215182f,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rubber foot,1,83,1,1,1.0,0.0482,foot
+01_laboratory_centrifuge__05fa9859-f098-584e-8d83-940a65518f6f,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rubber foot,1,83,1,1,1.0,0.0482,foot
+01_laboratory_centrifuge__074917b0-8b85-5262-90c8-fcb929826289,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,sample tube,3,83,0,1,0.3333,0.0964,tube holder
+01_laboratory_centrifuge__126b7851-0216-5000-86bc-1174b0ee192f,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,tube cap,1,83,1,1,1.0,0.0964,spindle cap
+01_laboratory_centrifuge__1629e00b-7248-5ab5-9ca6-86a4492d3453,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rear cooling vent,1,83,1,1,1.0,0.241,Side Panel
+01_laboratory_centrifuge__18671e19-ded7-5f05-b137-b2f81c9f9a87,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,tube body,1,83,1,1,1.0,0.0964,tube holder
+01_laboratory_centrifuge__191f17dd-50ea-50e5-899c-dcf2c6a4c246,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,housing screw screw,1,83,1,1,1.0,0.0241,Screw
+01_laboratory_centrifuge__1a069784-f9a1-5ef4-87c6-b0ff41adb55b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rotor disc,2,83,0,1,0.5,0.012,Shaft
+01_laboratory_centrifuge__20405acd-500c-5a5d-a1b3-111f7f8ab711,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,lid hinge pin,1,83,1,1,1.0,0.0241,Lid latch pin
+01_laboratory_centrifuge__23a7d73f-eb41-5c38-beff-8ec03e314857,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rear cooling vent,1,83,1,1,1.0,0.241,Side Panel
+01_laboratory_centrifuge__2caae6ee-78e2-52c2-9002-455a35cab656,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,lid outer shell,13,83,0,0,0.0769,0.012,Lid
+01_laboratory_centrifuge__2e465b01-1e51-5848-ab6c-8c44f912dd6b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,housing side,42,83,0,0,0.0238,0.0241,Side Panel
+01_laboratory_centrifuge__305f3137-e6a7-53f7-be8b-2e0cb0dac29e,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,hinge bracket,2,83,0,1,0.5,0.0241,side bracket
+01_laboratory_centrifuge__37fdb9ce-8d48-5615-a085-86889c78c514,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,lid hinge pin,1,83,1,1,1.0,0.0241,Lid latch pin
+01_laboratory_centrifuge__385a3bc6-5fdb-59b4-bc29-0388323bd336,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rotor locking nut,1,83,1,1,1.0,0.012,nut
+01_laboratory_centrifuge__3bd68110-4d63-5121-8f28-fe242d6287dc,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,housing base,6,83,0,0,0.1667,0.012,Side Panel
+01_laboratory_centrifuge__43be2ae5-5ab2-5170-8d9e-d38257dc1fc2,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,tube body,1,83,1,1,1.0,0.0964,tube holder
+01_laboratory_centrifuge__43d0b138-cb0e-56f9-8d49-d6cd44ac9707,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rear cooling vent,1,83,1,1,1.0,0.241,Side Panel
+01_laboratory_centrifuge__47b0b6fe-2c44-50b7-ba8f-06c92c3a3e9e,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,tube body,1,83,1,1,1.0,0.0964,tube holder
+01_laboratory_centrifuge__483fe218-cae4-580f-8576-b6a1025f14ca,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,lid assembly,9,83,0,0,0.1111,0.012,lid latch
+01_laboratory_centrifuge__49e72537-d9bb-509b-8978-3bd155789f29,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rear cooling vent,1,83,1,1,1.0,0.241,Side Panel
+01_laboratory_centrifuge__4f36fbe8-b5de-543e-838c-682c13d9f986,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rubber foot,1,83,1,1,1.0,0.0482,foot
+01_laboratory_centrifuge__50773d23-55b1-58f6-aa04-a49c7046a1d8,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,control panel,1,83,1,1,1.0,0.012,Control panel
+01_laboratory_centrifuge__526cb6f1-9921-5507-b360-06163e258764,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rear cooling vent,1,83,1,1,1.0,0.241,Side Panel
+01_laboratory_centrifuge__5a208c87-06e2-588c-9fe5-6ca0b4007fa1,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,sample tube,3,83,0,1,0.3333,0.0964,tube holder
+01_laboratory_centrifuge__5a41c995-bf80-50e8-8bbf-357d8f66f8a8,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rotor chamber floor,3,83,0,1,0.3333,0.012,Side cover
+01_laboratory_centrifuge__5e9c7230-1457-511d-9e22-968a1110a9af,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rear cooling vent,1,83,1,1,1.0,0.241,Side Panel
+01_laboratory_centrifuge__5f001821-e8de-503a-8b4b-342f2475c8a7,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rotor tube socket,13,83,0,0,0.0769,0.0964,nut
+01_laboratory_centrifuge__5f216cef-8128-5da6-8813-f2ff53a0a850,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,tube body,1,83,1,1,1.0,0.0964,tube holder
+01_laboratory_centrifuge__6142f2fb-c385-5364-acdf-f1a104167bfa,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,sample tube,3,83,0,1,0.3333,0.0964,tube holder
+01_laboratory_centrifuge__61613007-798d-5b38-b4e3-b29ee795897b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,housing screw screw,1,83,1,1,1.0,0.0241,Screw
+01_laboratory_centrifuge__64c0cf1d-b440-58c1-9dd2-d8ed45f0aa8a,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rotor tube socket,13,83,0,0,0.0769,0.0964,nut
+01_laboratory_centrifuge__64d0e556-66a7-5c3c-a700-ed1138da50b6,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,chamber upper rim,34,83,0,0,0.0294,0.012,Sealing Ring
+01_laboratory_centrifuge__657ac4a9-2616-5a43-9d93-6fd19902a963,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,hinge bracket,2,83,0,1,0.5,0.0241,side bracket
+01_laboratory_centrifuge__6b457431-0ff6-56b5-ba72-bc3e17232cb9,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,tube cap,1,83,1,1,1.0,0.0964,spindle cap
+01_laboratory_centrifuge__6b696f6c-0e29-5ec9-b38c-6ec3e4819a15,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rear cooling vent,1,83,1,1,1.0,0.241,Side Panel
+01_laboratory_centrifuge__76255d1d-1ad8-5061-b098-63e8875148ca,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,tube cap,1,83,1,1,1.0,0.0964,spindle cap
+01_laboratory_centrifuge__769a6423-5c65-5e29-9a39-58a409c12642,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,housing side,42,83,0,0,0.0238,0.0241,Side Panel
+01_laboratory_centrifuge__76b9361f-be0e-541b-a357-7affcac8ba06,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,control button,14,83,0,0,0.0714,0.0241,Control panel
+01_laboratory_centrifuge__76eb7bb2-843a-525c-9e98-2cfc17244887,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,tube cap,1,83,1,1,1.0,0.0964,spindle cap
+01_laboratory_centrifuge__78764f09-e39d-595f-a2a9-9685623dc322,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rear cooling vent,1,83,1,1,1.0,0.241,Side Panel
+01_laboratory_centrifuge__880c4ebf-35a9-52cf-afe7-a7be2780a099,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,tube cap,1,83,1,1,1.0,0.0964,spindle cap
+01_laboratory_centrifuge__8c059d68-9468-55b3-92ec-e99b922151e7,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,sample tube,3,83,0,1,0.3333,0.0964,tube holder
+01_laboratory_centrifuge__91f80cb0-dfd9-591e-adac-3d5ce1e396ac,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rear cooling vent,1,83,1,1,1.0,0.241,Side Panel
+01_laboratory_centrifuge__93eec4aa-e933-5096-82dd-5611e3f37631,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,tube body,1,83,1,1,1.0,0.0964,tube holder
+01_laboratory_centrifuge__9a23ff39-430f-5709-805e-fb97241dd733,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rotor tube socket,13,83,0,0,0.0769,0.0964,nut
+01_laboratory_centrifuge__9c728ae2-08b9-5ab4-9fd4-ad8fc7e31731,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,tube cap,1,83,1,1,1.0,0.0964,spindle cap
+01_laboratory_centrifuge__9cb9d545-5fdf-5995-af4b-a54c5c3a3dae,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rear cooling vent,1,83,1,1,1.0,0.241,Side Panel
+01_laboratory_centrifuge__b0b2b213-55af-5c4d-9dbc-4e75429143e1,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rotor central hub,27,83,0,0,0.037,0.012,Shaft
+01_laboratory_centrifuge__b322ad26-1ebf-51df-86e7-c74d84728b1b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,lid latch,21,83,0,0,0.0476,0.012,side latch bar
+01_laboratory_centrifuge__b3ad185e-ac0f-5903-911b-9d78bf71c125,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,tube cap,1,83,1,1,1.0,0.0964,spindle cap
+01_laboratory_centrifuge__b47d75fd-0320-5b0f-aa04-c10b1fd2a081,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,tube body,1,83,1,1,1.0,0.0964,tube holder
+01_laboratory_centrifuge__ba8d7587-ba47-5751-91a5-5a9b2c13a7b8,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,housing end,1,83,1,1,1.0,0.0241,side cover
+01_laboratory_centrifuge__bc00a33e-dab8-54e2-b72a-0938be3f9943,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rear cooling vent,1,83,1,1,1.0,0.241,Side Panel
+01_laboratory_centrifuge__bc9e85e1-9665-5c6a-8738-46197b73579d,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rotor tube socket,13,83,0,0,0.0769,0.0964,nut
+01_laboratory_centrifuge__c06863bd-f004-5744-9864-fb9ea67c3286,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rear cooling vent,1,83,1,1,1.0,0.241,Side Panel
+01_laboratory_centrifuge__c27df6ae-dcc5-526f-912f-daad22c69a07,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rotor tube socket,13,83,0,0,0.0769,0.0964,nut
+01_laboratory_centrifuge__c369c3bc-93f1-5a0e-b2ff-d91d01c880b8,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,tube cap,1,83,1,1,1.0,0.0964,spindle cap
+01_laboratory_centrifuge__c39b4fe2-1276-5fd5-94f8-d4a30aac0814,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rear cooling vent,1,83,1,1,1.0,0.241,Side Panel
+01_laboratory_centrifuge__c51a75fd-1202-56d4-8d2d-c5935d73941a,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rubber foot,1,83,1,1,1.0,0.0482,foot
+01_laboratory_centrifuge__c68a37c7-ae32-5f33-b491-34539311e326,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rear cooling vent,1,83,1,1,1.0,0.241,Side Panel
+01_laboratory_centrifuge__cd9e8524-1aa5-5e13-afc1-d8c05b331885,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,sample tube,3,83,0,1,0.3333,0.0964,tube holder
+01_laboratory_centrifuge__cdd68e25-cf67-55c0-98b4-f7591629dc5d,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,control button,14,83,0,0,0.0714,0.0241,Control panel
+01_laboratory_centrifuge__cf31a046-bace-5d4a-96c6-00e78261c51e,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,control fascia,12,83,0,0,0.0833,0.012,foot
+01_laboratory_centrifuge__cf6ee2a5-73e8-5d76-afcc-14fc6b36e230,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,lcd display,53,83,0,0,0.0189,0.012,Control panel
+01_laboratory_centrifuge__d3908de4-570a-5dd5-a281-99851c192fa6,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rotor assembly,5,83,0,0,0.2,0.012,nut
+01_laboratory_centrifuge__d9cd1b43-9d60-5bcd-b897-2a5b6bf98e9f,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rear cooling vent,1,83,1,1,1.0,0.241,Side Panel
+01_laboratory_centrifuge__dd152e06-183a-5472-9789-7a8a573c0435,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,sample tube,3,83,0,1,0.3333,0.0964,tube holder
+01_laboratory_centrifuge__e5cd865b-9882-56f6-ab33-e5458164c122,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rotor tube socket,13,83,0,0,0.0769,0.0964,nut
+01_laboratory_centrifuge__e859e853-4640-5157-88d0-d67472eb252a,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rear cooling vent,1,83,1,1,1.0,0.241,Side Panel
+01_laboratory_centrifuge__f00ddc74-395a-54aa-91bb-171da460b737,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rear cooling vent,1,83,1,1,1.0,0.241,Side Panel
+01_laboratory_centrifuge__f0f9fa20-85ca-56c8-b5bb-1a1d244658fe,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,tube body,1,83,1,1,1.0,0.0964,tube holder
+01_laboratory_centrifuge__f2043b7a-eeb6-5924-8a78-ca9d3c59d39b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rotor tube socket,13,83,0,0,0.0769,0.0964,nut
+01_laboratory_centrifuge__f6c1112d-20c2-5a0b-8b53-f329a687b74e,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,sample tube,3,83,0,1,0.3333,0.0964,tube holder
+01_laboratory_centrifuge__f72b6248-3f97-56be-afa5-347b80f46083,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rotor tube socket,13,83,0,0,0.0769,0.0964,nut
+01_laboratory_centrifuge__f79ff17f-bf58-5034-a1eb-dab12484faf2,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rear cooling vent,1,83,1,1,1.0,0.241,Side Panel
+01_laboratory_centrifuge__f8046a44-f0aa-568c-9a56-19426562f5fc,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,lid seal,4,83,0,0,0.25,0.012,Lid gasket
+01_laboratory_centrifuge__f99c0832-5815-5d55-aee3-d9db20ef4201,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,tube body,1,83,1,1,1.0,0.0964,tube holder
+01_laboratory_centrifuge__fcc47f52-b0e7-5a07-aff7-f7b6643a5143,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,housing end,1,83,1,1,1.0,0.0241,side cover
+01_laboratory_centrifuge__fcf9f2ef-059d-5244-bb14-4af07e0a73e0,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,baseline,rear cooling vent,1,83,1,1,1.0,0.241,Side Panel
+01_laboratory_centrifuge__01684e36-5610-564a-bbdf-f7ce61d5cc7c,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,housing assembly,3,83,0,1,0.3333,0.012,side panel
+01_laboratory_centrifuge__02088cd9-a00a-5e8f-b154-c9f0002014a1,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,sample tube,1,83,1,1,1.0,0.0964,sample tube
+01_laboratory_centrifuge__03845ea5-6294-5fd6-af77-e37fd55377c3,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rear cooling vent,1,83,1,1,1.0,0.241,rear cooling vent
+01_laboratory_centrifuge__04321abf-6af8-5f59-9d32-e4927215182f,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rubber foot,1,83,1,1,1.0,0.0482,rubber foot
+01_laboratory_centrifuge__05fa9859-f098-584e-8d83-940a65518f6f,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rubber foot,1,83,1,1,1.0,0.0482,rubber foot
+01_laboratory_centrifuge__074917b0-8b85-5262-90c8-fcb929826289,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,sample tube,1,83,1,1,1.0,0.0964,sample tube
+01_laboratory_centrifuge__126b7851-0216-5000-86bc-1174b0ee192f,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,tube cap,31,83,0,0,0.0323,0.0964,tube socket
+01_laboratory_centrifuge__1629e00b-7248-5ab5-9ca6-86a4492d3453,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rear cooling vent,1,83,1,1,1.0,0.241,rear cooling vent
+01_laboratory_centrifuge__18671e19-ded7-5f05-b137-b2f81c9f9a87,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,tube body,1,83,1,1,1.0,0.0964,tube socket
+01_laboratory_centrifuge__191f17dd-50ea-50e5-899c-dcf2c6a4c246,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,housing screw screw,1,83,1,1,1.0,0.0241,Housing screw
+01_laboratory_centrifuge__1a069784-f9a1-5ef4-87c6-b0ff41adb55b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rotor disc,1,83,1,1,1.0,0.012,disc
+01_laboratory_centrifuge__20405acd-500c-5a5d-a1b3-111f7f8ab711,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,lid hinge pin,6,83,0,0,0.1667,0.0241,hinge pin
+01_laboratory_centrifuge__23a7d73f-eb41-5c38-beff-8ec03e314857,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rear cooling vent,1,83,1,1,1.0,0.241,rear cooling vent
+01_laboratory_centrifuge__2caae6ee-78e2-52c2-9002-455a35cab656,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,lid outer shell,2,83,0,1,0.5,0.012,Lid
+01_laboratory_centrifuge__2e465b01-1e51-5848-ab6c-8c44f912dd6b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,housing side,1,83,1,1,1.0,0.0241,side panel
+01_laboratory_centrifuge__305f3137-e6a7-53f7-be8b-2e0cb0dac29e,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,hinge bracket,3,83,0,1,0.3333,0.0241,hinge bracket
+01_laboratory_centrifuge__37fdb9ce-8d48-5615-a085-86889c78c514,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,lid hinge pin,6,83,0,0,0.1667,0.0241,hinge pin
+01_laboratory_centrifuge__385a3bc6-5fdb-59b4-bc29-0388323bd336,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rotor locking nut,3,83,0,1,0.3333,0.012,locking nut
+01_laboratory_centrifuge__3bd68110-4d63-5121-8f28-fe242d6287dc,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,housing base,1,83,1,1,1.0,0.012,base
+01_laboratory_centrifuge__43be2ae5-5ab2-5170-8d9e-d38257dc1fc2,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,tube body,1,83,1,1,1.0,0.0964,tube socket
+01_laboratory_centrifuge__43d0b138-cb0e-56f9-8d49-d6cd44ac9707,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rear cooling vent,1,83,1,1,1.0,0.241,rear cooling vent
+01_laboratory_centrifuge__47b0b6fe-2c44-50b7-ba8f-06c92c3a3e9e,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,tube body,1,83,1,1,1.0,0.0964,tube socket
+01_laboratory_centrifuge__483fe218-cae4-580f-8576-b6a1025f14ca,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,lid assembly,9,83,0,0,0.1111,0.012,hinge pin
+01_laboratory_centrifuge__49e72537-d9bb-509b-8978-3bd155789f29,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rear cooling vent,1,83,1,1,1.0,0.241,rear cooling vent
+01_laboratory_centrifuge__4f36fbe8-b5de-543e-838c-682c13d9f986,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rubber foot,1,83,1,1,1.0,0.0482,rubber foot
+01_laboratory_centrifuge__50773d23-55b1-58f6-aa04-a49c7046a1d8,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,control panel,2,83,0,1,0.5,0.012,Control panel
+01_laboratory_centrifuge__526cb6f1-9921-5507-b360-06163e258764,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rear cooling vent,1,83,1,1,1.0,0.241,rear cooling vent
+01_laboratory_centrifuge__5a208c87-06e2-588c-9fe5-6ca0b4007fa1,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,sample tube,1,83,1,1,1.0,0.0964,sample tube
+01_laboratory_centrifuge__5a41c995-bf80-50e8-8bbf-357d8f66f8a8,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rotor chamber floor,15,83,0,0,0.0667,0.012,base
+01_laboratory_centrifuge__5e9c7230-1457-511d-9e22-968a1110a9af,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rear cooling vent,1,83,1,1,1.0,0.241,rear cooling vent
+01_laboratory_centrifuge__5f001821-e8de-503a-8b4b-342f2475c8a7,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rotor tube socket,10,83,0,0,0.1,0.0964,tube socket
+01_laboratory_centrifuge__5f216cef-8128-5da6-8813-f2ff53a0a850,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,tube body,1,83,1,1,1.0,0.0964,tube socket
+01_laboratory_centrifuge__6142f2fb-c385-5364-acdf-f1a104167bfa,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,sample tube,1,83,1,1,1.0,0.0964,sample tube
+01_laboratory_centrifuge__61613007-798d-5b38-b4e3-b29ee795897b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,housing screw screw,1,83,1,1,1.0,0.0241,Housing screw
+01_laboratory_centrifuge__64c0cf1d-b440-58c1-9dd2-d8ed45f0aa8a,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rotor tube socket,10,83,0,0,0.1,0.0964,tube socket
+01_laboratory_centrifuge__64d0e556-66a7-5c3c-a700-ed1138da50b6,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,chamber upper rim,5,83,0,0,0.2,0.012,Lid
+01_laboratory_centrifuge__657ac4a9-2616-5a43-9d93-6fd19902a963,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,hinge bracket,3,83,0,1,0.3333,0.0241,hinge bracket
+01_laboratory_centrifuge__6b457431-0ff6-56b5-ba72-bc3e17232cb9,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,tube cap,31,83,0,0,0.0323,0.0964,tube socket
+01_laboratory_centrifuge__6b696f6c-0e29-5ec9-b38c-6ec3e4819a15,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rear cooling vent,1,83,1,1,1.0,0.241,rear cooling vent
+01_laboratory_centrifuge__76255d1d-1ad8-5061-b098-63e8875148ca,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,tube cap,31,83,0,0,0.0323,0.0964,tube socket
+01_laboratory_centrifuge__769a6423-5c65-5e29-9a39-58a409c12642,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,housing side,1,83,1,1,1.0,0.0241,side panel
+01_laboratory_centrifuge__76b9361f-be0e-541b-a357-7affcac8ba06,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,control button,48,83,0,0,0.0208,0.0241,Control panel
+01_laboratory_centrifuge__76eb7bb2-843a-525c-9e98-2cfc17244887,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,tube cap,31,83,0,0,0.0323,0.0964,tube socket
+01_laboratory_centrifuge__78764f09-e39d-595f-a2a9-9685623dc322,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rear cooling vent,1,83,1,1,1.0,0.241,rear cooling vent
+01_laboratory_centrifuge__880c4ebf-35a9-52cf-afe7-a7be2780a099,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,tube cap,31,83,0,0,0.0323,0.0964,tube socket
+01_laboratory_centrifuge__8c059d68-9468-55b3-92ec-e99b922151e7,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,sample tube,1,83,1,1,1.0,0.0964,sample tube
+01_laboratory_centrifuge__91f80cb0-dfd9-591e-adac-3d5ce1e396ac,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rear cooling vent,1,83,1,1,1.0,0.241,rear cooling vent
+01_laboratory_centrifuge__93eec4aa-e933-5096-82dd-5611e3f37631,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,tube body,1,83,1,1,1.0,0.0964,tube socket
+01_laboratory_centrifuge__9a23ff39-430f-5709-805e-fb97241dd733,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rotor tube socket,10,83,0,0,0.1,0.0964,tube socket
+01_laboratory_centrifuge__9c728ae2-08b9-5ab4-9fd4-ad8fc7e31731,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,tube cap,31,83,0,0,0.0323,0.0964,tube socket
+01_laboratory_centrifuge__9cb9d545-5fdf-5995-af4b-a54c5c3a3dae,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rear cooling vent,1,83,1,1,1.0,0.241,rear cooling vent
+01_laboratory_centrifuge__b0b2b213-55af-5c4d-9dbc-4e75429143e1,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rotor central hub,1,83,1,1,1.0,0.012,central hub
+01_laboratory_centrifuge__b322ad26-1ebf-51df-86e7-c74d84728b1b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,lid latch,15,83,0,0,0.0667,0.012,hinge pin
+01_laboratory_centrifuge__b3ad185e-ac0f-5903-911b-9d78bf71c125,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,tube cap,31,83,0,0,0.0323,0.0964,tube socket
+01_laboratory_centrifuge__b47d75fd-0320-5b0f-aa04-c10b1fd2a081,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,tube body,1,83,1,1,1.0,0.0964,tube socket
+01_laboratory_centrifuge__ba8d7587-ba47-5751-91a5-5a9b2c13a7b8,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,housing end,23,83,0,0,0.0435,0.0241,side panel
+01_laboratory_centrifuge__bc00a33e-dab8-54e2-b72a-0938be3f9943,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rear cooling vent,1,83,1,1,1.0,0.241,rear cooling vent
+01_laboratory_centrifuge__bc9e85e1-9665-5c6a-8738-46197b73579d,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rotor tube socket,10,83,0,0,0.1,0.0964,tube socket
+01_laboratory_centrifuge__c06863bd-f004-5744-9864-fb9ea67c3286,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rear cooling vent,1,83,1,1,1.0,0.241,rear cooling vent
+01_laboratory_centrifuge__c27df6ae-dcc5-526f-912f-daad22c69a07,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rotor tube socket,10,83,0,0,0.1,0.0964,tube socket
+01_laboratory_centrifuge__c369c3bc-93f1-5a0e-b2ff-d91d01c880b8,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,tube cap,31,83,0,0,0.0323,0.0964,tube socket
+01_laboratory_centrifuge__c39b4fe2-1276-5fd5-94f8-d4a30aac0814,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rear cooling vent,1,83,1,1,1.0,0.241,rear cooling vent
+01_laboratory_centrifuge__c51a75fd-1202-56d4-8d2d-c5935d73941a,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rubber foot,1,83,1,1,1.0,0.0482,rubber foot
+01_laboratory_centrifuge__c68a37c7-ae32-5f33-b491-34539311e326,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rear cooling vent,1,83,1,1,1.0,0.241,rear cooling vent
+01_laboratory_centrifuge__cd9e8524-1aa5-5e13-afc1-d8c05b331885,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,sample tube,1,83,1,1,1.0,0.0964,sample tube
+01_laboratory_centrifuge__cdd68e25-cf67-55c0-98b4-f7591629dc5d,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,control button,48,83,0,0,0.0208,0.0241,Control panel
+01_laboratory_centrifuge__cf31a046-bace-5d4a-96c6-00e78261c51e,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,control fascia,24,83,0,0,0.0417,0.012,Control panel fascia
+01_laboratory_centrifuge__cf6ee2a5-73e8-5d76-afcc-14fc6b36e230,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,lcd display,7,83,0,0,0.1429,0.012,Control panel
+01_laboratory_centrifuge__d3908de4-570a-5dd5-a281-99851c192fa6,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rotor assembly,1,83,1,1,1.0,0.012,Rotor assembly
+01_laboratory_centrifuge__d9cd1b43-9d60-5bcd-b897-2a5b6bf98e9f,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rear cooling vent,1,83,1,1,1.0,0.241,rear cooling vent
+01_laboratory_centrifuge__dd152e06-183a-5472-9789-7a8a573c0435,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,sample tube,1,83,1,1,1.0,0.0964,sample tube
+01_laboratory_centrifuge__e5cd865b-9882-56f6-ab33-e5458164c122,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rotor tube socket,10,83,0,0,0.1,0.0964,tube socket
+01_laboratory_centrifuge__e859e853-4640-5157-88d0-d67472eb252a,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rear cooling vent,1,83,1,1,1.0,0.241,rear cooling vent
+01_laboratory_centrifuge__f00ddc74-395a-54aa-91bb-171da460b737,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rear cooling vent,1,83,1,1,1.0,0.241,rear cooling vent
+01_laboratory_centrifuge__f0f9fa20-85ca-56c8-b5bb-1a1d244658fe,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,tube body,1,83,1,1,1.0,0.0964,tube socket
+01_laboratory_centrifuge__f2043b7a-eeb6-5924-8a78-ca9d3c59d39b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rotor tube socket,10,83,0,0,0.1,0.0964,tube socket
+01_laboratory_centrifuge__f6c1112d-20c2-5a0b-8b53-f329a687b74e,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,sample tube,1,83,1,1,1.0,0.0964,sample tube
+01_laboratory_centrifuge__f72b6248-3f97-56be-afa5-347b80f46083,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rotor tube socket,10,83,0,0,0.1,0.0964,tube socket
+01_laboratory_centrifuge__f79ff17f-bf58-5034-a1eb-dab12484faf2,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rear cooling vent,1,83,1,1,1.0,0.241,rear cooling vent
+01_laboratory_centrifuge__f8046a44-f0aa-568c-9a56-19426562f5fc,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,lid seal,1,83,1,1,1.0,0.012,Lid seal
+01_laboratory_centrifuge__f99c0832-5815-5d55-aee3-d9db20ef4201,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,tube body,1,83,1,1,1.0,0.0964,tube socket
+01_laboratory_centrifuge__fcc47f52-b0e7-5a07-aff7-f7b6643a5143,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,housing end,23,83,0,0,0.0435,0.0241,side panel
+01_laboratory_centrifuge__fcf9f2ef-059d-5244-bb14-4af07e0a73e0,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,doc,rear cooling vent,1,83,1,1,1.0,0.241,rear cooling vent
+01_laboratory_centrifuge__01684e36-5610-564a-bbdf-f7ce61d5cc7c,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,housing assembly,1,83,1,1,1.0,0.012,main housing
+01_laboratory_centrifuge__02088cd9-a00a-5e8f-b154-c9f0002014a1,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,sample tube,4,83,0,0,0.25,0.0964,sample tube
+01_laboratory_centrifuge__03845ea5-6294-5fd6-af77-e37fd55377c3,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rear cooling vent,2,83,0,1,0.5,0.241,Vent cover
+01_laboratory_centrifuge__04321abf-6af8-5f59-9d32-e4927215182f,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rubber foot,2,83,0,1,0.5,0.0482,foot
+01_laboratory_centrifuge__05fa9859-f098-584e-8d83-940a65518f6f,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rubber foot,2,83,0,1,0.5,0.0482,foot
+01_laboratory_centrifuge__074917b0-8b85-5262-90c8-fcb929826289,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,sample tube,4,83,0,0,0.25,0.0964,sample tube
+01_laboratory_centrifuge__126b7851-0216-5000-86bc-1174b0ee192f,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,tube cap,1,83,1,1,1.0,0.0964,tube cap
+01_laboratory_centrifuge__1629e00b-7248-5ab5-9ca6-86a4492d3453,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rear cooling vent,2,83,0,1,0.5,0.241,Vent cover
+01_laboratory_centrifuge__18671e19-ded7-5f05-b137-b2f81c9f9a87,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,tube body,4,83,0,0,0.25,0.0964,tube cap
+01_laboratory_centrifuge__191f17dd-50ea-50e5-899c-dcf2c6a4c246,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,housing screw screw,1,83,1,1,1.0,0.0241,Screw
+01_laboratory_centrifuge__1a069784-f9a1-5ef4-87c6-b0ff41adb55b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rotor disc,2,83,0,1,0.5,0.012,Rotor
+01_laboratory_centrifuge__20405acd-500c-5a5d-a1b3-111f7f8ab711,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,lid hinge pin,1,83,1,1,1.0,0.0241,hinge pin
+01_laboratory_centrifuge__23a7d73f-eb41-5c38-beff-8ec03e314857,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rear cooling vent,2,83,0,1,0.5,0.241,Vent cover
+01_laboratory_centrifuge__2caae6ee-78e2-52c2-9002-455a35cab656,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,lid outer shell,1,83,1,1,1.0,0.012,Lid
+01_laboratory_centrifuge__2e465b01-1e51-5848-ab6c-8c44f912dd6b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,housing side,31,83,0,0,0.0323,0.0241,Housing
+01_laboratory_centrifuge__305f3137-e6a7-53f7-be8b-2e0cb0dac29e,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,hinge bracket,4,83,0,0,0.25,0.0241,hinge pin
+01_laboratory_centrifuge__37fdb9ce-8d48-5615-a085-86889c78c514,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,lid hinge pin,1,83,1,1,1.0,0.0241,hinge pin
+01_laboratory_centrifuge__385a3bc6-5fdb-59b4-bc29-0388323bd336,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rotor locking nut,1,83,1,1,1.0,0.012,rotor nut
+01_laboratory_centrifuge__3bd68110-4d63-5121-8f28-fe242d6287dc,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,housing base,2,83,0,1,0.5,0.012,main housing
+01_laboratory_centrifuge__43be2ae5-5ab2-5170-8d9e-d38257dc1fc2,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,tube body,4,83,0,0,0.25,0.0964,tube cap
+01_laboratory_centrifuge__43d0b138-cb0e-56f9-8d49-d6cd44ac9707,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rear cooling vent,2,83,0,1,0.5,0.241,Vent cover
+01_laboratory_centrifuge__47b0b6fe-2c44-50b7-ba8f-06c92c3a3e9e,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,tube body,4,83,0,0,0.25,0.0964,tube cap
+01_laboratory_centrifuge__483fe218-cae4-580f-8576-b6a1025f14ca,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,lid assembly,8,83,0,0,0.125,0.012,hinge pin
+01_laboratory_centrifuge__49e72537-d9bb-509b-8978-3bd155789f29,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rear cooling vent,2,83,0,1,0.5,0.241,Vent cover
+01_laboratory_centrifuge__4f36fbe8-b5de-543e-838c-682c13d9f986,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rubber foot,2,83,0,1,0.5,0.0482,foot
+01_laboratory_centrifuge__50773d23-55b1-58f6-aa04-a49c7046a1d8,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,control panel,2,83,0,1,0.5,0.012,Control panel
+01_laboratory_centrifuge__526cb6f1-9921-5507-b360-06163e258764,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rear cooling vent,2,83,0,1,0.5,0.241,Vent cover
+01_laboratory_centrifuge__5a208c87-06e2-588c-9fe5-6ca0b4007fa1,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,sample tube,4,83,0,0,0.25,0.0964,sample tube
+01_laboratory_centrifuge__5a41c995-bf80-50e8-8bbf-357d8f66f8a8,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rotor chamber floor,4,83,0,0,0.25,0.012,top cover
+01_laboratory_centrifuge__5e9c7230-1457-511d-9e22-968a1110a9af,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rear cooling vent,2,83,0,1,0.5,0.241,Vent cover
+01_laboratory_centrifuge__5f001821-e8de-503a-8b4b-342f2475c8a7,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rotor tube socket,1,83,1,1,1.0,0.0964,Tube adapter
+01_laboratory_centrifuge__5f216cef-8128-5da6-8813-f2ff53a0a850,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,tube body,4,83,0,0,0.25,0.0964,tube cap
+01_laboratory_centrifuge__6142f2fb-c385-5364-acdf-f1a104167bfa,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,sample tube,4,83,0,0,0.25,0.0964,sample tube
+01_laboratory_centrifuge__61613007-798d-5b38-b4e3-b29ee795897b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,housing screw screw,1,83,1,1,1.0,0.0241,Screw
+01_laboratory_centrifuge__64c0cf1d-b440-58c1-9dd2-d8ed45f0aa8a,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rotor tube socket,1,83,1,1,1.0,0.0964,Tube adapter
+01_laboratory_centrifuge__64d0e556-66a7-5c3c-a700-ed1138da50b6,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,chamber upper rim,5,83,0,0,0.2,0.012,top cover
+01_laboratory_centrifuge__657ac4a9-2616-5a43-9d93-6fd19902a963,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,hinge bracket,4,83,0,0,0.25,0.0241,hinge pin
+01_laboratory_centrifuge__6b457431-0ff6-56b5-ba72-bc3e17232cb9,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,tube cap,1,83,1,1,1.0,0.0964,tube cap
+01_laboratory_centrifuge__6b696f6c-0e29-5ec9-b38c-6ec3e4819a15,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rear cooling vent,2,83,0,1,0.5,0.241,Vent cover
+01_laboratory_centrifuge__76255d1d-1ad8-5061-b098-63e8875148ca,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,tube cap,1,83,1,1,1.0,0.0964,tube cap
+01_laboratory_centrifuge__769a6423-5c65-5e29-9a39-58a409c12642,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,housing side,31,83,0,0,0.0323,0.0241,Housing
+01_laboratory_centrifuge__76b9361f-be0e-541b-a357-7affcac8ba06,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,control button,33,83,0,0,0.0303,0.0241,control panel
+01_laboratory_centrifuge__76eb7bb2-843a-525c-9e98-2cfc17244887,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,tube cap,1,83,1,1,1.0,0.0964,tube cap
+01_laboratory_centrifuge__78764f09-e39d-595f-a2a9-9685623dc322,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rear cooling vent,2,83,0,1,0.5,0.241,Vent cover
+01_laboratory_centrifuge__880c4ebf-35a9-52cf-afe7-a7be2780a099,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,tube cap,1,83,1,1,1.0,0.0964,tube cap
+01_laboratory_centrifuge__8c059d68-9468-55b3-92ec-e99b922151e7,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,sample tube,4,83,0,0,0.25,0.0964,sample tube
+01_laboratory_centrifuge__91f80cb0-dfd9-591e-adac-3d5ce1e396ac,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rear cooling vent,2,83,0,1,0.5,0.241,Vent cover
+01_laboratory_centrifuge__93eec4aa-e933-5096-82dd-5611e3f37631,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,tube body,4,83,0,0,0.25,0.0964,tube cap
+01_laboratory_centrifuge__9a23ff39-430f-5709-805e-fb97241dd733,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rotor tube socket,1,83,1,1,1.0,0.0964,Tube adapter
+01_laboratory_centrifuge__9c728ae2-08b9-5ab4-9fd4-ad8fc7e31731,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,tube cap,1,83,1,1,1.0,0.0964,tube cap
+01_laboratory_centrifuge__9cb9d545-5fdf-5995-af4b-a54c5c3a3dae,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rear cooling vent,2,83,0,1,0.5,0.241,Vent cover
+01_laboratory_centrifuge__b0b2b213-55af-5c4d-9dbc-4e75429143e1,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rotor central hub,61,83,0,0,0.0164,0.012,Rotor
+01_laboratory_centrifuge__b322ad26-1ebf-51df-86e7-c74d84728b1b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,lid latch,8,83,0,0,0.125,0.012,lid latch
+01_laboratory_centrifuge__b3ad185e-ac0f-5903-911b-9d78bf71c125,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,tube cap,1,83,1,1,1.0,0.0964,tube cap
+01_laboratory_centrifuge__b47d75fd-0320-5b0f-aa04-c10b1fd2a081,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,tube body,4,83,0,0,0.25,0.0964,tube cap
+01_laboratory_centrifuge__ba8d7587-ba47-5751-91a5-5a9b2c13a7b8,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,housing end,4,83,0,0,0.25,0.0241,Housing
+01_laboratory_centrifuge__bc00a33e-dab8-54e2-b72a-0938be3f9943,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rear cooling vent,2,83,0,1,0.5,0.241,Vent cover
+01_laboratory_centrifuge__bc9e85e1-9665-5c6a-8738-46197b73579d,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rotor tube socket,1,83,1,1,1.0,0.0964,Tube adapter
+01_laboratory_centrifuge__c06863bd-f004-5744-9864-fb9ea67c3286,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rear cooling vent,2,83,0,1,0.5,0.241,Vent cover
+01_laboratory_centrifuge__c27df6ae-dcc5-526f-912f-daad22c69a07,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rotor tube socket,1,83,1,1,1.0,0.0964,Tube adapter
+01_laboratory_centrifuge__c369c3bc-93f1-5a0e-b2ff-d91d01c880b8,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,tube cap,1,83,1,1,1.0,0.0964,tube cap
+01_laboratory_centrifuge__c39b4fe2-1276-5fd5-94f8-d4a30aac0814,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rear cooling vent,2,83,0,1,0.5,0.241,Vent cover
+01_laboratory_centrifuge__c51a75fd-1202-56d4-8d2d-c5935d73941a,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rubber foot,2,83,0,1,0.5,0.0482,foot
+01_laboratory_centrifuge__c68a37c7-ae32-5f33-b491-34539311e326,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rear cooling vent,2,83,0,1,0.5,0.241,Vent cover
+01_laboratory_centrifuge__cd9e8524-1aa5-5e13-afc1-d8c05b331885,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,sample tube,4,83,0,0,0.25,0.0964,sample tube
+01_laboratory_centrifuge__cdd68e25-cf67-55c0-98b4-f7591629dc5d,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,control button,33,83,0,0,0.0303,0.0241,control panel
+01_laboratory_centrifuge__cf31a046-bace-5d4a-96c6-00e78261c51e,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,control fascia,14,83,0,0,0.0714,0.012,foot
+01_laboratory_centrifuge__cf6ee2a5-73e8-5d76-afcc-14fc6b36e230,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,lcd display,1,83,1,1,1.0,0.012,display screen
+01_laboratory_centrifuge__d3908de4-570a-5dd5-a281-99851c192fa6,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rotor assembly,13,83,0,0,0.0769,0.012,Rotor
+01_laboratory_centrifuge__d9cd1b43-9d60-5bcd-b897-2a5b6bf98e9f,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rear cooling vent,2,83,0,1,0.5,0.241,Vent cover
+01_laboratory_centrifuge__dd152e06-183a-5472-9789-7a8a573c0435,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,sample tube,4,83,0,0,0.25,0.0964,sample tube
+01_laboratory_centrifuge__e5cd865b-9882-56f6-ab33-e5458164c122,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rotor tube socket,1,83,1,1,1.0,0.0964,Tube adapter
+01_laboratory_centrifuge__e859e853-4640-5157-88d0-d67472eb252a,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rear cooling vent,2,83,0,1,0.5,0.241,Vent cover
+01_laboratory_centrifuge__f00ddc74-395a-54aa-91bb-171da460b737,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rear cooling vent,2,83,0,1,0.5,0.241,Vent cover
+01_laboratory_centrifuge__f0f9fa20-85ca-56c8-b5bb-1a1d244658fe,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,tube body,4,83,0,0,0.25,0.0964,tube cap
+01_laboratory_centrifuge__f2043b7a-eeb6-5924-8a78-ca9d3c59d39b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rotor tube socket,1,83,1,1,1.0,0.0964,Tube adapter
+01_laboratory_centrifuge__f6c1112d-20c2-5a0b-8b53-f329a687b74e,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,sample tube,4,83,0,0,0.25,0.0964,sample tube
+01_laboratory_centrifuge__f72b6248-3f97-56be-afa5-347b80f46083,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rotor tube socket,1,83,1,1,1.0,0.0964,Tube adapter
+01_laboratory_centrifuge__f79ff17f-bf58-5034-a1eb-dab12484faf2,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rear cooling vent,2,83,0,1,0.5,0.241,Vent cover
+01_laboratory_centrifuge__f8046a44-f0aa-568c-9a56-19426562f5fc,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,lid seal,1,83,1,1,1.0,0.012,lid gasket
+01_laboratory_centrifuge__f99c0832-5815-5d55-aee3-d9db20ef4201,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,tube body,4,83,0,0,0.25,0.0964,tube cap
+01_laboratory_centrifuge__fcc47f52-b0e7-5a07-aff7-f7b6643a5143,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,housing end,4,83,0,0,0.25,0.0241,Housing
+01_laboratory_centrifuge__fcf9f2ef-059d-5244-bb14-4af07e0a73e0,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,full,rear cooling vent,2,83,0,1,0.5,0.241,Vent cover
+01_laboratory_centrifuge__01684e36-5610-564a-bbdf-f7ce61d5cc7c,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,housing assembly,1,82,1,1,1.0,0.0122,Main Housing
+01_laboratory_centrifuge__02088cd9-a00a-5e8f-b154-c9f0002014a1,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,sample tube,1,82,1,1,1.0,0.0976,Centrifuge Tube
+01_laboratory_centrifuge__03845ea5-6294-5fd6-af77-e37fd55377c3,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rear cooling vent,1,82,1,1,1.0,0.2317,Side panel
+01_laboratory_centrifuge__04321abf-6af8-5f59-9d32-e4927215182f,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rubber foot,1,82,1,1,1.0,0.0488,foot
+01_laboratory_centrifuge__05fa9859-f098-584e-8d83-940a65518f6f,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rubber foot,1,82,1,1,1.0,0.0488,foot
+01_laboratory_centrifuge__074917b0-8b85-5262-90c8-fcb929826289,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,sample tube,1,82,1,1,1.0,0.0976,Centrifuge Tube
+01_laboratory_centrifuge__126b7851-0216-5000-86bc-1174b0ee192f,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,tube cap,4,82,0,0,0.25,0.0976,tube holder
+01_laboratory_centrifuge__1629e00b-7248-5ab5-9ca6-86a4492d3453,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rear cooling vent,1,82,1,1,1.0,0.2317,Side panel
+01_laboratory_centrifuge__18671e19-ded7-5f05-b137-b2f81c9f9a87,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,tube body,3,82,0,1,0.3333,0.0976,tube holder
+01_laboratory_centrifuge__191f17dd-50ea-50e5-899c-dcf2c6a4c246,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,housing screw screw,5,82,0,0,0.2,0.0244,Screw
+01_laboratory_centrifuge__1a069784-f9a1-5ef4-87c6-b0ff41adb55b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rotor disc,6,82,0,0,0.1667,0.0122,spindle
+01_laboratory_centrifuge__20405acd-500c-5a5d-a1b3-111f7f8ab711,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,lid hinge pin,1,82,1,1,1.0,0.0244,Pin
+01_laboratory_centrifuge__23a7d73f-eb41-5c38-beff-8ec03e314857,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rear cooling vent,1,82,1,1,1.0,0.2317,Side panel
+01_laboratory_centrifuge__2caae6ee-78e2-52c2-9002-455a35cab656,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,lid outer shell,7,82,0,0,0.1429,0.0122,lid
+01_laboratory_centrifuge__2e465b01-1e51-5848-ab6c-8c44f912dd6b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,housing side,9,82,0,0,0.1111,0.0244,side cover
+01_laboratory_centrifuge__305f3137-e6a7-53f7-be8b-2e0cb0dac29e,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,hinge bracket,33,82,0,0,0.0303,0.0244,Pin
+01_laboratory_centrifuge__37fdb9ce-8d48-5615-a085-86889c78c514,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,lid hinge pin,1,82,1,1,1.0,0.0244,Pin
+01_laboratory_centrifuge__385a3bc6-5fdb-59b4-bc29-0388323bd336,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rotor locking nut,6,82,0,0,0.1667,0.0122,rotor nut
+01_laboratory_centrifuge__3bd68110-4d63-5121-8f28-fe242d6287dc,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,housing base,43,82,0,0,0.0233,0.0122,Main Housing
+01_laboratory_centrifuge__43be2ae5-5ab2-5170-8d9e-d38257dc1fc2,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,tube body,3,82,0,1,0.3333,0.0976,tube holder
+01_laboratory_centrifuge__43d0b138-cb0e-56f9-8d49-d6cd44ac9707,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rear cooling vent,1,82,1,1,1.0,0.2317,Side panel
+01_laboratory_centrifuge__47b0b6fe-2c44-50b7-ba8f-06c92c3a3e9e,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,tube body,3,82,0,1,0.3333,0.0976,tube holder
+01_laboratory_centrifuge__483fe218-cae4-580f-8576-b6a1025f14ca,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,lid assembly,6,82,0,0,0.1667,0.0122,lid gasket
+01_laboratory_centrifuge__49e72537-d9bb-509b-8978-3bd155789f29,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rear cooling vent,,82,0,0,0.0,0.0,
+01_laboratory_centrifuge__4f36fbe8-b5de-543e-838c-682c13d9f986,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rubber foot,1,82,1,1,1.0,0.0488,foot
+01_laboratory_centrifuge__50773d23-55b1-58f6-aa04-a49c7046a1d8,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,control panel,1,82,1,1,1.0,0.0122,Control Panel
+01_laboratory_centrifuge__526cb6f1-9921-5507-b360-06163e258764,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rear cooling vent,1,82,1,1,1.0,0.2317,Side panel
+01_laboratory_centrifuge__5a208c87-06e2-588c-9fe5-6ca0b4007fa1,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,sample tube,1,82,1,1,1.0,0.0976,Centrifuge Tube
+01_laboratory_centrifuge__5a41c995-bf80-50e8-8bbf-357d8f66f8a8,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rotor chamber floor,7,82,0,0,0.1429,0.0122,Lid
+01_laboratory_centrifuge__5e9c7230-1457-511d-9e22-968a1110a9af,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rear cooling vent,1,82,1,1,1.0,0.2317,Side panel
+01_laboratory_centrifuge__5f001821-e8de-503a-8b4b-342f2475c8a7,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rotor tube socket,41,82,0,0,0.0244,0.0976,Rotor nut
+01_laboratory_centrifuge__5f216cef-8128-5da6-8813-f2ff53a0a850,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,tube body,3,82,0,1,0.3333,0.0976,tube holder
+01_laboratory_centrifuge__6142f2fb-c385-5364-acdf-f1a104167bfa,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,sample tube,1,82,1,1,1.0,0.0976,Centrifuge Tube
+01_laboratory_centrifuge__61613007-798d-5b38-b4e3-b29ee795897b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,housing screw screw,5,82,0,0,0.2,0.0244,Screw
+01_laboratory_centrifuge__64c0cf1d-b440-58c1-9dd2-d8ed45f0aa8a,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rotor tube socket,41,82,0,0,0.0244,0.0976,Rotor nut
+01_laboratory_centrifuge__64d0e556-66a7-5c3c-a700-ed1138da50b6,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,chamber upper rim,7,82,0,0,0.1429,0.0122,Lid
+01_laboratory_centrifuge__657ac4a9-2616-5a43-9d93-6fd19902a963,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,hinge bracket,33,82,0,0,0.0303,0.0244,Pin
+01_laboratory_centrifuge__6b457431-0ff6-56b5-ba72-bc3e17232cb9,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,tube cap,4,82,0,0,0.25,0.0976,tube holder
+01_laboratory_centrifuge__6b696f6c-0e29-5ec9-b38c-6ec3e4819a15,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rear cooling vent,1,82,1,1,1.0,0.2317,Side panel
+01_laboratory_centrifuge__76255d1d-1ad8-5061-b098-63e8875148ca,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,tube cap,4,82,0,0,0.25,0.0976,tube holder
+01_laboratory_centrifuge__769a6423-5c65-5e29-9a39-58a409c12642,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,housing side,9,82,0,0,0.1111,0.0244,side cover
+01_laboratory_centrifuge__76b9361f-be0e-541b-a357-7affcac8ba06,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,control button,16,82,0,0,0.0625,0.0244,Control Panel
+01_laboratory_centrifuge__76eb7bb2-843a-525c-9e98-2cfc17244887,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,tube cap,4,82,0,0,0.25,0.0976,tube holder
+01_laboratory_centrifuge__78764f09-e39d-595f-a2a9-9685623dc322,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rear cooling vent,1,82,1,1,1.0,0.2317,Side panel
+01_laboratory_centrifuge__880c4ebf-35a9-52cf-afe7-a7be2780a099,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,tube cap,4,82,0,0,0.25,0.0976,tube holder
+01_laboratory_centrifuge__8c059d68-9468-55b3-92ec-e99b922151e7,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,sample tube,1,82,1,1,1.0,0.0976,Centrifuge Tube
+01_laboratory_centrifuge__91f80cb0-dfd9-591e-adac-3d5ce1e396ac,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rear cooling vent,1,82,1,1,1.0,0.2317,Side panel
+01_laboratory_centrifuge__93eec4aa-e933-5096-82dd-5611e3f37631,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,tube body,3,82,0,1,0.3333,0.0976,tube holder
+01_laboratory_centrifuge__9a23ff39-430f-5709-805e-fb97241dd733,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rotor tube socket,41,82,0,0,0.0244,0.0976,Rotor nut
+01_laboratory_centrifuge__9c728ae2-08b9-5ab4-9fd4-ad8fc7e31731,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,tube cap,4,82,0,0,0.25,0.0976,tube holder
+01_laboratory_centrifuge__9cb9d545-5fdf-5995-af4b-a54c5c3a3dae,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rear cooling vent,1,82,1,1,1.0,0.2317,Side panel
+01_laboratory_centrifuge__b0b2b213-55af-5c4d-9dbc-4e75429143e1,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rotor central hub,18,82,0,0,0.0556,0.0122,rotor cap
+01_laboratory_centrifuge__b322ad26-1ebf-51df-86e7-c74d84728b1b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,lid latch,15,82,0,0,0.0667,0.0122,Lid Latch
+01_laboratory_centrifuge__b3ad185e-ac0f-5903-911b-9d78bf71c125,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,tube cap,4,82,0,0,0.25,0.0976,tube holder
+01_laboratory_centrifuge__b47d75fd-0320-5b0f-aa04-c10b1fd2a081,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,tube body,3,82,0,1,0.3333,0.0976,tube holder
+01_laboratory_centrifuge__ba8d7587-ba47-5751-91a5-5a9b2c13a7b8,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,housing end,1,82,1,1,1.0,0.0244,side cover
+01_laboratory_centrifuge__bc00a33e-dab8-54e2-b72a-0938be3f9943,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rear cooling vent,1,82,1,1,1.0,0.2317,Side panel
+01_laboratory_centrifuge__bc9e85e1-9665-5c6a-8738-46197b73579d,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rotor tube socket,41,82,0,0,0.0244,0.0976,Rotor nut
+01_laboratory_centrifuge__c06863bd-f004-5744-9864-fb9ea67c3286,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rear cooling vent,1,82,1,1,1.0,0.2317,Side panel
+01_laboratory_centrifuge__c27df6ae-dcc5-526f-912f-daad22c69a07,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rotor tube socket,41,82,0,0,0.0244,0.0976,Rotor nut
+01_laboratory_centrifuge__c369c3bc-93f1-5a0e-b2ff-d91d01c880b8,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,tube cap,4,82,0,0,0.25,0.0976,tube holder
+01_laboratory_centrifuge__c39b4fe2-1276-5fd5-94f8-d4a30aac0814,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rear cooling vent,1,82,1,1,1.0,0.2317,Side panel
+01_laboratory_centrifuge__c51a75fd-1202-56d4-8d2d-c5935d73941a,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rubber foot,1,82,1,1,1.0,0.0488,foot
+01_laboratory_centrifuge__c68a37c7-ae32-5f33-b491-34539311e326,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rear cooling vent,1,82,1,1,1.0,0.2317,Side panel
+01_laboratory_centrifuge__cd9e8524-1aa5-5e13-afc1-d8c05b331885,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,sample tube,1,82,1,1,1.0,0.0976,Centrifuge Tube
+01_laboratory_centrifuge__cdd68e25-cf67-55c0-98b4-f7591629dc5d,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,control button,16,82,0,0,0.0625,0.0244,Control Panel
+01_laboratory_centrifuge__cf31a046-bace-5d4a-96c6-00e78261c51e,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,control fascia,29,82,0,0,0.0345,0.0122,foot
+01_laboratory_centrifuge__cf6ee2a5-73e8-5d76-afcc-14fc6b36e230,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,lcd display,39,82,0,0,0.0256,0.0122,Control Panel
+01_laboratory_centrifuge__d3908de4-570a-5dd5-a281-99851c192fa6,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rotor assembly,2,82,0,1,0.5,0.0122,rotor cap
+01_laboratory_centrifuge__d9cd1b43-9d60-5bcd-b897-2a5b6bf98e9f,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rear cooling vent,1,82,1,1,1.0,0.2317,Side panel
+01_laboratory_centrifuge__dd152e06-183a-5472-9789-7a8a573c0435,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,sample tube,1,82,1,1,1.0,0.0976,Centrifuge Tube
+01_laboratory_centrifuge__e5cd865b-9882-56f6-ab33-e5458164c122,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rotor tube socket,41,82,0,0,0.0244,0.0976,Rotor nut
+01_laboratory_centrifuge__e859e853-4640-5157-88d0-d67472eb252a,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rear cooling vent,1,82,1,1,1.0,0.2317,Side panel
+01_laboratory_centrifuge__f00ddc74-395a-54aa-91bb-171da460b737,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rear cooling vent,1,82,1,1,1.0,0.2317,Side panel
+01_laboratory_centrifuge__f0f9fa20-85ca-56c8-b5bb-1a1d244658fe,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,tube body,3,82,0,1,0.3333,0.0976,tube holder
+01_laboratory_centrifuge__f2043b7a-eeb6-5924-8a78-ca9d3c59d39b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rotor tube socket,41,82,0,0,0.0244,0.0976,Rotor nut
+01_laboratory_centrifuge__f6c1112d-20c2-5a0b-8b53-f329a687b74e,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,sample tube,1,82,1,1,1.0,0.0976,Centrifuge Tube
+01_laboratory_centrifuge__f72b6248-3f97-56be-afa5-347b80f46083,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rotor tube socket,41,82,0,0,0.0244,0.0976,Rotor nut
+01_laboratory_centrifuge__f79ff17f-bf58-5034-a1eb-dab12484faf2,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rear cooling vent,1,82,1,1,1.0,0.2317,Side panel
+01_laboratory_centrifuge__f8046a44-f0aa-568c-9a56-19426562f5fc,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,lid seal,9,82,0,0,0.1111,0.0122,lid gasket
+01_laboratory_centrifuge__f99c0832-5815-5d55-aee3-d9db20ef4201,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,tube body,3,82,0,1,0.3333,0.0976,tube holder
+01_laboratory_centrifuge__fcc47f52-b0e7-5a07-aff7-f7b6643a5143,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,housing end,1,82,1,1,1.0,0.0244,side cover
+01_laboratory_centrifuge__fcf9f2ef-059d-5244-bb14-4af07e0a73e0,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier,rear cooling vent,1,82,1,1,1.0,0.2317,Side panel
+01_laboratory_centrifuge__01684e36-5610-564a-bbdf-f7ce61d5cc7c,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,housing assembly,2,82,0,1,0.5,0.0122,screw
+01_laboratory_centrifuge__02088cd9-a00a-5e8f-b154-c9f0002014a1,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,sample tube,1,82,1,1,1.0,0.0976,sample tube
+01_laboratory_centrifuge__03845ea5-6294-5fd6-af77-e37fd55377c3,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rear cooling vent,2,82,0,1,0.5,0.2317,rear cooling vent
+01_laboratory_centrifuge__04321abf-6af8-5f59-9d32-e4927215182f,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rubber foot,3,82,0,1,0.3333,0.0488,rubber foot
+01_laboratory_centrifuge__05fa9859-f098-584e-8d83-940a65518f6f,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rubber foot,3,82,0,1,0.3333,0.0488,rubber foot
+01_laboratory_centrifuge__074917b0-8b85-5262-90c8-fcb929826289,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,sample tube,1,82,1,1,1.0,0.0976,sample tube
+01_laboratory_centrifuge__126b7851-0216-5000-86bc-1174b0ee192f,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,tube cap,53,82,0,0,0.0189,0.0976,tube socket
+01_laboratory_centrifuge__1629e00b-7248-5ab5-9ca6-86a4492d3453,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rear cooling vent,2,82,0,1,0.5,0.2317,rear cooling vent
+01_laboratory_centrifuge__18671e19-ded7-5f05-b137-b2f81c9f9a87,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,tube body,2,82,0,1,0.5,0.0976,tube socket
+01_laboratory_centrifuge__191f17dd-50ea-50e5-899c-dcf2c6a4c246,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,housing screw screw,1,82,1,1,1.0,0.0244,screw
+01_laboratory_centrifuge__1a069784-f9a1-5ef4-87c6-b0ff41adb55b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rotor disc,1,82,1,1,1.0,0.0122,Rotor disc
+01_laboratory_centrifuge__20405acd-500c-5a5d-a1b3-111f7f8ab711,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,lid hinge pin,1,82,1,1,1.0,0.0244,hinge pin
+01_laboratory_centrifuge__23a7d73f-eb41-5c38-beff-8ec03e314857,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rear cooling vent,2,82,0,1,0.5,0.2317,rear cooling vent
+01_laboratory_centrifuge__2caae6ee-78e2-52c2-9002-455a35cab656,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,lid outer shell,3,82,0,1,0.3333,0.0122,Lid
+01_laboratory_centrifuge__2e465b01-1e51-5848-ab6c-8c44f912dd6b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,housing side,2,82,0,1,0.5,0.0244,side panel
+01_laboratory_centrifuge__305f3137-e6a7-53f7-be8b-2e0cb0dac29e,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,hinge bracket,4,82,0,0,0.25,0.0244,hinge bracket
+01_laboratory_centrifuge__37fdb9ce-8d48-5615-a085-86889c78c514,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,lid hinge pin,1,82,1,1,1.0,0.0244,hinge pin
+01_laboratory_centrifuge__385a3bc6-5fdb-59b4-bc29-0388323bd336,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rotor locking nut,4,82,0,0,0.25,0.0122,locking nut
+01_laboratory_centrifuge__3bd68110-4d63-5121-8f28-fe242d6287dc,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,housing base,1,82,1,1,1.0,0.0122,base
+01_laboratory_centrifuge__43be2ae5-5ab2-5170-8d9e-d38257dc1fc2,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,tube body,2,82,0,1,0.5,0.0976,tube socket
+01_laboratory_centrifuge__43d0b138-cb0e-56f9-8d49-d6cd44ac9707,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rear cooling vent,,82,0,0,0.0,0.0,
+01_laboratory_centrifuge__47b0b6fe-2c44-50b7-ba8f-06c92c3a3e9e,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,tube body,2,82,0,1,0.5,0.0976,tube socket
+01_laboratory_centrifuge__483fe218-cae4-580f-8576-b6a1025f14ca,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,lid assembly,1,82,1,1,1.0,0.0122,Lid assembly
+01_laboratory_centrifuge__49e72537-d9bb-509b-8978-3bd155789f29,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rear cooling vent,2,82,0,1,0.5,0.2317,rear cooling vent
+01_laboratory_centrifuge__4f36fbe8-b5de-543e-838c-682c13d9f986,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rubber foot,3,82,0,1,0.3333,0.0488,rubber foot
+01_laboratory_centrifuge__50773d23-55b1-58f6-aa04-a49c7046a1d8,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,control panel,1,82,1,1,1.0,0.0122,Control panel
+01_laboratory_centrifuge__526cb6f1-9921-5507-b360-06163e258764,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rear cooling vent,2,82,0,1,0.5,0.2317,rear cooling vent
+01_laboratory_centrifuge__5a208c87-06e2-588c-9fe5-6ca0b4007fa1,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,sample tube,1,82,1,1,1.0,0.0976,sample tube
+01_laboratory_centrifuge__5a41c995-bf80-50e8-8bbf-357d8f66f8a8,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rotor chamber floor,7,82,0,0,0.1429,0.0122,central hub
+01_laboratory_centrifuge__5e9c7230-1457-511d-9e22-968a1110a9af,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rear cooling vent,2,82,0,1,0.5,0.2317,rear cooling vent
+01_laboratory_centrifuge__5f001821-e8de-503a-8b4b-342f2475c8a7,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rotor tube socket,4,82,0,0,0.25,0.0976,tube socket
+01_laboratory_centrifuge__5f216cef-8128-5da6-8813-f2ff53a0a850,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,tube body,2,82,0,1,0.5,0.0976,tube socket
+01_laboratory_centrifuge__6142f2fb-c385-5364-acdf-f1a104167bfa,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,sample tube,1,82,1,1,1.0,0.0976,sample tube
+01_laboratory_centrifuge__61613007-798d-5b38-b4e3-b29ee795897b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,housing screw screw,1,82,1,1,1.0,0.0244,screw
+01_laboratory_centrifuge__64c0cf1d-b440-58c1-9dd2-d8ed45f0aa8a,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rotor tube socket,4,82,0,0,0.25,0.0976,tube socket
+01_laboratory_centrifuge__64d0e556-66a7-5c3c-a700-ed1138da50b6,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,chamber upper rim,2,82,0,1,0.5,0.0122,Lid
+01_laboratory_centrifuge__657ac4a9-2616-5a43-9d93-6fd19902a963,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,hinge bracket,4,82,0,0,0.25,0.0244,hinge bracket
+01_laboratory_centrifuge__6b457431-0ff6-56b5-ba72-bc3e17232cb9,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,tube cap,53,82,0,0,0.0189,0.0976,tube socket
+01_laboratory_centrifuge__6b696f6c-0e29-5ec9-b38c-6ec3e4819a15,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rear cooling vent,2,82,0,1,0.5,0.2317,rear cooling vent
+01_laboratory_centrifuge__76255d1d-1ad8-5061-b098-63e8875148ca,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,tube cap,53,82,0,0,0.0189,0.0976,tube socket
+01_laboratory_centrifuge__769a6423-5c65-5e29-9a39-58a409c12642,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,housing side,2,82,0,1,0.5,0.0244,side panel
+01_laboratory_centrifuge__76b9361f-be0e-541b-a357-7affcac8ba06,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,control button,36,82,0,0,0.0278,0.0244,Control panel
+01_laboratory_centrifuge__76eb7bb2-843a-525c-9e98-2cfc17244887,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,tube cap,53,82,0,0,0.0189,0.0976,tube socket
+01_laboratory_centrifuge__78764f09-e39d-595f-a2a9-9685623dc322,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rear cooling vent,2,82,0,1,0.5,0.2317,rear cooling vent
+01_laboratory_centrifuge__880c4ebf-35a9-52cf-afe7-a7be2780a099,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,tube cap,53,82,0,0,0.0189,0.0976,tube socket
+01_laboratory_centrifuge__8c059d68-9468-55b3-92ec-e99b922151e7,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,sample tube,1,82,1,1,1.0,0.0976,sample tube
+01_laboratory_centrifuge__91f80cb0-dfd9-591e-adac-3d5ce1e396ac,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rear cooling vent,2,82,0,1,0.5,0.2317,rear cooling vent
+01_laboratory_centrifuge__93eec4aa-e933-5096-82dd-5611e3f37631,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,tube body,2,82,0,1,0.5,0.0976,tube socket
+01_laboratory_centrifuge__9a23ff39-430f-5709-805e-fb97241dd733,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rotor tube socket,4,82,0,0,0.25,0.0976,tube socket
+01_laboratory_centrifuge__9c728ae2-08b9-5ab4-9fd4-ad8fc7e31731,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,tube cap,53,82,0,0,0.0189,0.0976,tube socket
+01_laboratory_centrifuge__9cb9d545-5fdf-5995-af4b-a54c5c3a3dae,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rear cooling vent,2,82,0,1,0.5,0.2317,rear cooling vent
+01_laboratory_centrifuge__b0b2b213-55af-5c4d-9dbc-4e75429143e1,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rotor central hub,28,82,0,0,0.0357,0.0122,central hub
+01_laboratory_centrifuge__b322ad26-1ebf-51df-86e7-c74d84728b1b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,lid latch,1,82,1,1,1.0,0.0122,Latch
+01_laboratory_centrifuge__b3ad185e-ac0f-5903-911b-9d78bf71c125,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,tube cap,53,82,0,0,0.0189,0.0976,tube socket
+01_laboratory_centrifuge__b47d75fd-0320-5b0f-aa04-c10b1fd2a081,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,tube body,2,82,0,1,0.5,0.0976,tube socket
+01_laboratory_centrifuge__ba8d7587-ba47-5751-91a5-5a9b2c13a7b8,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,housing end,3,82,0,1,0.3333,0.0244,side panel
+01_laboratory_centrifuge__bc00a33e-dab8-54e2-b72a-0938be3f9943,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rear cooling vent,2,82,0,1,0.5,0.2317,rear cooling vent
+01_laboratory_centrifuge__bc9e85e1-9665-5c6a-8738-46197b73579d,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rotor tube socket,4,82,0,0,0.25,0.0976,tube socket
+01_laboratory_centrifuge__c06863bd-f004-5744-9864-fb9ea67c3286,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rear cooling vent,2,82,0,1,0.5,0.2317,rear cooling vent
+01_laboratory_centrifuge__c27df6ae-dcc5-526f-912f-daad22c69a07,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rotor tube socket,4,82,0,0,0.25,0.0976,tube socket
+01_laboratory_centrifuge__c369c3bc-93f1-5a0e-b2ff-d91d01c880b8,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,tube cap,53,82,0,0,0.0189,0.0976,tube socket
+01_laboratory_centrifuge__c39b4fe2-1276-5fd5-94f8-d4a30aac0814,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rear cooling vent,2,82,0,1,0.5,0.2317,rear cooling vent
+01_laboratory_centrifuge__c51a75fd-1202-56d4-8d2d-c5935d73941a,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rubber foot,3,82,0,1,0.3333,0.0488,rubber foot
+01_laboratory_centrifuge__c68a37c7-ae32-5f33-b491-34539311e326,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rear cooling vent,2,82,0,1,0.5,0.2317,rear cooling vent
+01_laboratory_centrifuge__cd9e8524-1aa5-5e13-afc1-d8c05b331885,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,sample tube,1,82,1,1,1.0,0.0976,sample tube
+01_laboratory_centrifuge__cdd68e25-cf67-55c0-98b4-f7591629dc5d,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,control button,36,82,0,0,0.0278,0.0244,Control panel
+01_laboratory_centrifuge__cf31a046-bace-5d4a-96c6-00e78261c51e,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,control fascia,46,82,0,0,0.0217,0.0122,hinge pin
+01_laboratory_centrifuge__cf6ee2a5-73e8-5d76-afcc-14fc6b36e230,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,lcd display,73,82,0,0,0.0137,0.0122,Control panel
+01_laboratory_centrifuge__d3908de4-570a-5dd5-a281-99851c192fa6,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rotor assembly,1,82,1,1,1.0,0.0122,Rotor assembly
+01_laboratory_centrifuge__d9cd1b43-9d60-5bcd-b897-2a5b6bf98e9f,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rear cooling vent,2,82,0,1,0.5,0.2317,rear cooling vent
+01_laboratory_centrifuge__dd152e06-183a-5472-9789-7a8a573c0435,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,sample tube,1,82,1,1,1.0,0.0976,sample tube
+01_laboratory_centrifuge__e5cd865b-9882-56f6-ab33-e5458164c122,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rotor tube socket,4,82,0,0,0.25,0.0976,tube socket
+01_laboratory_centrifuge__e859e853-4640-5157-88d0-d67472eb252a,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rear cooling vent,2,82,0,1,0.5,0.2317,rear cooling vent
+01_laboratory_centrifuge__f00ddc74-395a-54aa-91bb-171da460b737,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rear cooling vent,2,82,0,1,0.5,0.2317,rear cooling vent
+01_laboratory_centrifuge__f0f9fa20-85ca-56c8-b5bb-1a1d244658fe,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,tube body,2,82,0,1,0.5,0.0976,tube socket
+01_laboratory_centrifuge__f2043b7a-eeb6-5924-8a78-ca9d3c59d39b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rotor tube socket,4,82,0,0,0.25,0.0976,tube socket
+01_laboratory_centrifuge__f6c1112d-20c2-5a0b-8b53-f329a687b74e,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,sample tube,1,82,1,1,1.0,0.0976,sample tube
+01_laboratory_centrifuge__f72b6248-3f97-56be-afa5-347b80f46083,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rotor tube socket,4,82,0,0,0.25,0.0976,tube socket
+01_laboratory_centrifuge__f79ff17f-bf58-5034-a1eb-dab12484faf2,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rear cooling vent,2,82,0,1,0.5,0.2317,rear cooling vent
+01_laboratory_centrifuge__f8046a44-f0aa-568c-9a56-19426562f5fc,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,lid seal,3,82,0,1,0.3333,0.0122,Lid seal
+01_laboratory_centrifuge__f99c0832-5815-5d55-aee3-d9db20ef4201,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,tube body,2,82,0,1,0.5,0.0976,tube socket
+01_laboratory_centrifuge__fcc47f52-b0e7-5a07-aff7-f7b6643a5143,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,housing end,3,82,0,1,0.3333,0.0244,side panel
+01_laboratory_centrifuge__fcf9f2ef-059d-5244-bb14-4af07e0a73e0,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,hier_doc,rear cooling vent,2,82,0,1,0.5,0.2317,rear cooling vent
+01_laboratory_centrifuge__01684e36-5610-564a-bbdf-f7ce61d5cc7c,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,housing assembly,4,83,0,0,0.25,0.012,housing screw
+01_laboratory_centrifuge__02088cd9-a00a-5e8f-b154-c9f0002014a1,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,sample tube,25,83,0,0,0.04,0.0964,Pin
+01_laboratory_centrifuge__03845ea5-6294-5fd6-af77-e37fd55377c3,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rear cooling vent,1,83,1,1,1.0,0.241,guide vane
+01_laboratory_centrifuge__04321abf-6af8-5f59-9d32-e4927215182f,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rubber foot,1,83,1,1,1.0,0.0482,foot
+01_laboratory_centrifuge__05fa9859-f098-584e-8d83-940a65518f6f,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rubber foot,1,83,1,1,1.0,0.0482,foot
+01_laboratory_centrifuge__074917b0-8b85-5262-90c8-fcb929826289,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,sample tube,25,83,0,0,0.04,0.0964,Pin
+01_laboratory_centrifuge__126b7851-0216-5000-86bc-1174b0ee192f,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,tube cap,1,83,1,1,1.0,0.0964,cap
+01_laboratory_centrifuge__1629e00b-7248-5ab5-9ca6-86a4492d3453,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rear cooling vent,1,83,1,1,1.0,0.241,guide vane
+01_laboratory_centrifuge__18671e19-ded7-5f05-b137-b2f81c9f9a87,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,tube body,1,83,1,1,1.0,0.0964,shaft
+01_laboratory_centrifuge__191f17dd-50ea-50e5-899c-dcf2c6a4c246,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,housing screw screw,1,83,1,1,1.0,0.0241,housing screw
+01_laboratory_centrifuge__1a069784-f9a1-5ef4-87c6-b0ff41adb55b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rotor disc,60,83,0,0,0.0167,0.012,shaft
+01_laboratory_centrifuge__20405acd-500c-5a5d-a1b3-111f7f8ab711,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,lid hinge pin,1,83,1,1,1.0,0.0241,Pin
+01_laboratory_centrifuge__23a7d73f-eb41-5c38-beff-8ec03e314857,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rear cooling vent,1,83,1,1,1.0,0.241,guide vane
+01_laboratory_centrifuge__2caae6ee-78e2-52c2-9002-455a35cab656,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,lid outer shell,1,83,1,1,1.0,0.012,lid
+01_laboratory_centrifuge__2e465b01-1e51-5848-ab6c-8c44f912dd6b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,housing side,1,83,1,1,1.0,0.0241,side panel
+01_laboratory_centrifuge__305f3137-e6a7-53f7-be8b-2e0cb0dac29e,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,hinge bracket,29,83,0,0,0.0345,0.0241,mounting foot
+01_laboratory_centrifuge__37fdb9ce-8d48-5615-a085-86889c78c514,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,lid hinge pin,1,83,1,1,1.0,0.0241,Pin
+01_laboratory_centrifuge__385a3bc6-5fdb-59b4-bc29-0388323bd336,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rotor locking nut,1,83,1,1,1.0,0.012,hex nut
+01_laboratory_centrifuge__3bd68110-4d63-5121-8f28-fe242d6287dc,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,housing base,2,83,0,1,0.5,0.012,housing screw
+01_laboratory_centrifuge__43be2ae5-5ab2-5170-8d9e-d38257dc1fc2,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,tube body,1,83,1,1,1.0,0.0964,shaft
+01_laboratory_centrifuge__43d0b138-cb0e-56f9-8d49-d6cd44ac9707,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rear cooling vent,1,83,1,1,1.0,0.241,guide vane
+01_laboratory_centrifuge__47b0b6fe-2c44-50b7-ba8f-06c92c3a3e9e,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,tube body,1,83,1,1,1.0,0.0964,shaft
+01_laboratory_centrifuge__483fe218-cae4-580f-8576-b6a1025f14ca,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,lid assembly,3,83,0,1,0.3333,0.012,lid
+01_laboratory_centrifuge__49e72537-d9bb-509b-8978-3bd155789f29,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rear cooling vent,1,83,1,1,1.0,0.241,guide vane
+01_laboratory_centrifuge__4f36fbe8-b5de-543e-838c-682c13d9f986,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rubber foot,1,83,1,1,1.0,0.0482,foot
+01_laboratory_centrifuge__50773d23-55b1-58f6-aa04-a49c7046a1d8,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,control panel,1,83,1,1,1.0,0.012,control panel
+01_laboratory_centrifuge__526cb6f1-9921-5507-b360-06163e258764,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rear cooling vent,1,83,1,1,1.0,0.241,guide vane
+01_laboratory_centrifuge__5a208c87-06e2-588c-9fe5-6ca0b4007fa1,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,sample tube,25,83,0,0,0.04,0.0964,Pin
+01_laboratory_centrifuge__5a41c995-bf80-50e8-8bbf-357d8f66f8a8,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rotor chamber floor,55,83,0,0,0.0182,0.012,shaft
+01_laboratory_centrifuge__5e9c7230-1457-511d-9e22-968a1110a9af,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rear cooling vent,1,83,1,1,1.0,0.241,guide vane
+01_laboratory_centrifuge__5f001821-e8de-503a-8b4b-342f2475c8a7,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rotor tube socket,31,83,0,0,0.0323,0.0964,shaft
+01_laboratory_centrifuge__5f216cef-8128-5da6-8813-f2ff53a0a850,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,tube body,1,83,1,1,1.0,0.0964,shaft
+01_laboratory_centrifuge__6142f2fb-c385-5364-acdf-f1a104167bfa,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,sample tube,25,83,0,0,0.04,0.0964,Pin
+01_laboratory_centrifuge__61613007-798d-5b38-b4e3-b29ee795897b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,housing screw screw,1,83,1,1,1.0,0.0241,housing screw
+01_laboratory_centrifuge__64c0cf1d-b440-58c1-9dd2-d8ed45f0aa8a,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rotor tube socket,31,83,0,0,0.0323,0.0964,shaft
+01_laboratory_centrifuge__64d0e556-66a7-5c3c-a700-ed1138da50b6,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,chamber upper rim,39,83,0,0,0.0256,0.012,cap
+01_laboratory_centrifuge__657ac4a9-2616-5a43-9d93-6fd19902a963,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,hinge bracket,29,83,0,0,0.0345,0.0241,mounting foot
+01_laboratory_centrifuge__6b457431-0ff6-56b5-ba72-bc3e17232cb9,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,tube cap,1,83,1,1,1.0,0.0964,cap
+01_laboratory_centrifuge__6b696f6c-0e29-5ec9-b38c-6ec3e4819a15,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rear cooling vent,1,83,1,1,1.0,0.241,guide vane
+01_laboratory_centrifuge__76255d1d-1ad8-5061-b098-63e8875148ca,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,tube cap,1,83,1,1,1.0,0.0964,cap
+01_laboratory_centrifuge__769a6423-5c65-5e29-9a39-58a409c12642,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,housing side,1,83,1,1,1.0,0.0241,side panel
+01_laboratory_centrifuge__76b9361f-be0e-541b-a357-7affcac8ba06,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,control button,20,83,0,0,0.05,0.0241,control panel
+01_laboratory_centrifuge__76eb7bb2-843a-525c-9e98-2cfc17244887,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,tube cap,1,83,1,1,1.0,0.0964,cap
+01_laboratory_centrifuge__78764f09-e39d-595f-a2a9-9685623dc322,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rear cooling vent,1,83,1,1,1.0,0.241,guide vane
+01_laboratory_centrifuge__880c4ebf-35a9-52cf-afe7-a7be2780a099,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,tube cap,1,83,1,1,1.0,0.0964,cap
+01_laboratory_centrifuge__8c059d68-9468-55b3-92ec-e99b922151e7,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,sample tube,25,83,0,0,0.04,0.0964,Pin
+01_laboratory_centrifuge__91f80cb0-dfd9-591e-adac-3d5ce1e396ac,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rear cooling vent,1,83,1,1,1.0,0.241,guide vane
+01_laboratory_centrifuge__93eec4aa-e933-5096-82dd-5611e3f37631,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,tube body,1,83,1,1,1.0,0.0964,shaft
+01_laboratory_centrifuge__9a23ff39-430f-5709-805e-fb97241dd733,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rotor tube socket,31,83,0,0,0.0323,0.0964,shaft
+01_laboratory_centrifuge__9c728ae2-08b9-5ab4-9fd4-ad8fc7e31731,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,tube cap,1,83,1,1,1.0,0.0964,cap
+01_laboratory_centrifuge__9cb9d545-5fdf-5995-af4b-a54c5c3a3dae,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rear cooling vent,1,83,1,1,1.0,0.241,guide vane
+01_laboratory_centrifuge__b0b2b213-55af-5c4d-9dbc-4e75429143e1,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rotor central hub,1,83,1,1,1.0,0.012,motor
+01_laboratory_centrifuge__b322ad26-1ebf-51df-86e7-c74d84728b1b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,lid latch,55,83,0,0,0.0182,0.012,Lid
+01_laboratory_centrifuge__b3ad185e-ac0f-5903-911b-9d78bf71c125,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,tube cap,1,83,1,1,1.0,0.0964,cap
+01_laboratory_centrifuge__b47d75fd-0320-5b0f-aa04-c10b1fd2a081,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,tube body,1,83,1,1,1.0,0.0964,shaft
+01_laboratory_centrifuge__ba8d7587-ba47-5751-91a5-5a9b2c13a7b8,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,housing end,16,83,0,0,0.0625,0.0241,housing screw
+01_laboratory_centrifuge__bc00a33e-dab8-54e2-b72a-0938be3f9943,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rear cooling vent,1,83,1,1,1.0,0.241,guide vane
+01_laboratory_centrifuge__bc9e85e1-9665-5c6a-8738-46197b73579d,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rotor tube socket,31,83,0,0,0.0323,0.0964,shaft
+01_laboratory_centrifuge__c06863bd-f004-5744-9864-fb9ea67c3286,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rear cooling vent,1,83,1,1,1.0,0.241,guide vane
+01_laboratory_centrifuge__c27df6ae-dcc5-526f-912f-daad22c69a07,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rotor tube socket,31,83,0,0,0.0323,0.0964,shaft
+01_laboratory_centrifuge__c369c3bc-93f1-5a0e-b2ff-d91d01c880b8,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,tube cap,1,83,1,1,1.0,0.0964,cap
+01_laboratory_centrifuge__c39b4fe2-1276-5fd5-94f8-d4a30aac0814,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rear cooling vent,1,83,1,1,1.0,0.241,guide vane
+01_laboratory_centrifuge__c51a75fd-1202-56d4-8d2d-c5935d73941a,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rubber foot,1,83,1,1,1.0,0.0482,foot
+01_laboratory_centrifuge__c68a37c7-ae32-5f33-b491-34539311e326,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rear cooling vent,1,83,1,1,1.0,0.241,guide vane
+01_laboratory_centrifuge__cd9e8524-1aa5-5e13-afc1-d8c05b331885,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,sample tube,25,83,0,0,0.04,0.0964,Pin
+01_laboratory_centrifuge__cdd68e25-cf67-55c0-98b4-f7591629dc5d,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,control button,20,83,0,0,0.05,0.0241,control panel
+01_laboratory_centrifuge__cf31a046-bace-5d4a-96c6-00e78261c51e,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,control fascia,79,83,0,0,0.0127,0.012,side stiffener
+01_laboratory_centrifuge__cf6ee2a5-73e8-5d76-afcc-14fc6b36e230,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,lcd display,75,83,0,0,0.0133,0.012,control panel
+01_laboratory_centrifuge__d3908de4-570a-5dd5-a281-99851c192fa6,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rotor assembly,4,83,0,0,0.25,0.012,Shaft
+01_laboratory_centrifuge__d9cd1b43-9d60-5bcd-b897-2a5b6bf98e9f,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rear cooling vent,1,83,1,1,1.0,0.241,guide vane
+01_laboratory_centrifuge__dd152e06-183a-5472-9789-7a8a573c0435,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,sample tube,25,83,0,0,0.04,0.0964,Pin
+01_laboratory_centrifuge__e5cd865b-9882-56f6-ab33-e5458164c122,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rotor tube socket,31,83,0,0,0.0323,0.0964,shaft
+01_laboratory_centrifuge__e859e853-4640-5157-88d0-d67472eb252a,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rear cooling vent,1,83,1,1,1.0,0.241,guide vane
+01_laboratory_centrifuge__f00ddc74-395a-54aa-91bb-171da460b737,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rear cooling vent,1,83,1,1,1.0,0.241,guide vane
+01_laboratory_centrifuge__f0f9fa20-85ca-56c8-b5bb-1a1d244658fe,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,tube body,1,83,1,1,1.0,0.0964,shaft
+01_laboratory_centrifuge__f2043b7a-eeb6-5924-8a78-ca9d3c59d39b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rotor tube socket,31,83,0,0,0.0323,0.0964,shaft
+01_laboratory_centrifuge__f6c1112d-20c2-5a0b-8b53-f329a687b74e,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,sample tube,25,83,0,0,0.04,0.0964,Pin
+01_laboratory_centrifuge__f72b6248-3f97-56be-afa5-347b80f46083,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rotor tube socket,31,83,0,0,0.0323,0.0964,shaft
+01_laboratory_centrifuge__f79ff17f-bf58-5034-a1eb-dab12484faf2,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rear cooling vent,1,83,1,1,1.0,0.241,guide vane
+01_laboratory_centrifuge__f8046a44-f0aa-568c-9a56-19426562f5fc,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,lid seal,4,83,0,0,0.25,0.012,Lid
+01_laboratory_centrifuge__f99c0832-5815-5d55-aee3-d9db20ef4201,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,tube body,1,83,1,1,1.0,0.0964,shaft
+01_laboratory_centrifuge__fcc47f52-b0e7-5a07-aff7-f7b6643a5143,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,housing end,16,83,0,0,0.0625,0.0241,housing screw
+01_laboratory_centrifuge__fcf9f2ef-059d-5244-bb14-4af07e0a73e0,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,noname,rear cooling vent,1,83,1,1,1.0,0.241,guide vane
+01_laboratory_centrifuge__01684e36-5610-564a-bbdf-f7ce61d5cc7c,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,housing assembly,2,83,0,1,0.5,0.012,machine screw
+01_laboratory_centrifuge__02088cd9-a00a-5e8f-b154-c9f0002014a1,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,sample tube,41,83,0,0,0.0244,0.0964,top cover
+01_laboratory_centrifuge__03845ea5-6294-5fd6-af77-e37fd55377c3,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rear cooling vent,1,83,1,1,1.0,0.241,Side ventilation grille
+01_laboratory_centrifuge__04321abf-6af8-5f59-9d32-e4927215182f,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rubber foot,3,83,0,1,0.3333,0.0482,rubber foot
+01_laboratory_centrifuge__05fa9859-f098-584e-8d83-940a65518f6f,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rubber foot,3,83,0,1,0.3333,0.0482,rubber foot
+01_laboratory_centrifuge__074917b0-8b85-5262-90c8-fcb929826289,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,sample tube,41,83,0,0,0.0244,0.0964,top cover
+01_laboratory_centrifuge__126b7851-0216-5000-86bc-1174b0ee192f,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,tube cap,26,83,0,0,0.0385,0.0964,handle
+01_laboratory_centrifuge__1629e00b-7248-5ab5-9ca6-86a4492d3453,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rear cooling vent,1,83,1,1,1.0,0.241,Side ventilation grille
+01_laboratory_centrifuge__18671e19-ded7-5f05-b137-b2f81c9f9a87,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,tube body,48,83,0,0,0.0208,0.0964,top cover
+01_laboratory_centrifuge__191f17dd-50ea-50e5-899c-dcf2c6a4c246,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,housing screw screw,1,83,1,1,1.0,0.0241,machine screw
+01_laboratory_centrifuge__1a069784-f9a1-5ef4-87c6-b0ff41adb55b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rotor disc,5,83,0,0,0.2,0.012,rubber foot
+01_laboratory_centrifuge__20405acd-500c-5a5d-a1b3-111f7f8ab711,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,lid hinge pin,37,83,0,0,0.027,0.0241,side handle
+01_laboratory_centrifuge__23a7d73f-eb41-5c38-beff-8ec03e314857,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rear cooling vent,1,83,1,1,1.0,0.241,Side ventilation grille
+01_laboratory_centrifuge__2caae6ee-78e2-52c2-9002-455a35cab656,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,lid outer shell,2,83,0,1,0.5,0.012,side handle
+01_laboratory_centrifuge__2e465b01-1e51-5848-ab6c-8c44f912dd6b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,housing side,36,83,0,0,0.0278,0.0241,Side ventilation grille
+01_laboratory_centrifuge__305f3137-e6a7-53f7-be8b-2e0cb0dac29e,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,hinge bracket,16,83,0,0,0.0625,0.0241,standoff
+01_laboratory_centrifuge__37fdb9ce-8d48-5615-a085-86889c78c514,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,lid hinge pin,37,83,0,0,0.027,0.0241,side handle
+01_laboratory_centrifuge__385a3bc6-5fdb-59b4-bc29-0388323bd336,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rotor locking nut,11,83,0,0,0.0909,0.012,rubber foot
+01_laboratory_centrifuge__3bd68110-4d63-5121-8f28-fe242d6287dc,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,housing base,17,83,0,0,0.0588,0.012,enclosure
+01_laboratory_centrifuge__43be2ae5-5ab2-5170-8d9e-d38257dc1fc2,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,tube body,48,83,0,0,0.0208,0.0964,top cover
+01_laboratory_centrifuge__43d0b138-cb0e-56f9-8d49-d6cd44ac9707,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rear cooling vent,1,83,1,1,1.0,0.241,Side ventilation grille
+01_laboratory_centrifuge__47b0b6fe-2c44-50b7-ba8f-06c92c3a3e9e,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,tube body,48,83,0,0,0.0208,0.0964,top cover
+01_laboratory_centrifuge__483fe218-cae4-580f-8576-b6a1025f14ca,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,lid assembly,61,83,0,0,0.0164,0.012,machine screw
+01_laboratory_centrifuge__49e72537-d9bb-509b-8978-3bd155789f29,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rear cooling vent,1,83,1,1,1.0,0.241,Side ventilation grille
+01_laboratory_centrifuge__4f36fbe8-b5de-543e-838c-682c13d9f986,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rubber foot,3,83,0,1,0.3333,0.0482,rubber foot
+01_laboratory_centrifuge__50773d23-55b1-58f6-aa04-a49c7046a1d8,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,control panel,1,83,1,1,1.0,0.012,front panel
+01_laboratory_centrifuge__526cb6f1-9921-5507-b360-06163e258764,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rear cooling vent,1,83,1,1,1.0,0.241,Side ventilation grille
+01_laboratory_centrifuge__5a208c87-06e2-588c-9fe5-6ca0b4007fa1,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,sample tube,41,83,0,0,0.0244,0.0964,top cover
+01_laboratory_centrifuge__5a41c995-bf80-50e8-8bbf-357d8f66f8a8,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rotor chamber floor,42,83,0,0,0.0238,0.012,Foot
+01_laboratory_centrifuge__5e9c7230-1457-511d-9e22-968a1110a9af,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rear cooling vent,1,83,1,1,1.0,0.241,Side ventilation grille
+01_laboratory_centrifuge__5f001821-e8de-503a-8b4b-342f2475c8a7,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rotor tube socket,1,83,1,1,1.0,0.0964,rubber foot
+01_laboratory_centrifuge__5f216cef-8128-5da6-8813-f2ff53a0a850,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,tube body,48,83,0,0,0.0208,0.0964,top cover
+01_laboratory_centrifuge__6142f2fb-c385-5364-acdf-f1a104167bfa,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,sample tube,41,83,0,0,0.0244,0.0964,top cover
+01_laboratory_centrifuge__61613007-798d-5b38-b4e3-b29ee795897b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,housing screw screw,1,83,1,1,1.0,0.0241,machine screw
+01_laboratory_centrifuge__64c0cf1d-b440-58c1-9dd2-d8ed45f0aa8a,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rotor tube socket,1,83,1,1,1.0,0.0964,rubber foot
+01_laboratory_centrifuge__64d0e556-66a7-5c3c-a700-ed1138da50b6,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,chamber upper rim,9,83,0,0,0.1111,0.012,top cover
+01_laboratory_centrifuge__657ac4a9-2616-5a43-9d93-6fd19902a963,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,hinge bracket,16,83,0,0,0.0625,0.0241,standoff
+01_laboratory_centrifuge__6b457431-0ff6-56b5-ba72-bc3e17232cb9,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,tube cap,26,83,0,0,0.0385,0.0964,handle
+01_laboratory_centrifuge__6b696f6c-0e29-5ec9-b38c-6ec3e4819a15,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rear cooling vent,1,83,1,1,1.0,0.241,Side ventilation grille
+01_laboratory_centrifuge__76255d1d-1ad8-5061-b098-63e8875148ca,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,tube cap,26,83,0,0,0.0385,0.0964,handle
+01_laboratory_centrifuge__769a6423-5c65-5e29-9a39-58a409c12642,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,housing side,36,83,0,0,0.0278,0.0241,Side ventilation grille
+01_laboratory_centrifuge__76b9361f-be0e-541b-a357-7affcac8ba06,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,control button,1,83,1,1,1.0,0.0241,knob
+01_laboratory_centrifuge__76eb7bb2-843a-525c-9e98-2cfc17244887,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,tube cap,26,83,0,0,0.0385,0.0964,handle
+01_laboratory_centrifuge__78764f09-e39d-595f-a2a9-9685623dc322,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rear cooling vent,1,83,1,1,1.0,0.241,Side ventilation grille
+01_laboratory_centrifuge__880c4ebf-35a9-52cf-afe7-a7be2780a099,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,tube cap,26,83,0,0,0.0385,0.0964,handle
+01_laboratory_centrifuge__8c059d68-9468-55b3-92ec-e99b922151e7,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,sample tube,41,83,0,0,0.0244,0.0964,top cover
+01_laboratory_centrifuge__91f80cb0-dfd9-591e-adac-3d5ce1e396ac,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rear cooling vent,1,83,1,1,1.0,0.241,Side ventilation grille
+01_laboratory_centrifuge__93eec4aa-e933-5096-82dd-5611e3f37631,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,tube body,48,83,0,0,0.0208,0.0964,top cover
+01_laboratory_centrifuge__9a23ff39-430f-5709-805e-fb97241dd733,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rotor tube socket,1,83,1,1,1.0,0.0964,rubber foot
+01_laboratory_centrifuge__9c728ae2-08b9-5ab4-9fd4-ad8fc7e31731,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,tube cap,26,83,0,0,0.0385,0.0964,handle
+01_laboratory_centrifuge__9cb9d545-5fdf-5995-af4b-a54c5c3a3dae,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rear cooling vent,1,83,1,1,1.0,0.241,Side ventilation grille
+01_laboratory_centrifuge__b0b2b213-55af-5c4d-9dbc-4e75429143e1,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rotor central hub,12,83,0,0,0.0833,0.012,rubber foot
+01_laboratory_centrifuge__b322ad26-1ebf-51df-86e7-c74d84728b1b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,lid latch,24,83,0,0,0.0417,0.012,side handle
+01_laboratory_centrifuge__b3ad185e-ac0f-5903-911b-9d78bf71c125,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,tube cap,26,83,0,0,0.0385,0.0964,handle
+01_laboratory_centrifuge__b47d75fd-0320-5b0f-aa04-c10b1fd2a081,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,tube body,48,83,0,0,0.0208,0.0964,top cover
+01_laboratory_centrifuge__ba8d7587-ba47-5751-91a5-5a9b2c13a7b8,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,housing end,3,83,0,1,0.3333,0.0241,enclosure
+01_laboratory_centrifuge__bc00a33e-dab8-54e2-b72a-0938be3f9943,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rear cooling vent,1,83,1,1,1.0,0.241,Side ventilation grille
+01_laboratory_centrifuge__bc9e85e1-9665-5c6a-8738-46197b73579d,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rotor tube socket,1,83,1,1,1.0,0.0964,rubber foot
+01_laboratory_centrifuge__c06863bd-f004-5744-9864-fb9ea67c3286,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rear cooling vent,1,83,1,1,1.0,0.241,Side ventilation grille
+01_laboratory_centrifuge__c27df6ae-dcc5-526f-912f-daad22c69a07,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rotor tube socket,1,83,1,1,1.0,0.0964,rubber foot
+01_laboratory_centrifuge__c369c3bc-93f1-5a0e-b2ff-d91d01c880b8,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,tube cap,26,83,0,0,0.0385,0.0964,handle
+01_laboratory_centrifuge__c39b4fe2-1276-5fd5-94f8-d4a30aac0814,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rear cooling vent,1,83,1,1,1.0,0.241,Side ventilation grille
+01_laboratory_centrifuge__c51a75fd-1202-56d4-8d2d-c5935d73941a,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rubber foot,3,83,0,1,0.3333,0.0482,rubber foot
+01_laboratory_centrifuge__c68a37c7-ae32-5f33-b491-34539311e326,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rear cooling vent,1,83,1,1,1.0,0.241,Side ventilation grille
+01_laboratory_centrifuge__cd9e8524-1aa5-5e13-afc1-d8c05b331885,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,sample tube,41,83,0,0,0.0244,0.0964,top cover
+01_laboratory_centrifuge__cdd68e25-cf67-55c0-98b4-f7591629dc5d,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,control button,1,83,1,1,1.0,0.0241,knob
+01_laboratory_centrifuge__cf31a046-bace-5d4a-96c6-00e78261c51e,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,control fascia,7,83,0,0,0.1429,0.012,foot
+01_laboratory_centrifuge__cf6ee2a5-73e8-5d76-afcc-14fc6b36e230,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,lcd display,45,83,0,0,0.0222,0.012,front panel
+01_laboratory_centrifuge__d3908de4-570a-5dd5-a281-99851c192fa6,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rotor assembly,68,83,0,0,0.0147,0.012,machine screw
+01_laboratory_centrifuge__d9cd1b43-9d60-5bcd-b897-2a5b6bf98e9f,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rear cooling vent,1,83,1,1,1.0,0.241,Side ventilation grille
+01_laboratory_centrifuge__dd152e06-183a-5472-9789-7a8a573c0435,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,sample tube,41,83,0,0,0.0244,0.0964,top cover
+01_laboratory_centrifuge__e5cd865b-9882-56f6-ab33-e5458164c122,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rotor tube socket,1,83,1,1,1.0,0.0964,rubber foot
+01_laboratory_centrifuge__e859e853-4640-5157-88d0-d67472eb252a,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rear cooling vent,1,83,1,1,1.0,0.241,Side ventilation grille
+01_laboratory_centrifuge__f00ddc74-395a-54aa-91bb-171da460b737,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rear cooling vent,1,83,1,1,1.0,0.241,Side ventilation grille
+01_laboratory_centrifuge__f0f9fa20-85ca-56c8-b5bb-1a1d244658fe,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,tube body,48,83,0,0,0.0208,0.0964,top cover
+01_laboratory_centrifuge__f2043b7a-eeb6-5924-8a78-ca9d3c59d39b,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rotor tube socket,1,83,1,1,1.0,0.0964,rubber foot
+01_laboratory_centrifuge__f6c1112d-20c2-5a0b-8b53-f329a687b74e,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,sample tube,41,83,0,0,0.0244,0.0964,top cover
+01_laboratory_centrifuge__f72b6248-3f97-56be-afa5-347b80f46083,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rotor tube socket,1,83,1,1,1.0,0.0964,rubber foot
+01_laboratory_centrifuge__f79ff17f-bf58-5034-a1eb-dab12484faf2,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rear cooling vent,1,83,1,1,1.0,0.241,Side ventilation grille
+01_laboratory_centrifuge__f8046a44-f0aa-568c-9a56-19426562f5fc,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,lid seal,13,83,0,0,0.0769,0.012,Grommet
+01_laboratory_centrifuge__f99c0832-5815-5d55-aee3-d9db20ef4201,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,tube body,48,83,0,0,0.0208,0.0964,top cover
+01_laboratory_centrifuge__fcc47f52-b0e7-5a07-aff7-f7b6643a5143,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,housing end,3,83,0,1,0.3333,0.0241,enclosure
+01_laboratory_centrifuge__fcf9f2ef-059d-5244-bb14-4af07e0a73e0,01_laboratory_centrifuge,nvidia_nemotron-3.5-super-vl_free,topdown,rear cooling vent,1,83,1,1,1.0,0.241,Side ventilation grille

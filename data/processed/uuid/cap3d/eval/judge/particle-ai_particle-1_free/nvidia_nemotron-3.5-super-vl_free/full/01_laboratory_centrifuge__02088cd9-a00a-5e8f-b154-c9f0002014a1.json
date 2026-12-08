@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__02088cd9-a00a-5e8f-b154-c9f0002014a1",
+  "key": "31ed06b76cf2441f91b103d7648648ce1e7bfb4b0a22bba87065fbc93bb74e29",
+  "judgement": {
+    "reason": "The generated name 'centrifuge tube' clearly refers to the sample tube in the rotor assembly.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795625103-3Vyylmt3PyToePLfpKT5",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1127,
+      "output": 182,
+      "reasoning": 132
+    },
+    "cost_usd": 0.0,
+    "seconds": 6.65,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Sample_Tube_5\nPosition in tree: Rotor_Assembly\nKind: sub-assembly of 2 parts\nGenerated:\n  name: centrifuge tube\n  type: component\n  function: holds sample material during centrifugation\n  description: A cylindrical tube with a dark blue cap/rim, one of several identical tubes arranged in a circular pattern on the rotor base."
+  }
+}

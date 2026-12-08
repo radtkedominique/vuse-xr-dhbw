@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__f2043b7a-eeb6-5924-8a78-ca9d3c59d39b",
+  "key": "9dd88a2d5fbd0b204df8e071b6870c61edb67faa6312927207cd970db5f8df34",
+  "judgement": {
+    "reason": "The generated name and description identify a washer/spacer, not the rotor tube socket; this is a different part.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794794-9iXMnGrItm1bFWuGZ4Sx",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1121,
+      "output": 254,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.24,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_TubeSocket_2\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: washer\n  type: part\n  function: distributes load or acts as a spacer\n  description: A flat, annular ring with a central hole, likely used as a hardware washer or spacer within the assembly."
+  }
+}

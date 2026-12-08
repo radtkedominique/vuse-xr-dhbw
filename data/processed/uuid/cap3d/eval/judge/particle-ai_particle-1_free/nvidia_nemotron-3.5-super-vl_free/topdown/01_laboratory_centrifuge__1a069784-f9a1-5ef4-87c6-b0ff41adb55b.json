@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__1a069784-f9a1-5ef4-87c6-b0ff41adb55b",
+  "key": "2e0d5d3d7a181e9359ac472b9ed4053a1e811de1236f38e863c4337cbbe892ef",
+  "judgement": {
+    "reason": "The rotor disc is inside the rotor assembly, not a chassis foot; the model named a different part of the centrifuge.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794872-mW74G6hW18RnGvDvA3Mw",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1125,
+      "output": 160,
+      "reasoning": 96
+    },
+    "cost_usd": 0.0,
+    "seconds": 0.93,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_Disc\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: rubber foot\n  type: fastener / hardware\n  function: Elevates the unit and prevents sliding.\n  description: A small, black, cylindrical disc located at the bottom corners of the chassis. It serves as a support and anti-slip element."
+  }
+}

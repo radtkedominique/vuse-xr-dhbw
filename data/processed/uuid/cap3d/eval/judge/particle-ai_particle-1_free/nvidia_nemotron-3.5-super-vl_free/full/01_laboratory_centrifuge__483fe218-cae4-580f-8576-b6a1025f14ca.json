@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__483fe218-cae4-580f-8576-b6a1025f14ca",
+  "key": "d1fa3cdeebd9d05690a358196e40f08a7ff3d20abc5e47d379b6d4d080f62182",
+  "judgement": {
+    "reason": "The generated name 'lid' clearly refers to the Lid_Assembly, and the function matches enclosing the rotor chamber.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793659-HMI2tTDobdM7jJaweXGG",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1119,
+      "output": 142,
+      "reasoning": 88
+    },
+    "cost_usd": 0.0,
+    "seconds": 0.92,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Lid_Assembly\nPosition in tree: (top level)\nKind: sub-assembly of 3 parts\nGenerated:\n  name: lid\n  type: cover\n  function: encloses the rotor chamber\n  description: The top cover of the centrifuge, which sits on the main body to enclose the spinning rotor during operation."
+  }
+}

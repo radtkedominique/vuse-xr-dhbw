@@ -1,0 +1,38 @@
+{
+  "part_id": "01_laboratory_centrifuge__fcf9f2ef-059d-5244-bb14-4af07e0a73e0",
+  "caption": {
+    "name": "lid latch",
+    "type": "fastener",
+    "function": "secures the centrifuge lid during operation",
+    "description": "A thin vertical rectangular plate located on the side walls of the centrifuge housing. Based on its appearance in multiple views on opposite sides (left and right), there are likely multiple identical instances of this part acting as latches or locking mechanisms for the lid.",
+    "confidence": 0.75
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "baseline",
+    "variant_cfg": {
+      "input_views": "part+highlight",
+      "asset_name": true
+    },
+    "input_views": "part+highlight",
+    "group": "01_laboratory_centrifuge__01684e36-5610-564a-bbdf-f7ce61d5cc7c",
+    "structure": null,
+    "document": null,
+    "asset_caption": null,
+    "parent_caption": null,
+    "prompt": "You see renders of one part of a 3D model of a laboratory centrifuge.\nImage 1: 8 views of the isolated part.\nImage 2: the same 8 views of the whole laboratory centrifuge, with the part highlighted in orange and the rest transparent.\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 25.8,
+    "tokens": {
+      "input": 1161,
+      "output": 2981,
+      "thinking": 2889,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795688426-ZKAOyzfU7gEKMj37l6jN"
+    },
+    "created": "2026-11-26T10:20:52+00:00"
+  }
+}

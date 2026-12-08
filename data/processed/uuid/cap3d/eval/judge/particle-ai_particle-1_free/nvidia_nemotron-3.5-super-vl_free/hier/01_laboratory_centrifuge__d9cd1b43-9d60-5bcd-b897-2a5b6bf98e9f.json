@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__d9cd1b43-9d60-5bcd-b897-2a5b6bf98e9f",
+  "key": "2caa22545c67f642e02dd26f1e2bda52729a9f33124e9abba2553fa5e691fbc2",
+  "judgement": {
+    "reason": "The generated name describes a side support bar, not the rear cooling vent; it names a different part and its function is unrelated to cooling/ventilation.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794202-EcazErL8vfvY3JlJSnXE",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1123,
+      "output": 262,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 39.02,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_0\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Side support bar\n  type: structural component\n  function: vertical support or brace for the housing\n  description: Elongated flat bar located on the side of the centrifuge assembly, likely one of multiple identical supports."
+  }
+}

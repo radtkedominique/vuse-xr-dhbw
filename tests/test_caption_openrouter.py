@@ -111,3 +111,12 @@ def test_models_yaml_entries_are_usable():
     for mid, m in models.items():
         assert m["backend"] in caption.BACKENDS, mid
         assert m["model"], mid
+
+
+def test_remote_disconnect_is_retried(api, monkeypatch):
+    import http.client
+    monkeypatch.setattr(caption.time, "sleep", lambda s: None)
+    _, answers = api
+    answers += [http.client.RemoteDisconnected("closed"), ConnectionResetError("reset"), response(json.dumps(CAP))]
+    cap, _ = call_with_retry("openrouter", "p", [PNG], {**CC, "retries": 3})
+    assert cap == CAP and not answers

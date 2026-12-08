@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__5a41c995-bf80-50e8-8bbf-357d8f66f8a8",
+  "key": "95bd52a1bc0e1adffde8db1fc621437b7b85d10ff6df1a67a1dc2525c2f27233",
+  "judgement": {
+    "reason": "The generated name and description refer to the flat disc at the bottom of the rotor chamber, which is the same part as Rotor_Chamber_Floor.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793208-JI0KYSdmQpqFqrvWbyij",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1131,
+      "output": 217,
+      "reasoning": 154
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.47,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_Chamber_Floor\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Base plate\n  type: part\n  function: Sits at the bottom of the centrifuge chamber, likely serving as a mounting base or protective floor for the rotor assembly.\n  description: A flat, circular disc located at the bottom center of the centrifuge housing."
+  }
+}

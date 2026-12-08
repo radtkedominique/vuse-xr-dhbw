@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__9cb9d545-5fdf-5995-af4b-a54c5c3a3dae",
+  "key": "9ea203696b465a7fdaa3b8f15797816c76cbc73be3d7c42ff0b086bdc00a6fd5",
+  "judgement": {
+    "reason": "The rear cooling vent in the housing is not a tube holder; the model named a rotor component instead.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794076-VLfGpqxTAXU50mphZrMj",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1112,
+      "output": 257,
+      "reasoning": 197
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.58,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_10\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: tube holder\n  type: part\n  function: holds laboratory test tubes in the rotor\n  description: one of 20 identical elongated holders distributed around the centrifuge rotor"
+  }
+}

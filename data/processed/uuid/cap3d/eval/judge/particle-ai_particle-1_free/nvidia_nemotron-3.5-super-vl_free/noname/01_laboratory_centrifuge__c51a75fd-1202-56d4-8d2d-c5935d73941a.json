@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__c51a75fd-1202-56d4-8d2d-c5935d73941a",
+  "key": "3d840f3f3aef9b0b4e8940888a069a5b6b34925d89e11b3b09b74112965aff40",
+  "judgement": {
+    "reason": "The generated name 'foot' clearly refers to the rubber foot, a more general synonym for Rubber_Foot_2.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794739-p6rRSTUN46KKLHBcuR4t",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1110,
+      "output": 193,
+      "reasoning": 138
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.19,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rubber_Foot_2\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: foot\n  type: rubber foot\n  function: elevates and protects the enclosure base\n  description: A small cylindrical foot located at the bottom corners of the chassis assembly."
+  }
+}

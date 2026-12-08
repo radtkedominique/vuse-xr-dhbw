@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__f8046a44-f0aa-568c-9a56-19426562f5fc",
+  "key": "27ba9c293fd796549d8e22d319ff669a4fd33342b64be8c516c1f3b702ab9f85",
+  "judgement": {
+    "reason": "Lid gasket is a clear synonym for the lid seal, and the sealing function matches the part.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793838-KO2Gf1W6ceStLCGqxVar",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1129,
+      "output": 187,
+      "reasoning": 135
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.21,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Lid_Seal\nPosition in tree: Lid_Assembly\nKind: single part\nGenerated:\n  name: lid gasket\n  type: seal\n  function: seals the interface between the centrifuge lid and the main body chamber\n  description: A flat, elliptical black ring gasket located on the rim of the centrifuge body, designed to compress against the lid when closed."
+  }
+}

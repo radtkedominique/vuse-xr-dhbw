@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__5a41c995-bf80-50e8-8bbf-357d8f66f8a8",
+  "key": "847d904355879dec62aa5ec408ca4667834985421992f1d84c0142a32ca4b6ef",
+  "judgement": {
+    "reason": "The generated name describes the bottom plate of the rotor chamber, which matches the rotor chamber floor as a more general synonym.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794604-LL8HtWisGB29G51cUynI",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1106,
+      "output": 254,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.39,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_Chamber_Floor\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: base plate\n  type: plate\n  function: structural base\n  description: A flat circular plate serving as the bottom component of the assembly."
+  }
+}

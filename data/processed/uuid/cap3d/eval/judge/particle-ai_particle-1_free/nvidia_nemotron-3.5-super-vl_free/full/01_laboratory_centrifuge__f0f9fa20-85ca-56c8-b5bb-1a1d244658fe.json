@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__f0f9fa20-85ca-56c8-b5bb-1a1d244658fe",
+  "key": "dfc3e606f8b35ae1617f24cc01e09b7a70b43ccc042d35145914ec7e04911d39",
+  "judgement": {
+    "reason": "The generated name refers to the sample tube itself, which is the correct part family and effectively the tube body in this context.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793826-ek4Qdn4wD3awB8NpEynM",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1173,
+      "output": 255,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 6.87,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Body_5\nPosition in tree: Rotor_Assembly/Sample_Tube_5\nKind: single part\nGenerated:\n  name: centrifuge tube\n  type: part\n  function: holds liquid samples for centrifugation\n  description: A cylindrical vessel, likely made of plastic or glass, designed to hold samples. In the assembly, it sits vertically within the rotor. Image 4 shows it as part of a sub-assembly with a cap, while Image 2 isolates the cylindrical body. Since a centrifuge typically holds multiple tubes, there are likely several identical instances of this part."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__880c4ebf-35a9-52cf-afe7-a7be2780a099",
+  "key": "804fcd4c1f2335b1ca3af02421139fe0100803c08158f44587e79e833cda8efd",
+  "judgement": {
+    "reason": "The generated name refers to a cap on the central spindle, not the cap of sample tube 1.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793719-wjuhMJraOReRqirKCWP4",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1122,
+      "output": 252,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 7.39,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Cap_1\nPosition in tree: Rotor_Assembly/Sample_Tube_1\nKind: single part\nGenerated:\n  name: spindle cap\n  type: cover\n  function: covers the central drive shaft/spindle\n  description: A dark blue cylindrical cap located at the top of the central spindle inside the centrifuge chamber."
+  }
+}

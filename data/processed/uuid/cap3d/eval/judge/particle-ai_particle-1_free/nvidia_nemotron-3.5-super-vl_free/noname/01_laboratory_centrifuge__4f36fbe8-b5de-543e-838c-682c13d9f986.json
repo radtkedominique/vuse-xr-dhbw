@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__4f36fbe8-b5de-543e-838c-682c13d9f986",
+  "key": "c20cb1ece6d886bad29f54f2378888839976408924ff82d67030d4731db61748",
+  "judgement": {
+    "reason": "The generated name 'foot' clearly refers to the rubber foot, and the support/bumper function fits.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794592-nOM1jXGLBwuGnPV2PZtY",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1113,
+      "output": 185,
+      "reasoning": 133
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.04,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rubber_Foot_1\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: foot\n  type: cylindrical foot\n  function: support/bumper\n  description: A small cylindrical part located at the corners of the base, likely used to elevate or protect the assembly."
+  }
+}

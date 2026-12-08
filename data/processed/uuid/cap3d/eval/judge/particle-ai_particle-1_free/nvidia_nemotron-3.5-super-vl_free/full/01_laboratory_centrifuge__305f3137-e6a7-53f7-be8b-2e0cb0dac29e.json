@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__305f3137-e6a7-53f7-be8b-2e0cb0dac29e",
+  "key": "1c6580dd70478834283d57ac29986617f661bed6ac1801d5a0d19044718652de",
+  "judgement": {
+    "reason": "The generated name 'lid hinge' clearly refers to the hinge bracket in the housing assembly.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793639-tT8YFhBXHmm9BYBWdFIY",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1143,
+      "output": 190,
+      "reasoning": 141
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.2,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Hinge_Bracket_-0.145\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: lid hinge\n  type: part\n  function: connects the centrifuge lid to the main body allowing it to open and close\n  description: A small rectangular block located at the corners of the lid interface. Based on Image 3, there appear to be identical hinges on both the left and right sides of the lid."
+  }
+}

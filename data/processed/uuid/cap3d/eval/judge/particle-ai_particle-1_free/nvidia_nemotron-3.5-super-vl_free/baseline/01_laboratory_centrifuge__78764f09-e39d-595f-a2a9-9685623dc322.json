@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__78764f09-e39d-595f-a2a9-9685623dc322",
+  "key": "19dea9fdc15abc4f42125ecd0c049c3a58f79108cd066342755ef2b37c804182",
+  "judgement": {
+    "reason": "The generated name describes a side-wall guide/rib, not the rear cooling vent, so it names a different part.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793254-bsEiyCbY8e2gWjuFUe3C",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1144,
+      "output": 248,
+      "reasoning": 192
+    },
+    "cost_usd": 0.0,
+    "seconds": 3.27,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_13\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: side wall guide\n  type: part\n  function: vertical support or guide on the chamber wall\n  description: A thin, vertical rectangular strip located on the side walls of the centrifuge chamber. Likely serves as a structural rib, guide, or support for internal components. Multiple identical instances appear to exist on opposite sides."
+  }
+}

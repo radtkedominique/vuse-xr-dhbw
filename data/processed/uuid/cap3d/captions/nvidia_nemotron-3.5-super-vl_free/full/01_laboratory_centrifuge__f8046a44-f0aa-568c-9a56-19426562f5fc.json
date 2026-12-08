@@ -1,0 +1,38 @@
+{
+  "part_id": "01_laboratory_centrifuge__f8046a44-f0aa-568c-9a56-19426562f5fc",
+  "caption": {
+    "name": "lid gasket",
+    "type": "seal",
+    "function": "seals the interface between the centrifuge lid and the main body chamber",
+    "description": "A flat, elliptical black ring gasket located on the rim of the centrifuge body, designed to compress against the lid when closed.",
+    "confidence": 0.95
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "full",
+    "variant_cfg": {
+      "input_views": "asset+part+highlight+group",
+      "asset_name": true
+    },
+    "input_views": "asset+part+highlight+group",
+    "group": "01_laboratory_centrifuge__483fe218-cae4-580f-8576-b6a1025f14ca",
+    "structure": null,
+    "document": null,
+    "asset_caption": null,
+    "parent_caption": null,
+    "prompt": "You see renders of one part of a 3D model of a laboratory centrifuge.\nImage 1: 8 views of the whole laboratory centrifuge.\nImage 2: 8 views of the isolated part.\nImage 3: the same 8 views of the whole laboratory centrifuge, with the part highlighted in orange and the rest transparent.\nImage 4: 8 views of the sub-assembly of the laboratory centrifuge that contains the part (part not highlighted).\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 12.4,
+    "tokens": {
+      "input": 2237,
+      "output": 1245,
+      "thinking": 1168,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795696693-schkNtVw9jHp1S6uU0fi"
+    },
+    "created": "2026-11-26T12:38:25+00:00"
+  }
+}

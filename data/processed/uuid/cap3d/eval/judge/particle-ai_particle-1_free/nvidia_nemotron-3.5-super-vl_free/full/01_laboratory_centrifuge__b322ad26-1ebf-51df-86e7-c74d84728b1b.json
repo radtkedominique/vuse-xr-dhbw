@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__b322ad26-1ebf-51df-86e7-c74d84728b1b",
+  "key": "1ce4418e924a0f909a5203cb0398c869caabf1605fa9601bd0aad84ada167a9f",
+  "judgement": {
+    "reason": "The generated name and function describe a lid stop/bumper that limits opening angle, not the lid latch that secures the lid.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793746-2zziizq7r3aMilpYwR9P",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1179,
+      "output": 257,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 7.55,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Lid_Latch\nPosition in tree: Lid_Assembly\nKind: single part\nGenerated:\n  name: Lid stop\n  type: part\n  function: Limits the opening angle of the centrifuge lid or acts as a bumper where the lid meets the chassis.\n  description: A small, grey, rectangular block with rounded edges and a chamfered top surface. Based on the highlight in Image 3, it is located at the top rear corners of the main chassis. Image 4 shows it as part of the lid sub-assembly, situated beneath the lid halves. There are likely two identical parts, one on each side."
+  }
+}

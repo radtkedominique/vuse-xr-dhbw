@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__483fe218-cae4-580f-8576-b6a1025f14ca",
+  "key": "620e863e46b030988b1d7dbcef8e2d7d6a37eceed8885cb348c76c2df0ed4f22",
+  "judgement": {
+    "reason": "Generated name 'Lid assembly' exactly matches the correct sub-assembly name Lid_Assembly.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794310-1eNtKJBYhVV36nnTARMI",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1163,
+      "output": 90,
+      "reasoning": 33
+    },
+    "cost_usd": 0.0,
+    "seconds": 0.61,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Lid_Assembly\nPosition in tree: (top level)\nKind: sub-assembly of 3 parts\nGenerated:\n  name: Lid assembly\n  type: sub-assembly\n  function: Covers the rotor chamber and provides access for loading samples, opening on hinge pins.\n  description: The highlighted part is the top cover of the centrifuge, corresponding to the 'Lid assembly' described in the document. It is a flat, shell-like sub-assembly consisting of an outer shell, seal, and latch mechanism, sitting atop the transparent housing."
+  }
+}

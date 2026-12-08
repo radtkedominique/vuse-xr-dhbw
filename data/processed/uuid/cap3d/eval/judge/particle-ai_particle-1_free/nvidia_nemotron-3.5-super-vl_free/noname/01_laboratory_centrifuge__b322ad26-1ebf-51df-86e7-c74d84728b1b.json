@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__b322ad26-1ebf-51df-86e7-c74d84728b1b",
+  "key": "d87fc3e21d9a043ee98eae2df9fa1d0ad37ebc39a1fbe1a9d0b513976f191e22",
+  "judgement": {
+    "reason": "The generated name describes a mounting foot on the outer casing, not the lid latch in the lid assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794707-1Qzbl1GTeDqdDg5HrkU4",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1118,
+      "output": 180,
+      "reasoning": 127
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.74,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Lid_Latch\nPosition in tree: Lid_Assembly\nKind: single part\nGenerated:\n  name: mounting foot\n  type: part\n  function: elevation and mounting support\n  description: A small rectangular block with rounded edges located at the corners of the outer casing, likely used to elevate the assembly or provide mounting points."
+  }
+}

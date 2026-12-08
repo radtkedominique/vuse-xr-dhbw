@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__e859e853-4640-5157-88d0-d67472eb252a",
+  "key": "4428518bd9914072e647ebdc437d5ac5c7ecef1d4d080ae3b99ffd4db052831b",
+  "judgement": {
+    "reason": "The generated name describes a side structural bracket, while the correct part is a rear cooling vent; it names a different part of the housing assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793334-uhXn67ocd70pW8TK6wzy",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1144,
+      "output": 260,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 3.56,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_4\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: side bracket\n  type: structural bracket\n  function: reinforces or mounts to the side of the centrifuge housing\n  description: A thin, vertical rectangular plate attached to the side wall of the main chamber. It appears to be a structural stiffener or mounting bracket. Multiple identical instances likely exist on opposite sides of the assembly."
+  }
+}

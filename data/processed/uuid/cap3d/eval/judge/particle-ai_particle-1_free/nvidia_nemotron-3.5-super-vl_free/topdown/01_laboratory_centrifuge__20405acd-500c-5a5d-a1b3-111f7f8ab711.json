@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__20405acd-500c-5a5d-a1b3-111f7f8ab711",
+  "key": "53d246b065c8e44c130e9454f4f722bb3cd3b76b9e2437aed1200b92ba7dc05d",
+  "judgement": {
+    "reason": "The generated name 'handle' describes a different part; the correct part is a lid hinge pin, not a carrying handle.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795625146-Q2W8qdpPhge1BoARCxdO",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1112,
+      "output": 256,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 19.69,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Lid_Hinge_Pin_-0.145\nPosition in tree: (top level)\nKind: single part\nGenerated:\n  name: handle\n  type: part\n  function: carrying\n  description: A cylindrical bar located on the top edge of the unit, likely used for carrying the instrument."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__305f3137-e6a7-53f7-be8b-2e0cb0dac29e",
+  "key": "12fe284c5bfbbb40a589f8730a77d84a4e5a47ab77cee5ef28a6acc4641b7f9e",
+  "judgement": {
+    "reason": "The generated name identifies a foot, while the correct part is a hinge bracket in the housing assembly; this is a different part.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793183-DIbezvfz31rW8d887Z6W",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1126,
+      "output": 257,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.79,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Hinge_Bracket_-0.145\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Foot\n  type: Mechanical\n  function: Support and vibration damping\n  description: A small rectangular block with rounded edges, likely one of several identical feet attached to the corners of the centrifuge housing to stabilize the unit and protect surfaces."
+  }
+}

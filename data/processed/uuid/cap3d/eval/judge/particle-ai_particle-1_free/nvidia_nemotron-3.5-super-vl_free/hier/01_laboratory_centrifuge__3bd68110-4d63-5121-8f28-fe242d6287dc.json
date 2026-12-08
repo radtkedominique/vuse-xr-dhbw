@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__3bd68110-4d63-5121-8f28-fe242d6287dc",
+  "key": "492ab026d277cfa82c65418d5f81cc4029742b54b1afe69a2b6be1ddf63d5d9d",
+  "judgement": {
+    "reason": "The generated name refers to the top lid, while the correct part is the housing base, a different component.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793933-ojsRJoaQqhn7l3AGeuZP",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1118,
+      "output": 188,
+      "reasoning": 134
+    },
+    "cost_usd": 0.0,
+    "seconds": 3.32,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_Base\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Lid\n  type: cover\n  function: encloses the rotor chamber\n  description: A large, flat, rectangular plate with rounded corners that serves as the top cover for the centrifuge, sitting over the rotor assembly."
+  }
+}

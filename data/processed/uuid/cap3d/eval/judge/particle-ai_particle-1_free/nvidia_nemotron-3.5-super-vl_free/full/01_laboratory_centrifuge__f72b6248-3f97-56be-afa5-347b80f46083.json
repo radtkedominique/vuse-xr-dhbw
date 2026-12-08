@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__f72b6248-3f97-56be-afa5-347b80f46083",
+  "key": "71e3636888d0fc3ecfb7bffab9d22ba61ce827b15eb30a1e155215269f2bbf95",
+  "judgement": {
+    "reason": "The generated name describes a lid seal on the centrifuge body, not a tube socket in the rotor assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793834-vFWOOTtx4l1Xadxl70CD",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1151,
+      "output": 156,
+      "reasoning": 95
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.23,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_TubeSocket_6\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: Lid Gasket\n  type: seal\n  function: Seals the centrifuge chamber lid to the main body\n  description: A thick, ring-shaped gasket located on the rim of the centrifuge opening, visible as an orange highlight on the lid/body interface in Image 3. It appears to be a compression seal made of rubber or soft plastic."
+  }
+}

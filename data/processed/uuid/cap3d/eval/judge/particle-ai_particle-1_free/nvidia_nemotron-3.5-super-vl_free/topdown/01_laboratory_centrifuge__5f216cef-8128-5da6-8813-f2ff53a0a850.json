@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__5f216cef-8128-5da6-8813-f2ff53a0a850",
+  "key": "dbbbc5e1ed5a6f8d94e30c696bb6642cb970e677ae248982784a3bb2322b0cc0",
+  "judgement": {
+    "reason": "The generated name and description refer to an internal mounting standoff for a chassis, not the body of a sample tube in the centrifuge rotor.",
+    "category": "hallucinated",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794984-ti2bdKAaYIpZVbEvrz0Z",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1132,
+      "output": 261,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 19.45,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Body_1\nPosition in tree: Rotor_Assembly/Sample_Tube_1\nKind: single part\nGenerated:\n  name: standoff\n  type: Mounting or spacing component\n  function: Mounting or spacing component securing internal hardware.\n  description: A cylindrical vertical standoff or mounting post used to space and secure internal components like a PCB or fan within the chassis."
+  }
+}

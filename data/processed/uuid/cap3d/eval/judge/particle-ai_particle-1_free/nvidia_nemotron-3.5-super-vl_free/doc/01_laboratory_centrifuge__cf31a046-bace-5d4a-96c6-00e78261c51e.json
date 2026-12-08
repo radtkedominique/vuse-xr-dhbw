@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__cf31a046-bace-5d4a-96c6-00e78261c51e",
+  "key": "28de30e47655f75d0b8c0dce501b77cf75dbe423392312542a359b38415b725e",
+  "judgement": {
+    "reason": "The generated name refers to the enclosing control panel assembly rather than the specific control fascia part.",
+    "category": "neighbor_part",
+    "score": 1,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793559-hnqzyE5K9xTPcuPgIsQJ",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "doc",
+    "tokens": {
+      "input": 1141,
+      "output": 250,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.25,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Control_Fascia\nPosition in tree: Housing_Assembly/Control_Panel\nKind: single part\nGenerated:\n  name: Control panel\n  type: part\n  function: User interface housing the LCD display and buttons for operating the centrifuge.\n  description: A flat rectangular panel located on the front face of the centrifuge housing. It serves as the fascia for the control interface, likely containing the display and buttons mentioned in the documentation."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "part_id": "01_laboratory_centrifuge__f0f9fa20-85ca-56c8-b5bb-1a1d244658fe",
+  "caption": {
+    "name": "shaft",
+    "type": "cylinder",
+    "function": "rotating axis or central support",
+    "description": "A vertical cylindrical component located centrally within the assembly, likely serving as a rotational axis or structural post.",
+    "confidence": 0.85
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "noname",
+    "variant_cfg": {
+      "input_views": "part+highlight",
+      "asset_name": false
+    },
+    "input_views": "part+highlight",
+    "group": "01_laboratory_centrifuge__02088cd9-a00a-5e8f-b154-c9f0002014a1",
+    "structure": null,
+    "document": null,
+    "asset_caption": null,
+    "parent_caption": null,
+    "prompt": "You see renders of one part of a 3D model of an object.\nImage 1: 8 views of the isolated part.\nImage 2: the same 8 views of the whole object, with the part highlighted in orange and the rest transparent.\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 51.9,
+    "tokens": {
+      "input": 1159,
+      "output": 2759,
+      "thinking": 2699,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795690882-Vq1E1TJQV686uiw89IxW"
+    },
+    "created": "2026-11-26T11:02:14+00:00"
+  }
+}

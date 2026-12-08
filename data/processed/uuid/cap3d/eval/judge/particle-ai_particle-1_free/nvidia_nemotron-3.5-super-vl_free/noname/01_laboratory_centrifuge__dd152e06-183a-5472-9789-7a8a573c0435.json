@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__dd152e06-183a-5472-9789-7a8a573c0435",
+  "key": "d08a292b9cf0a0dc5ee88865b4b26c18cbdeb1247995a944a4fed7764f43fa19",
+  "judgement": {
+    "reason": "The generated name and description refer to a mounting standoff in the enclosure, not a sample tube in the rotor assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794772-IJyweVJJlNkMi96R7TAJ",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1119,
+      "output": 255,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 7.24,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Sample_Tube_3\nPosition in tree: Rotor_Assembly\nKind: sub-assembly of 2 parts\nGenerated:\n  name: standoff\n  type: mounting post\n  function: internal support or PCB mounting\n  description: A cylindrical vertical post with a flange at the top, located centrally within the enclosure assembly."
+  }
+}

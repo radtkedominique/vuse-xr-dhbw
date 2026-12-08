@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__20405acd-500c-5a5d-a1b3-111f7f8ab711",
+  "key": "73716defc84860a0402ccfb238323a5f85a2b7f6e7e746362a6049fce3e46e94",
+  "judgement": {
+    "reason": "The generated name 'hinge pin' directly matches the correct lid hinge pin part.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793418-7cnin01uScPIGApInDNk",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "doc",
+    "tokens": {
+      "input": 1139,
+      "output": 161,
+      "reasoning": 113
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.55,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Lid_Hinge_Pin_-0.145\nPosition in tree: (top level)\nKind: single part\nGenerated:\n  name: hinge pin\n  type: fastener\n  function: connects lid to housing allowing rotation\n  description: A small cylindrical pin located at the hinge joint between the lid and the main housing assembly. Based on the document, the lid opens on two hinge pins, so this is likely one of a pair."
+  }
+}

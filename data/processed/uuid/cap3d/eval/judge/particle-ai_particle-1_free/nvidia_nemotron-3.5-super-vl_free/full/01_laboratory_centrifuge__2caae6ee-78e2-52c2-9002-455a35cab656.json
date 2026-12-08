@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__2caae6ee-78e2-52c2-9002-455a35cab656",
+  "key": "d72bc41b76078a78061379015b5c45be7a13857f114c84982a40a9232a1c0eda",
+  "judgement": {
+    "reason": "The generated name 'Lid' clearly refers to the lid outer shell, just less specific.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793630-CwgWNvp2qOv9F6g31QEr",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1121,
+      "output": 189,
+      "reasoning": 139
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.09,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Lid_OuterShell\nPosition in tree: Lid_Assembly\nKind: single part\nGenerated:\n  name: Lid\n  type: part\n  function: covers the top of the centrifuge chamber\n  description: The top cover of the centrifuge, highlighted in orange in Image 3. It sits on top of the main housing."
+  }
+}

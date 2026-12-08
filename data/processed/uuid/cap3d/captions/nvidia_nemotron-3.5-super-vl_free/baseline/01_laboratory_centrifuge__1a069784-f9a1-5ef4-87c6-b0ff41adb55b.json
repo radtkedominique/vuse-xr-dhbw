@@ -1,0 +1,38 @@
+{
+  "part_id": "01_laboratory_centrifuge__1a069784-f9a1-5ef4-87c6-b0ff41adb55b",
+  "caption": {
+    "name": "Rotor Cushion",
+    "type": "part",
+    "function": "Vibration damping and tube protection at the bottom of the centrifuge bucket",
+    "description": "A flat, circular disc-shaped pad located at the base of the rotor bucket. It likely serves as a cushion to hold test tubes securely and absorb shock during operation.",
+    "confidence": 0.85
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "baseline",
+    "variant_cfg": {
+      "input_views": "part+highlight",
+      "asset_name": true
+    },
+    "input_views": "part+highlight",
+    "group": "01_laboratory_centrifuge__d3908de4-570a-5dd5-a281-99851c192fa6",
+    "structure": null,
+    "document": null,
+    "asset_caption": null,
+    "parent_caption": null,
+    "prompt": "You see renders of one part of a 3D model of a laboratory centrifuge.\nImage 1: 8 views of the isolated part.\nImage 2: the same 8 views of the whole laboratory centrifuge, with the part highlighted in orange and the rest transparent.\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 14.7,
+    "tokens": {
+      "input": 1161,
+      "output": 1226,
+      "thinking": 1143,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795685209-iF6p7kGSwG0zYxhQjgAB"
+    },
+    "created": "2026-11-26T09:27:03+00:00"
+  }
+}

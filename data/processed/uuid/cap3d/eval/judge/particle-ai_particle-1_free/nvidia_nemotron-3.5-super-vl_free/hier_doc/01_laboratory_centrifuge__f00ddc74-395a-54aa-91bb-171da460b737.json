@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__f00ddc74-395a-54aa-91bb-171da460b737",
+  "key": "7cb30d0e91a6d649be29671e53fe65b52d8937313ec3b923b3a2fd8d750a32e5",
+  "judgement": {
+    "reason": "The generated name describes a side panel stiffener, not the rear cooling vent part.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794484-fD38ZoowDjIyGs0Ha3BZ",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1142,
+      "output": 248,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.94,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_6\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Side panel stiffener\n  type: structural_component\n  function: Structural reinforcement for the housing side panel.\n  description: A thin, elongated vertical plate located on the side walls of the centrifuge housing, likely serving as a reinforcement rib or stiffener for the side panel. Multiple identical instances exist in the assembly."
+  }
+}

@@ -1,0 +1,8 @@
+model,model_id,variant,n,ok,failed,empty,unjudged,name_score_pct,strict_pct,mean_score,function_ok_pct,hallucination_pct,cat_correct,cat_too_generic,cat_neighbor_part,cat_other_part,cat_wrong_function,cat_hallucinated,cat_no_result,grounding_n,grounding_at1_pct,hit3_pct,mrr,random_at1_pct,cost_usd,usd_per_1000,seconds_mean,tokens_in_mean,tokens_out_mean,tokens_thinking_mean
+nvidia_nemotron-3.5-super-vl_free,M3,baseline,83,83,0,0,0,41.0,37.3,0.8193,37.3,26.5,31,1,5,46,0,0,0,83,57.8,72.3,0.656,10.3,0,0.0,35.9904,1161.0,3299.5422,3229.2169
+nvidia_nemotron-3.5-super-vl_free,M3,doc,83,83,0,0,0,45.2,37.3,0.9036,42.2,18.1,31,0,13,38,1,0,0,83,59.0,66.3,0.644,10.3,0,0.0,81.6687,1357.0,2747.9277,2677.988
+nvidia_nemotron-3.5-super-vl_free,M3,full,83,83,0,0,0,73.5,63.9,1.4699,72.3,1.2,53,2,14,14,0,0,0,83,30.1,62.7,0.536,10.3,0,0.0,31.1723,2204.2289,3051.1325,2981.1446
+nvidia_nemotron-3.5-super-vl_free,M3,hier,83,82,1,0,0,39.2,36.1,0.7831,37.8,22.0,30,1,4,47,0,0,1,83,44.6,55.4,0.535,9.9,0,0.0,62.6707,1244.1341,6296.6585,6231.5488
+nvidia_nemotron-3.5-super-vl_free,M3,hier_doc,83,82,1,0,0,50.6,44.6,1.012,47.6,7.3,37,0,10,35,0,0,1,83,21.7,68.7,0.474,9.9,0,0.0,748.6366,1440.1341,4230.2195,4156.622
+nvidia_nemotron-3.5-super-vl_free,M3,noname,83,83,0,0,0,25.9,22.9,0.5181,22.9,32.5,19,2,2,54,6,0,0,83,60.2,62.7,0.633,10.3,0,0.0,76.4723,1159.0,3354.4096,3291.5542
+nvidia_nemotron-3.5-super-vl_free,M3,topdown,83,83,0,0,0,28.9,22.9,0.5783,27.7,41.0,19,2,8,52,0,2,0,83,39.8,49.4,0.455,10.3,0.0,0.0,32.3771,1268.5542,3578.6867,3510.9398

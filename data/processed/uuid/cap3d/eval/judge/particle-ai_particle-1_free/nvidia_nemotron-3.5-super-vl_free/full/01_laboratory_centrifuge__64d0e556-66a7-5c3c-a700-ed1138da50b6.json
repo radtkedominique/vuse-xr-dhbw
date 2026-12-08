@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__64d0e556-66a7-5c3c-a700-ed1138da50b6",
+  "key": "45a5fbb4700cdce7a8eb35a7dd5b0e0e64a56bd2f5ee54ddca96a5cde944ba22",
+  "judgement": {
+    "reason": "The generated name refers to a gasket sealing the opening, not the chamber's upper rim itself.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793687-jiK6YpRm4iyn3BcnQ2FD",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1124,
+      "output": 251,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.13,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Chamber_Upper_Rim\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Gasket\n  type: part\n  function: Seals the chamber opening\n  description: A flat, ring-shaped gasket located at the top opening of the centrifuge chamber, likely sealing the interface between the main body and the lid."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__f99c0832-5815-5d55-aee3-d9db20ef4201",
+  "key": "d69fb9888537991286a0d786d6dbb49bdca08f9610a1e647d4fddafb08bc8a71",
+  "judgement": {
+    "reason": "The generated name refers to a fastener/spacer, not the sample tube body in the rotor assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795142-wQh7GREtab41VvhZ8hoL",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1118,
+      "output": 251,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.38,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Body_7\nPosition in tree: Rotor_Assembly/Sample_Tube_7\nKind: single part\nGenerated:\n  name: standoff\n  type: fastener\n  function: mounting post or spacer for internal components\n  description: A cylindrical vertical post used to mount or space internal components within the chassis."
+  }
+}

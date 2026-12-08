@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__e5cd865b-9882-56f6-ab33-e5458164c122",
+  "key": "dd49636c2cf1e4e0d3885a2b6117c0434eca2be5e873eb6bf7bc1471e62aa6a7",
+  "judgement": {
+    "reason": "The generated name refers to a rubber foot for a bench power supply, not the rotor tube socket in the centrifuge.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795119-7sMFMHK7WFtBGEYso41J",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1150,
+      "output": 239,
+      "reasoning": 183
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.97,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_TubeSocket_7\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: rubber foot\n  type: mechanical fastener / bumper\n  function: Support, stability, and vibration isolation for the bench power supply.\n  description: A grey, ring-shaped rubber component, likely a foot or bumper, used to support the unit or dampen vibration. It appears to be one of several identical parts located at the corners or base of the chassis."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__9cb9d545-5fdf-5995-af4b-a54c5c3a3dae",
+  "key": "bc0af03815949f9d4be72cea9a12ef1556136e66532e666f682b3b107eb3d61a",
+  "judgement": {
+    "reason": "Vent slat is a specific synonym for the rear cooling vent part in the housing assembly.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793736-e4byFE4debm09iiV0o51",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1118,
+      "output": 249,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.45,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_10\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Vent slat\n  type: Component\n  function: Ventilation\n  description: A single vertical slat from the ventilation grille located on the rear or side panels of the centrifuge casing."
+  }
+}

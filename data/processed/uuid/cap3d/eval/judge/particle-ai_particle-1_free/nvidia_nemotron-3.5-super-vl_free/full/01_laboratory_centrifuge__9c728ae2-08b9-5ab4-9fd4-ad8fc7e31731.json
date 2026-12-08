@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__9c728ae2-08b9-5ab4-9fd4-ad8fc7e31731",
+  "key": "d9df24c737881829e066f0b1d05e2203f89f0334329b497a9c03ec972758cd3e",
+  "judgement": {
+    "reason": "The generated name 'Cap' clearly refers to the tube cap at the top of Sample_Tube_6, matching the correct part.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793734-BfL8xezIBVbiZ0utKPw2",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1148,
+      "output": 152,
+      "reasoning": 94
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.26,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Cap_6\nPosition in tree: Rotor_Assembly/Sample_Tube_6\nKind: single part\nGenerated:\n  name: Cap\n  type: part\n  function: Covers the top of a tube or holder in the centrifuge rotor assembly\n  description: A dark blue cylindrical cap that sits on top of a white tube-like sub-assembly. It is highlighted in orange in Image 3, located at the top of the internal rotor structure."
+  }
+}

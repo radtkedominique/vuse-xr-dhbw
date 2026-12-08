@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__fcc47f52-b0e7-5a07-aff7-f7b6643a5143",
+  "key": "69b631ffcaddef73711c1afcb1ad727a7bfd929400341e9bf0a7dd6e461c7ad5",
+  "judgement": {
+    "reason": "The correct part is a housing end panel, while the generated name identifies a vent cover, a different housing feature/part.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793842-VpYHwQD4KGAZgvlwdpm0",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "full",
+    "tokens": {
+      "input": 1131,
+      "output": 256,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.27,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_End_-0.23\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Vent cover\n  type: part\n  function: Covers ventilation slots on the exterior housing to allow airflow while protecting internal components.\n  description: A thin, rectangular panel with horizontal ribs or slats, located on the rear and side faces of the centrifuge housing."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__02088cd9-a00a-5e8f-b154-c9f0002014a1",
+  "key": "4c57d4ed0e76a72f8fbed009e79a6f253c432a00ab87d8c2e6bc1b9dfbe9c0c4",
+  "judgement": {
+    "reason": "The generated name refers to a mechanical standoff in a fan sub-assembly, not the sample tube in the rotor assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794820-XxCRpoL6VuErl1ThRGtM",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1108,
+      "output": 256,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.95,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Sample_Tube_5\nPosition in tree: Rotor_Assembly\nKind: sub-assembly of 2 parts\nGenerated:\n  name: standoff\n  type: mechanical fastener\n  function: mounting post or spacer within the fan sub-assembly\n  description: standoff"
+  }
+}

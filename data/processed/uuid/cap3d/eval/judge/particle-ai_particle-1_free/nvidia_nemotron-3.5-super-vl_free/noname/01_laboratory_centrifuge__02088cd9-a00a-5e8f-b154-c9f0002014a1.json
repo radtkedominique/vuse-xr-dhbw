@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__02088cd9-a00a-5e8f-b154-c9f0002014a1",
+  "key": "cd800a7f1b1f6a66e48dc51e85077dac142c9dd8ecf790af992456cf4fc58713",
+  "judgement": {
+    "reason": "The model names a mounting standoff, not the sample tube in the rotor assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795625123-XNR6RQe2vK0srcQhK2YG",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1143,
+      "output": 248,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 3.64,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Sample_Tube_5\nPosition in tree: Rotor_Assembly\nKind: sub-assembly of 2 parts\nGenerated:\n  name: standoff\n  type: mounting post\n  function: secures internal components or PCB within the enclosure\n  description: A vertical cylindrical post with a wider top flange, highlighted in orange. It sits inside the transparent enclosure and likely serves as a mounting point. Multiple identical posts appear to exist in the assembly."
+  }
+}

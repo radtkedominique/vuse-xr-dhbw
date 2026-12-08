@@ -1,0 +1,48 @@
+{
+  "part_id": "01_laboratory_centrifuge__e5cd865b-9882-56f6-ab33-e5458164c122",
+  "caption": {
+    "confidence": 0.6,
+    "description": "A grey, ring-shaped rubber component, likely a foot or bumper, used to support the unit or dampen vibration. It appears to be one of several identical parts located at the corners or base of the chassis.",
+    "function": "Support, stability, and vibration isolation for the bench power supply.",
+    "name": "rubber foot",
+    "type": "mechanical fastener / bumper"
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "topdown",
+    "variant_cfg": {
+      "input_views": "part+highlight",
+      "asset_name": "predicted",
+      "parent_caption": true
+    },
+    "input_views": "part+highlight",
+    "group": "01_laboratory_centrifuge__d3908de4-570a-5dd5-a281-99851c192fa6",
+    "structure": null,
+    "document": null,
+    "asset_caption": {
+      "name": "bench power supply",
+      "description": "A white benchtop electronic instrument with ventilation slots on the sides and rear, rubber feet, and a front control panel featuring a blue LCD screen and control buttons."
+    },
+    "parent_caption": {
+      "confidence": 0.8,
+      "description": "A circular internal component, likely a cooling fan or blower assembly, located centrally within the chassis. It features a black base with multiple vertical posts and blue tops, consistent with a fan guard or blade structure.",
+      "function": "Cooling or ventilation for internal electronics.",
+      "name": "fan",
+      "type": "mechanical"
+    },
+    "prompt": "You see renders of one part of a 3D model of a bench power supply.\nImage 1: 8 views of the isolated part.\nImage 2: the same 8 views of the whole bench power supply, with the part highlighted in orange and the rest transparent.\n\nThe whole object was identified as: bench power supply. A white benchtop electronic instrument with ventilation slots on the sides and rear, rubber feet, and a front control panel featuring a blue LCD screen and control buttons.\nThis part belongs to a sub-assembly identified as: fan (Cooling or ventilation for internal electronics.). A circular internal component, likely a cooling fan or blower assembly, located centrally within the chassis. It features a black base with multiple vertical posts and blue tops, consistent with a fan guard or blade structure.\nThese descriptions were generated automatically and may be wrong; use them as hints.\n\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 98.7,
+    "tokens": {
+      "input": 1285,
+      "output": 12269,
+      "thinking": 12174,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795792082-jPAFj58LfYKhkFjqTsLu"
+    },
+    "created": "2026-11-27T15:09:41+00:00"
+  }
+}

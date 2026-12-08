@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__01684e36-5610-564a-bbdf-f7ce61d5cc7c",
+  "key": "2b1922cc613388377635fe5919dfe19578d5e9c6ee02e1082a92eaa5c8309b6c",
+  "judgement": {
+    "reason": "The generated name exactly matches the correct housing assembly and describes the whole outer casing group.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795625048-A8tuV8MTyzvo2wwI7z1H",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "doc",
+    "tokens": {
+      "input": 1193,
+      "output": 126,
+      "reasoning": 78
+    },
+    "cost_usd": 0.0,
+    "seconds": 3.97,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_Assembly\nPosition in tree: (top level)\nKind: sub-assembly of 39 parts\nGenerated:\n  name: Housing assembly\n  type: Housing assembly\n  function: Encloses the rotor chamber, supports the lid via hinge brackets, provides mounting for the control panel, and includes base panels, side/end panels, rubber feet, and cooling vents.\n  description: The main white outer casing of the centrifuge, shown highlighted in orange. It forms the structural body of the machine, featuring rubber feet at the base, ventilation slots on the sides/rear, a circular opening for the rotor chamber on top, and a recessed area for the control panel on the front face."
+  }
+}

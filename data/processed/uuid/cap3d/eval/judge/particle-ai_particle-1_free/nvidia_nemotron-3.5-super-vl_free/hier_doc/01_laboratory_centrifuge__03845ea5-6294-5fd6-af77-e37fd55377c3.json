@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__03845ea5-6294-5fd6-af77-e37fd55377c3",
+  "key": "1379cba8f23ae45608af62313b4f49d59c8a6334580ad97aac82417d356cdbdb",
+  "judgement": {
+    "reason": "The generated name refers to a side enclosure panel, while the correct part is a rear cooling vent in the housing assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794266-S0DMp3o3P7556QAciNgM",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1129,
+      "output": 188,
+      "reasoning": 132
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.69,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_5\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Side panel\n  type: Housing assembly component\n  function: Forms the lateral enclosure of the centrifuge housing\n  description: An elongated flat panel located on the side of the centrifuge housing, likely one of multiple identical panels used in the assembly structure."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__385a3bc6-5fdb-59b4-bc29-0388323bd336",
+  "key": "a6cdac6669998c5f51cdd0450a33f7c89dc1ecd01a18ce37621cd1b51a1e8529",
+  "judgement": {
+    "reason": "The name points to the rotor locking nut region, but calls it a cap/cover rather than the locking nut itself.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793928-5UBVeBV1Ejta3Q7nN3HY",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1110,
+      "output": 254,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.35,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_LockingNut\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: rotor nut cap\n  type: cover\n  function: covers the central rotor retaining nut\n  description: small hexagonal cap located at the top center of the centrifuge assembly"
+  }
+}

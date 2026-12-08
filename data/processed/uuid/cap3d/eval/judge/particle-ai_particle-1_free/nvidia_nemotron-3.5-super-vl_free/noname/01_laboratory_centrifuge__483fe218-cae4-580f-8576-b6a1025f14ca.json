@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__483fe218-cae4-580f-8576-b6a1025f14ca",
+  "key": "77c25a457d2d4885d716bcdaa2be63d0efcb6ed6babea60189045d6ec68c8afa",
+  "judgement": {
+    "reason": "The generated name 'lid' clearly refers to the Lid_Assembly, and the cover function matches.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794589-JWmYFgdfuBUp4GiTRq15",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1115,
+      "output": 167,
+      "reasoning": 116
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.35,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Lid_Assembly\nPosition in tree: (top level)\nKind: sub-assembly of 3 parts\nGenerated:\n  name: lid\n  type: cover\n  function: encloses the top of the container\n  description: A flat, rectangular cover with rounded corners that sits on top of the transparent housing."
+  }
+}

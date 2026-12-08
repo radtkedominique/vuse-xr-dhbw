@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__c51a75fd-1202-56d4-8d2d-c5935d73941a",
+  "key": "04d74e37b80ed4e04e822126d34a57926cfbcf3d72d396da72a8c0b0780eda40",
+  "judgement": {
+    "reason": "Name matches the correct part exactly; the rubber foot's stated function fits, though it misidentifies the parent device.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795096-0qsQZrTmZihmGxEAM5Az",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1127,
+      "output": 233,
+      "reasoning": 171
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.32,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rubber_Foot_2\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: rubber foot\n  type: fastener/hardware\n  function: Provides elevation, stability, and vibration damping for the bench power supply.\n  description: A small cylindrical rubber foot located at the corner of the enclosure base, used to elevate and stabilize the unit."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__769a6423-5c65-5e29-9a39-58a409c12642",
+  "key": "91da306219bf919adac613f4893ace82aecb4e057cd64dbb42b5412206ea27cd",
+  "judgement": {
+    "reason": "The part is a side housing panel, but the model names a top cover and even describes a bench power supply housing, so it is a different part.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795012-m5QgCScAuHhpVb0dZftf",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1127,
+      "output": 256,
+      "reasoning": 193
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.74,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_Side_-0.217\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: top cover\n  type: enclosure component\n  function: Protects internal components and forms the top surface of the instrument.\n  description: The top cover of the enclosure, a flat panel that sits on the upper surface of the bench power supply housing."
+  }
+}

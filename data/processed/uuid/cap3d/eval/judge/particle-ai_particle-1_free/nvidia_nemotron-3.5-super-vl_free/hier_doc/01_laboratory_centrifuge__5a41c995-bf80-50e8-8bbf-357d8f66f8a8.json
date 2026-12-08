@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__5a41c995-bf80-50e8-8bbf-357d8f66f8a8",
+  "key": "60755b23209b753bc02278e4738ce13671b589f6a079a8f843d64e650ef96548",
+  "judgement": {
+    "reason": "The generated name and description refer to the rotating rotor disc, not the fixed floor of the rotor chamber.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794326-gzv7RdQGbZxEt79Lh8Ir",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1132,
+      "output": 252,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 5.04,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_Chamber_Floor\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: rotor disc\n  type: part\n  function: Serves as the primary rotating plate of the rotor assembly to hold sample tubes during centrifugation.\n  description: A large, flat, circular disc that forms the main body of the rotor assembly, sitting inside the centrifuge chamber."
+  }
+}

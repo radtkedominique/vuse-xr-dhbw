@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__305f3137-e6a7-53f7-be8b-2e0cb0dac29e",
+  "key": "9b68bd54d8e7ea827638b45c0c4792e6471fc6b86a0c996c5d60f0b0e41294ce",
+  "judgement": {
+    "reason": "The generated name exactly matches the correct hinge bracket part.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793432-ZGz0td6pmu086kuKcqx8",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "doc",
+    "tokens": {
+      "input": 1101,
+      "output": 170,
+      "reasoning": 128
+    },
+    "cost_usd": 0.0,
+    "seconds": 6.4,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Hinge_Bracket_-0.145\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: hinge bracket\n  type: fastener\n  function: connects lid to housing\n  description: rectangular block with rounded edges"
+  }
+}

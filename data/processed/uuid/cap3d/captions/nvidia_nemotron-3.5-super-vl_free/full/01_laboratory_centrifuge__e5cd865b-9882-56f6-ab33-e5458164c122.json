@@ -1,0 +1,38 @@
+{
+  "part_id": "01_laboratory_centrifuge__e5cd865b-9882-56f6-ab33-e5458164c122",
+  "caption": {
+    "name": "Tube adapter",
+    "type": "part",
+    "function": "Holds or cushions test tubes within the rotor",
+    "description": "A grey, ring-shaped component, likely a plastic or rubber insert used to secure centrifuge tubes within the rotor buckets. Multiple identical instances likely exist around the rotor.",
+    "confidence": 0.6
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "full",
+    "variant_cfg": {
+      "input_views": "asset+part+highlight+group",
+      "asset_name": true
+    },
+    "input_views": "asset+part+highlight+group",
+    "group": "01_laboratory_centrifuge__d3908de4-570a-5dd5-a281-99851c192fa6",
+    "structure": null,
+    "document": null,
+    "asset_caption": null,
+    "parent_caption": null,
+    "prompt": "You see renders of one part of a 3D model of a laboratory centrifuge.\nImage 1: 8 views of the whole laboratory centrifuge.\nImage 2: 8 views of the isolated part.\nImage 3: the same 8 views of the whole laboratory centrifuge, with the part highlighted in orange and the rest transparent.\nImage 4: 8 views of the sub-assembly of the laboratory centrifuge that contains the part (part not highlighted).\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 114.2,
+    "tokens": {
+      "input": 2237,
+      "output": 6222,
+      "thinking": 6147,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795696349-fSA1HPNlffpCqfUSsJyo"
+    },
+    "created": "2026-11-26T12:34:23+00:00"
+  }
+}

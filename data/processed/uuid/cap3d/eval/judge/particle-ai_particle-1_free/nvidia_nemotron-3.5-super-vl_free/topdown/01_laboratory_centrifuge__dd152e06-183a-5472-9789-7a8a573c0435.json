@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__dd152e06-183a-5472-9789-7a8a573c0435",
+  "key": "bbdd50a363672102fe8a92064d80472bc54b050ae8c9ff73739900feb9f61940",
+  "judgement": {
+    "reason": "The generated name describes a mounting standoff, not the sample tube sub-assembly in the rotor; it is a different part.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795117-qhj2xR2yuvOftEMBn85k",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1135,
+      "output": 257,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.39,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Sample_Tube_3\nPosition in tree: Rotor_Assembly\nKind: sub-assembly of 2 parts\nGenerated:\n  name: standoff\n  type: mechanical fastener\n  function: Mounting or spacing internal components\n  description: A cylindrical standoff or mounting post with a flange at the top, likely used to space or secure internal components such as a PCB or fan assembly within the chassis."
+  }
+}

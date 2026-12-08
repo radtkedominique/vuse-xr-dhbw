@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__64c0cf1d-b440-58c1-9dd2-d8ed45f0aa8a",
+  "key": "aa32e817a7f9012ba8fce18fb4d4aaf5fada32461c845d297025a8e4186e7e94",
+  "judgement": {
+    "reason": "The generated name describes a washer/spacer, not the rotor tube socket; it names a different part.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794005-tYwP7YPF61hd91LosIZb",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1122,
+      "output": 252,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.65,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_TubeSocket_8\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: washer\n  type: washer\n  function: distributes load or acts as a spacer\n  description: flat ring-shaped part with a central hole, likely one of 8 identical spacers or washers in the assembly"
+  }
+}

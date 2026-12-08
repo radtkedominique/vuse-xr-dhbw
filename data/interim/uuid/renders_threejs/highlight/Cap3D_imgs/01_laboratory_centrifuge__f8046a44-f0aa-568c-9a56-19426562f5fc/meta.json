@@ -1,0 +1,9 @@
+{
+  "asset": "/Users/dominique.radtke/Documents/code/vuse-xr-dhbw/data/raw/3d_assets_uuid/01_laboratory_centrifuge.glb",
+  "node": "f8046a44-f0aa-568c-9a56-19426562f5fc",
+  "matched": [
+    "f8046a44-f0aa-568c-9a56-19426562f5fc"
+  ],
+  "rel_size": 0.7976,
+  "backend": "threejs"
+}

@@ -1,0 +1,39 @@
+{
+  "part_id": "01_laboratory_centrifuge__18671e19-ded7-5f05-b137-b2f81c9f9a87",
+  "caption": {
+    "name": "centrifuge tube",
+    "type": "part",
+    "function": "holds sample for centrifugation",
+    "description": "cylindrical tube located in the rotor assembly",
+    "confidence": 0.85
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "hier",
+    "variant_cfg": {
+      "input_views": "part+highlight",
+      "asset_name": true,
+      "hierarchy": true
+    },
+    "input_views": "part+highlight",
+    "group": "01_laboratory_centrifuge__5a208c87-06e2-588c-9fe5-6ca0b4007fa1",
+    "structure": "Structure facts from the CAD scene graph:\nLevel 3 of 3 in the assembly tree.\nParent sub-assembly contains 2 parts; no other part there has identical dimensions.\nSize: 13.4 % of the whole object, rank 1 of 2 among siblings. Shape: compact (2:1:1).",
+    "document": null,
+    "asset_caption": null,
+    "parent_caption": null,
+    "prompt": "You see renders of one part of a 3D model of a laboratory centrifuge.\nImage 1: 8 views of the isolated part.\nImage 2: the same 8 views of the whole laboratory centrifuge, with the part highlighted in orange and the rest transparent.\n\nStructure facts from the CAD scene graph:\nLevel 3 of 3 in the assembly tree.\nParent sub-assembly contains 2 parts; no other part there has identical dimensions.\nSize: 13.4 % of the whole object, rank 1 of 2 among siblings. Shape: compact (2:1:1).\nUse these structure facts as hints.\n\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 61.8,
+    "tokens": {
+      "input": 1236,
+      "output": 7959,
+      "thinking": 7909,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795696934-7ZObmzTOeQgSlTmqs4Ib"
+    },
+    "created": "2026-11-26T12:43:15+00:00"
+  }
+}

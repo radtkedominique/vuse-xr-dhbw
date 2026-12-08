@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__3bd68110-4d63-5121-8f28-fe242d6287dc",
+  "key": "059ad81509c7b663e2e744a01363e5e75f41c7dbe98171fcc3fdc63858cfd846",
+  "judgement": {
+    "reason": "Base plate is a clear synonym for the housing base at the bottom of the centrifuge.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793192-FLHha3fGPGS3NT66ouCX",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1118,
+      "output": 177,
+      "reasoning": 128
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.29,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_Base\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: base plate\n  type: structural\n  function: supports internal components or samples at the bottom of the centrifuge chamber\n  description: A flat, square plate with rounded corners located at the base of the centrifuge assembly."
+  }
+}

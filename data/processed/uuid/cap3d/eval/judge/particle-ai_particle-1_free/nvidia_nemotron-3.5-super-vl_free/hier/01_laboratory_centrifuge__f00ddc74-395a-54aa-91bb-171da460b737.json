@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__f00ddc74-395a-54aa-91bb-171da460b737",
+  "key": "1454078dc08440962433803fd3c085fadf2b9a8bcbd27a1cb8a19fccc4187103",
+  "judgement": {
+    "reason": "The generated name and description identify a structural support bar, not the rear cooling vent in the housing assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794218-mvSGNOCsdC5yD923L8ib",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1132,
+      "output": 252,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 6.88,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_6\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Support bar\n  type: structural component\n  function: vertical support or stiffener\n  description: A long, thin, flat bar oriented vertically. One of 20 identical parts in the sub-assembly, likely providing structural reinforcement or spacing within the centrifuge chamber."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__c39b4fe2-1276-5fd5-94f8-d4a30aac0814",
+  "key": "f36f22b2643a54b4426abfd0a4a64327500604c07c4e11e2905c7175afbf45e4",
+  "judgement": {
+    "reason": "The part is a rear cooling vent, but the model named a hinge bracket, a different component that does not exist here.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793537-J0iN9OaFKR3uW4QSdgCr",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "doc",
+    "tokens": {
+      "input": 1142,
+      "output": 122,
+      "reasoning": 58
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.36,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_16\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: hinge bracket\n  type: bracket\n  function: mounting point for lid hinge pins on the housing side panel\n  description: A thin, flat vertical bracket attached to the side panel of the centrifuge housing, located near the top edge where the lid assembly connects. It serves as a mounting point for the hinge mechanism."
+  }
+}

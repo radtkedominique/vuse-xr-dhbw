@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__49e72537-d9bb-509b-8978-3bd155789f29",
+  "key": "a82c6f75b6136670b60a1f0ec7dbd9ed24ca84f7bf6967361a7304db9f939fd3",
+  "judgement": {
+    "reason": "The generated name refers to a lid hinge bracket, not the rear cooling vent; it names a different part.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793442-6WkY34M3qqLTx1enHrl6",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "doc",
+    "tokens": {
+      "input": 1107,
+      "output": 253,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.53,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_9\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: hinge bracket\n  type: fastener\n  function: connects lid to housing\n  description: thin vertical bar located at the side/rear hinge points"
+  }
+}

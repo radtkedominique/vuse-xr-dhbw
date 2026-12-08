@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__c68a37c7-ae32-5f33-b491-34539311e326",
+  "key": "40cfac2ee47a7c64843ae0f566ccfe02ebb4fe27843cda494c92c6809a514cb7",
+  "judgement": {
+    "reason": "The generated name and description refer to a structural support post, not the rear cooling vent; it names a different part and invents support posts.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793314-G0kru8cLyXMmitdOUfgf",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1126,
+      "output": 260,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.72,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_3\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: support post\n  type: 0.55\n  function: structural support or guide within the chamber housing\n  description: A thin, vertical rectangular bar or plate, likely one of several identical posts located symmetrically around the inner chamber."
+  }
+}

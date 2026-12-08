@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__483fe218-cae4-580f-8576-b6a1025f14ca",
+  "key": "b0b02b713296ced64ee960d7f6f4b29f5ad6e07f9d931d55acdf7ee21e678570",
+  "judgement": {
+    "reason": "The generated name 'Lid' clearly refers to the Lid_Assembly, the top cover group of the centrifuge.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793199-8ODsWW3ZzPw3MAJFpkbu",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1145,
+      "output": 254,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.83,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Lid_Assembly\nPosition in tree: (top level)\nKind: sub-assembly of 3 parts\nGenerated:\n  name: Lid\n  type: cover\n  function: Encloses the centrifuge chamber\n  description: The top cover of the laboratory centrifuge, shown highlighted in orange. It sits on top of the transparent chamber housing and likely provides access to the rotor area. It appears to be a single piece with rounded corners and mounting features underneath."
+  }
+}

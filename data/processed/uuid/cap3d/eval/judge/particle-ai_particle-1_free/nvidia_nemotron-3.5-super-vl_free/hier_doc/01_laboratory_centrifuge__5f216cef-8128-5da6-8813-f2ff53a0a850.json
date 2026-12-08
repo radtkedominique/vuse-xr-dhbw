@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__5f216cef-8128-5da6-8813-f2ff53a0a850",
+  "key": "d6fb8bc772b593399009138376f5c15b3ec2eac470739956c97ce460fd298b62",
+  "judgement": {
+    "reason": "The generated name describes a socket that holds tubes in the rotor, not the body of the sample tube itself.",
+    "category": "neighbor_part",
+    "score": 1,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794340-4xgbG1yL39QXcIQeurnq",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1104,
+      "output": 254,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.02,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Body_1\nPosition in tree: Rotor_Assembly/Sample_Tube_1\nKind: single part\nGenerated:\n  name: tube socket\n  type: part\n  function: holds sample tubes in the rotor\n  description: tube socket"
+  }
+}

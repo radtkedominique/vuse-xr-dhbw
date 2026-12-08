@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__c68a37c7-ae32-5f33-b491-34539311e326",
+  "key": "09d03ff6205c02bf580578a5925a19a8312c807fa29f8ea5f86e59a62c8af384",
+  "judgement": {
+    "reason": "The generated name refers to a side panel of the housing, not the rear cooling vent.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794446-9B3D86YHT5Sb2lFHTDbn",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1101,
+      "output": 249,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.94,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_3\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: side panel\n  type: panel\n  function: forms part of the housing assembly enclosure\n  description: side panel"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__c06863bd-f004-5744-9864-fb9ea67c3286",
+  "key": "43950d36997e794f9f3c9bf4b7a2b2baa6b6a7124de92df47ea8a5d2094ade6e",
+  "judgement": {
+    "reason": "The generated name describes a structural side rail, not the rear cooling vent; it names a different part of the housing assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794117-6YTNvn1vLYgPhQGKU5DG",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1139,
+      "output": 256,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.64,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_18\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Side rail\n  type: part\n  function: structural support or guide\n  description: An elongated, thin vertical bar located on the periphery of the centrifuge housing, likely serving as a stiffener or guide. Given the presence of 20 identical parts, it is one of multiple similar structural elements."
+  }
+}

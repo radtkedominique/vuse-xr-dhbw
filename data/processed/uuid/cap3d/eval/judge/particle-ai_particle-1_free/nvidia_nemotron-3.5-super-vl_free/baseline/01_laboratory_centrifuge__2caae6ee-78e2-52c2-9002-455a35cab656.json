@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__2caae6ee-78e2-52c2-9002-455a35cab656",
+  "key": "5107b5ff683bd19f09b1f1866fe90457154d4706a4cc18157cc184ce8f7fd660",
+  "judgement": {
+    "reason": "The generated name 'lid' clearly refers to the Lid_OuterShell, just more generally.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793179-XCkVCWiJnlrwiesigvrH",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1136,
+      "output": 222,
+      "reasoning": 171
+    },
+    "cost_usd": 0.0,
+    "seconds": 8.18,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Lid_OuterShell\nPosition in tree: Lid_Assembly\nKind: single part\nGenerated:\n  name: lid\n  type: cover\n  function: encloses the rotor chamber and provides access for loading samples\n  description: The top cover of the centrifuge, highlighted in orange, sits on the main base and encloses the internal rotor assembly. It appears to have a slightly peaked or curved top surface."
+  }
+}

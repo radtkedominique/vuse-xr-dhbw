@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__074917b0-8b85-5262-90c8-fcb929826289",
+  "key": "39e83eab1f1a47ac066b6b252525d882ba9e93c950b0a2f477b244e4bda56720",
+  "judgement": {
+    "reason": "The generated name 'sample tube' directly matches the correct part Sample_Tube_8; the copy number is not needed.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793403-0e6DQ5rKwyM8BrBdpKaw",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "doc",
+    "tokens": {
+      "input": 1128,
+      "output": 244,
+      "reasoning": 188
+    },
+    "cost_usd": 0.0,
+    "seconds": 6.92,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Sample_Tube_8\nPosition in tree: Rotor_Assembly\nKind: sub-assembly of 2 parts\nGenerated:\n  name: sample tube\n  type: part\n  function: Holds samples for separation by rotation within the rotor assembly.\n  description: A cylindrical tube with a body and cap, located inside one of the eight tube sockets of the rotor assembly."
+  }
+}

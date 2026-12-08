@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__64c0cf1d-b440-58c1-9dd2-d8ed45f0aa8a",
+  "key": "f6c96b43a825b06399e56bf2406d9b3dbc34605d2bbf1e8fd001c94a18104fed",
+  "judgement": {
+    "reason": "The generated name 'tube socket' directly matches the correct part Rotor_TubeSocket_8.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794366-mWfR1nPPIRhgwn8mUdi1",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1131,
+      "output": 179,
+      "reasoning": 121
+    },
+    "cost_usd": 0.0,
+    "seconds": 17.47,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_TubeSocket_8\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: tube socket\n  type: rotor component\n  function: Holds or positions a sample tube within the centrifuge rotor.\n  description: One of eight identical flat ring-shaped components located in the rotor assembly, likely serving as a tube socket or holder for sample tubes."
+  }
+}

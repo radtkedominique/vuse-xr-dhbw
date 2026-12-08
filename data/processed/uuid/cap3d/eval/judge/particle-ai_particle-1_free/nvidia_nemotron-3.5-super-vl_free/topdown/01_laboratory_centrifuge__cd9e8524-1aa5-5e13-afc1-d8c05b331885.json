@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__cd9e8524-1aa5-5e13-afc1-d8c05b331885",
+  "key": "71dc16509d4600304c00b248ada8b1cdc88c043cf18cccfcb56d8d5c97317df6",
+  "judgement": {
+    "reason": "The model names a standoff/fastener, not the sample tube sub-assembly in the rotor; the described fan/PCB context is unrelated to this part.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795100-157HLd0JOlA5rg8mqdkt",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1137,
+      "output": 264,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.78,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Sample_Tube_1\nPosition in tree: Rotor_Assembly\nKind: sub-assembly of 2 parts\nGenerated:\n  name: standoff\n  type: fastener\n  function: Mounting or spacing component, likely securing a fan or internal PCB within the chassis.\n  description: A cylindrical vertical post or standoff, likely part of the fan assembly, featuring a wider head/rim and a narrower shaft."
+  }
+}

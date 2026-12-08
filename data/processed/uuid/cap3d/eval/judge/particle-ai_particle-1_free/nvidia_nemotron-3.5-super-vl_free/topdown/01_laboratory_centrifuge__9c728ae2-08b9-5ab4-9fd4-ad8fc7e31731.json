@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__9c728ae2-08b9-5ab4-9fd4-ad8fc7e31731",
+  "key": "f6f6c9d6dacf02e0ed440a5530cd6f61e61d97ee2bdbc0cbd96c26228946560a",
+  "judgement": {
+    "reason": "The model names a standoff in a fan sub-assembly, not the cap of sample tube 6.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795795048-fYmnyTFxYc15C42kLNh8",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "topdown",
+    "tokens": {
+      "input": 1137,
+      "output": 236,
+      "reasoning": 182
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.36,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Cap_6\nPosition in tree: Rotor_Assembly/Sample_Tube_6\nKind: single part\nGenerated:\n  name: Standoff\n  type: Cylindrical Standoff\n  function: Structural support or spacing within the fan sub-assembly.\n  description: A short cylindrical standoff or spacer used for structural support within the fan sub-assembly, likely spacing the top cover or chassis components."
+  }
+}

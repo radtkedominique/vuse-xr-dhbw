@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__cf6ee2a5-73e8-5d76-afcc-14fc6b36e230",
+  "key": "85b20253aae27a4ba29b497e493477f1dcc260cc62199ef2b7495474d659e0e3",
+  "judgement": {
+    "reason": "The model named a lid gasket, a different part from the LCD display on the control panel.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794162-Yb6zteeRCQBN3lcLm8Pf",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1100,
+      "output": 197,
+      "reasoning": 138
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.67,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): LCD_Display\nPosition in tree: Housing_Assembly/Control_Panel\nKind: single part\nGenerated:\n  name: lid gasket\n  type: gasket\n  function: sealing\n  description: elongated strip along the lid perimeter"
+  }
+}

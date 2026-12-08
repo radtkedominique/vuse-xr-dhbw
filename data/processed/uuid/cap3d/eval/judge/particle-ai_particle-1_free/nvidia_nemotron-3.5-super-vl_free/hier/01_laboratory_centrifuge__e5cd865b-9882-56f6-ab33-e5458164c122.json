@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__e5cd865b-9882-56f6-ab33-e5458164c122",
+  "key": "8e22858fde436a3a8e331607d84bb897832cb0b5c2fdc8b3250e1ed42c4b7037",
+  "judgement": {
+    "reason": "The generated name describes a washer/fastener, not the rotor tube socket; it is a different part.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": true,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794209-JEPm4XoqnE19Z4YR9d5s",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1151,
+      "output": 253,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.05,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rotor_TubeSocket_7\nPosition in tree: Rotor_Assembly\nKind: single part\nGenerated:\n  name: washer\n  type: fastener\n  function: distributes load or spaces components\n  description: A flat, ring-shaped part with a central hole, likely used as a spacer or load distributor in the assembly. Given the structural facts indicating 8 identical parts, this is one instance of a repeated component, possibly located centrally or symmetrically within the sub-assembly."
+  }
+}

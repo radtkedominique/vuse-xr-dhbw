@@ -1,0 +1,38 @@
+{
+  "part_id": "01_laboratory_centrifuge__cdd68e25-cf67-55c0-98b4-f7591629dc5d",
+  "caption": {
+    "name": "Foot",
+    "type": "base_foot",
+    "function": "Supports the centrifuge on a surface and provides stability/vibration damping",
+    "description": "A short cylindrical foot located at the corners of the base. There are likely four identical feet supporting the unit.",
+    "confidence": 0.8
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "baseline",
+    "variant_cfg": {
+      "input_views": "part+highlight",
+      "asset_name": true
+    },
+    "input_views": "part+highlight",
+    "group": "01_laboratory_centrifuge__50773d23-55b1-58f6-aa04-a49c7046a1d8",
+    "structure": null,
+    "document": null,
+    "asset_caption": null,
+    "parent_caption": null,
+    "prompt": "You see renders of one part of a 3D model of a laboratory centrifuge.\nImage 1: 8 views of the isolated part.\nImage 2: the same 8 views of the whole laboratory centrifuge, with the part highlighted in orange and the rest transparent.\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 40.5,
+    "tokens": {
+      "input": 1161,
+      "output": 4157,
+      "thinking": 4088,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795687742-m4t32KEByx3lKq0TbDqV"
+    },
+    "created": "2026-11-26T10:09:43+00:00"
+  }
+}

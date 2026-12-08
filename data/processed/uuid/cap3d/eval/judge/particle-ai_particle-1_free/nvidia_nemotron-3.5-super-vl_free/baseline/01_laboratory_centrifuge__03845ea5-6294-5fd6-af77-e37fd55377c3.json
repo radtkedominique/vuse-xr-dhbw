@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__03845ea5-6294-5fd6-af77-e37fd55377c3",
+  "key": "d2609559468e43068c033b0cf0eba6c68bc701cf5be05cd7e9fe6731d2f9a397",
+  "judgement": {
+    "reason": "The generated name refers to a handle, while the correct part is a rear cooling vent on the housing assembly.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793069-Nfs3oqf0jRunEMB5CwZP",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1143,
+      "output": 233,
+      "reasoning": 179
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.85,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_5\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Handle\n  type: handle\n  function: grip for carrying or moving the centrifuge\n  description: A thin, vertical rectangular bar attached to the side of the centrifuge housing. Given its position on the side walls in multiple views, it is likely one of a pair of identical side handles used for carrying the unit."
+  }
+}

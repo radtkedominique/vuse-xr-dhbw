@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__5f216cef-8128-5da6-8813-f2ff53a0a850",
+  "key": "79516fd1e3536a63d063f070b02a806a8bde2ea7d7f0843283a804d189f7d3ce",
+  "judgement": {
+    "reason": "The generated name refers to a drive shaft, a different component, not the sample tube body.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793221-w8gF64HJXWS9uJ8bgjFX",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1130,
+      "output": 250,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 7.48,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Body_1\nPosition in tree: Rotor_Assembly/Sample_Tube_1\nKind: single part\nGenerated:\n  name: Drive shaft\n  type: cylinder\n  function: Transmits rotational power from the motor to the rotor\n  description: A central vertical cylindrical shaft located in the middle of the centrifuge assembly, likely connecting the motor to the rotor."
+  }
+}

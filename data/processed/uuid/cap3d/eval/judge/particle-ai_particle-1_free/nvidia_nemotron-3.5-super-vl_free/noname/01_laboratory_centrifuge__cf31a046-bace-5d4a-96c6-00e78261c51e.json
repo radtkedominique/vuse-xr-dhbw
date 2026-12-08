@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__cf31a046-bace-5d4a-96c6-00e78261c51e",
+  "key": "d6bfc3c3d8c2c279a2b73876037615656de046def98f61c3edb9447f0aeaa367",
+  "judgement": {
+    "reason": "The generated name and function describe a blanking/cover panel for chassis openings, not the centrifuge's control fascia.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794751-s0JSc60YQBo2NtaKTPIc",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "noname",
+    "tokens": {
+      "input": 1145,
+      "output": 255,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 3.87,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Control_Fascia\nPosition in tree: Housing_Assembly/Control_Panel\nKind: single part\nGenerated:\n  name: cover plate\n  type: cover plate\n  function: covers an opening or slot in the chassis assembly\n  description: A thin, flat rectangular plate used to cover openings on the chassis. It appears in multiple locations (top, front, side) suggesting it is a standard blanking or cover panel used for unused slots or bays."
+  }
+}

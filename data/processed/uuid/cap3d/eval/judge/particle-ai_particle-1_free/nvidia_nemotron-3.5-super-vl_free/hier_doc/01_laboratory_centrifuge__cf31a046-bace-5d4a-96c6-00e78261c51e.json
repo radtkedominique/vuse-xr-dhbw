@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__cf31a046-bace-5d4a-96c6-00e78261c51e",
+  "key": "080d8dca998df782792b4028e779da20ce8e61fd5cc6fc4523dde3a1b6605b32",
+  "judgement": {
+    "reason": "The control panel fascia is named as a rear cooling vent, a different part at the opposite side of the housing.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794458-dC4jnxND4jK4p484HOIq",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1185,
+      "output": 200,
+      "reasoning": 138
+    },
+    "cost_usd": 0.0,
+    "seconds": 0.94,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Control_Fascia\nPosition in tree: Housing_Assembly/Control_Panel\nKind: single part\nGenerated:\n  name: rear cooling vent\n  type: housing panel\n  function: Provides cooling ventilation for the centrifuge motor or internal components at the rear of the housing.\n  description: The part is a large, elongated panel located at the rear of the centrifuge housing. In the assembly views, it appears as a flat plate with features (likely vents or mounting holes) on its face, visible from the rear, and as a thin edge from the top and sides. This matches the document's 'rear cooling vent' component within the housing assembly."
+  }
+}

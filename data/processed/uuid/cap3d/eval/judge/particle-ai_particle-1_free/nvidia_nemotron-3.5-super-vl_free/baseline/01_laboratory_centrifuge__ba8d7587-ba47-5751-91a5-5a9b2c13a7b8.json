@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__ba8d7587-ba47-5751-91a5-5a9b2c13a7b8",
+  "key": "051db184e7e0465bdea1e8a5dd3ab9d9ca6d120b7093e25a043832ba33c9b5ce",
+  "judgement": {
+    "reason": "The generated name describes a housing cover/panel, which matches the Housing_End part in the housing assembly.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793288-coaMp2pNWO2o4j0gAxZN",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1125,
+      "output": 252,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.85,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_End_0.23\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Side cover\n  type: cover\n  function: Protective shielding for the rotor chamber side\n  description: A flat, rectangular plate with horizontal ventilation slots, positioned on the side of the centrifuge housing to enclose the spinning rotor area."
+  }
+}

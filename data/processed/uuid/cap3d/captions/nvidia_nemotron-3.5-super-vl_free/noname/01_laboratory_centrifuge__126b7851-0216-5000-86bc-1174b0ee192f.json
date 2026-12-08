@@ -1,0 +1,38 @@
+{
+  "part_id": "01_laboratory_centrifuge__126b7851-0216-5000-86bc-1174b0ee192f",
+  "caption": {
+    "name": "drive coupling",
+    "type": "coupling",
+    "function": "transmits rotational motion from motor to blade assembly",
+    "description": "short cylindrical component located centrally on the output shaft",
+    "confidence": 0.85
+  },
+  "meta": {
+    "backend": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "model_id": "M3",
+    "variant": "noname",
+    "variant_cfg": {
+      "input_views": "part+highlight",
+      "asset_name": false
+    },
+    "input_views": "part+highlight",
+    "group": "01_laboratory_centrifuge__8c059d68-9468-55b3-92ec-e99b922151e7",
+    "structure": null,
+    "document": null,
+    "asset_caption": null,
+    "parent_caption": null,
+    "prompt": "You see renders of one part of a 3D model of an object.\nImage 1: 8 views of the isolated part.\nImage 2: the same 8 views of the whole object, with the part highlighted in orange and the rest transparent.\nIdentify the part as an engineer would name it in the assembly. Use the highlight to judge where the part sits\nand what it does. If several identical-looking parts exist, describe this one and lower the confidence.\nAnswer only with JSON matching the schema.",
+    "seconds": 50.2,
+    "tokens": {
+      "input": 1159,
+      "output": 5010,
+      "thinking": 4955,
+      "model_version": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "Nvidia",
+      "cost": 0,
+      "generation_id": "gen-1795685958-jBcNPo0Hn5m0qX9S08VQ"
+    },
+    "created": "2026-11-26T09:40:08+00:00"
+  }
+}

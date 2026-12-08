@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__9cb9d545-5fdf-5995-af4b-a54c5c3a3dae",
+  "key": "b9f93a9a2d9572e2c299f8044f82ec31adcdaadf3888205d70cd12017ac7899e",
+  "judgement": {
+    "reason": "The generated name identifies a hinge pin, while the correct part is a rear cooling vent on the housing; this is a different part.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795794409-Ot4CBpsRVBfgx5scxJ5u",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier_doc",
+    "tokens": {
+      "input": 1156,
+      "output": 258,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.23,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_10\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: hinge pin\n  type: fastener\n  function: Acts as a pivot point for the centrifuge lid assembly.\n  description: A thin, elongated pin located at the hinge area of the lid assembly, likely one of the hinge pins mentioned in the document. Given the structural fact that 20 parts have identical dimensions, there may be multiple similar pins in the assembly, so confidence is lowered."
+  }
+}

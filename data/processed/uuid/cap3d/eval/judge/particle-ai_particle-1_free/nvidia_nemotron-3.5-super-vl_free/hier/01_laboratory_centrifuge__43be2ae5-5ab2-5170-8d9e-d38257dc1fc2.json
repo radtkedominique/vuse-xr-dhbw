@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__43be2ae5-5ab2-5170-8d9e-d38257dc1fc2",
+  "key": "2b770aba38fbde44558c2f511b588914d298f9f3343a3c663914e74925053f57",
+  "judgement": {
+    "reason": "The generated name refers to the centrifuge spindle, a different central rotating part, not the sample tube body.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793934-3X0UgkXPs3CimtTIeDzj",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1100,
+      "output": 216,
+      "reasoning": 162
+    },
+    "cost_usd": 0.0,
+    "seconds": 2.31,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Tube_Body_4\nPosition in tree: Rotor_Assembly/Sample_Tube_4\nKind: single part\nGenerated:\n  name: spindle\n  type: spindle\n  function: rotating axis\n  description: central vertical cylinder"
+  }
+}

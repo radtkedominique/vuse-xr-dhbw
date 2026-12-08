@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__23a7d73f-eb41-5c38-beff-8ec03e314857",
+  "key": "a3a4ad33386930a674325126a1f3fc6d822fc7ef6808235185886743851142f0",
+  "judgement": {
+    "reason": "The generated name refers to a side housing panel, not the rear cooling vent part.",
+    "category": "other_part",
+    "score": 0,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793172-c2gTG24ZI7ijiNYQqyF4",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1137,
+      "output": 248,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.52,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Rear_CoolingVent_8\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Side Panel\n  type: housing_component\n  function: enclosure_side\n  description: A thin vertical flat plate or panel located on the side of the centrifuge housing. Based on the views, it appears there may be identical parts on both the left and right sides of the assembly."
+  }
+}

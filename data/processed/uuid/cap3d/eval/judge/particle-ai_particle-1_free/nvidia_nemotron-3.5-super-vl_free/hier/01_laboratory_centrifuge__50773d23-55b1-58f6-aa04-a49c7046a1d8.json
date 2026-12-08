@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__50773d23-55b1-58f6-aa04-a49c7046a1d8",
+  "key": "da6d44662dcd4f43a4b9ddd6e8917a503dc641ff5f7b6daa82f2fb81913e2ca0",
+  "judgement": {
+    "reason": "The generated name exactly matches the correct Control_Panel sub-assembly, and its function and description fit the centrifuge's user interface.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793977-dpXr0Fev9EKFiPCAiGhm",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "hier",
+    "tokens": {
+      "input": 1121,
+      "output": 170,
+      "reasoning": 112
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.27,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Control_Panel\nPosition in tree: Housing_Assembly\nKind: sub-assembly of 4 parts\nGenerated:\n  name: Control Panel\n  type: part\n  function: User interface with display and controls\n  description: Elongated sub-assembly featuring a display window and control buttons, located on the exterior of the centrifuge."
+  }
+}

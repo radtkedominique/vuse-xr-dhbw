@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__64d0e556-66a7-5c3c-a700-ed1138da50b6",
+  "key": "f61a21b3905d043e239d362205e7a6fcd889f4bc439e96b124e22ca2096799c9",
+  "judgement": {
+    "reason": "Names a lid gasket/seal at the chamber's top rim rather than the rim itself; adjacent part in the right region.",
+    "category": "neighbor_part",
+    "score": 1,
+    "function_ok": false,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793230-bK0CiJJZP4esZwqMuRlA",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1120,
+      "output": 258,
+      "reasoning": 199
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.98,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Chamber_Upper_Rim\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: Lid gasket\n  type: seal\n  function: Seals the interface between the centrifuge chamber and its lid\n  description: A flat, ring-shaped gasket located at the top rim of the centrifuge housing."
+  }
+}

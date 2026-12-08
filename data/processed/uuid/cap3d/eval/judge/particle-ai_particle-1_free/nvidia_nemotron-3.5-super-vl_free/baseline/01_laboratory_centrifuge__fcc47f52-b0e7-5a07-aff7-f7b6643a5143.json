@@ -1,0 +1,31 @@
+{
+  "part_id": "01_laboratory_centrifuge__fcc47f52-b0e7-5a07-aff7-f7b6643a5143",
+  "key": "4d32f22cd7f411fde9888531c45aee1efb916753c05492ca522e6f3b774a5630",
+  "judgement": {
+    "reason": "The generated name 'side cover' is a synonym for the housing end panel in the housing assembly.",
+    "category": "correct",
+    "score": 2,
+    "function_ok": true,
+    "hallucination": false,
+    "gt_unusable": false
+  },
+  "meta": {
+    "judge_requested": "particle-ai/particle-1:free",
+    "judge_model": "particle-ai/particle-1:free",
+    "provider": "Particle AI",
+    "generation_id": "gen-1795793390-WfznPLZfDMdoihCCYlkF",
+    "prompt_version": "v1",
+    "prompt_sha": "c582a498066b",
+    "schema_version": 1,
+    "caption_model": "nvidia_nemotron-3.5-super-vl_free",
+    "variant": "baseline",
+    "tokens": {
+      "input": 1130,
+      "output": 209,
+      "reasoning": 158
+    },
+    "cost_usd": 0.0,
+    "seconds": 1.56,
+    "input": "Object: laboratory centrifuge\nCorrect name(s): Housing_End_-0.23\nPosition in tree: Housing_Assembly\nKind: single part\nGenerated:\n  name: side cover\n  type: housing_panel\n  function: covers_side_of_centrifuge_housing\n  description: A flat, rectangular panel with rounded corners, likely ribbed on one side, attached to the exterior side of the centrifuge main body."
+  }
+}
