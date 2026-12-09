@@ -35,7 +35,7 @@ models:
     model: nvidia/nemotron-3.5-super-vl:free
     price: [0, 0]
     batch: null
-    reasoning: null        # TODO festlegen (niedrig/aus), Konzept 2.2
+    reasoning: { effort: none }     # so wenig Thinking wie möglich (Konzept 2.3); Standard: 800–2.500 Thinking-Tokens, 8–66 s pro Teil
     notes: Free-Tageslimit mit unserem Key prüfen; Free-Anbieter können Prompts speichern, nur Testdaten
   M4:
     name: Gemini 4 Carbon
@@ -44,7 +44,7 @@ models:
     model: google/gemini-4-carbon
     price: [2.0, 10.0]
     batch: [1.0, 5.0]      # nur direkt bei Google
-    reasoning: null        # TODO festlegen, Konzept 2.2
+    reasoning: { effort: minimal }  # so wenig Thinking wie möglich (Konzept 2.3); none lehnt Gemini ab (nicht abschaltbar), Standard: 110–550 Thinking-Tokens
     notes: über OpenRouter an Google, Datenrichtlinie prüfen
   M5:
     name: Claude Sonnet 5.5
