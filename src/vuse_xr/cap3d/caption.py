@@ -84,7 +84,7 @@ log = logging.getLogger("vuse_xr.cap3d.caption")  # fester Name: bei python -m w
 
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
-MODEL_KEYS = ("backend", "model", "reasoning", "temperature", "max_tokens")  # aus models.yaml übernommen
+MODEL_KEYS = ("backend", "model", "reasoning", "temperature", "max_tokens", "provider")  # aus models.yaml übernommen
 RETRY_STATUS = {429, 500, 502, 503, 504}  # Überlastung / Rate-Limit -> später nochmal versuchen
 
 SCHEMA = {
@@ -313,8 +313,11 @@ def openrouter_body(prompt: str, images: list[bytes], cc: dict, schema: dict) ->
         body["max_tokens"] = cc["max_tokens"]
     if cc.get("reasoning"):
         body["reasoning"] = cc["reasoning"]
+    provider = dict(cc.get("provider") or {})  # OpenRouter-Routing aus models.yaml, z. B. {only: [...]}
     if cc.get("require_parameters", True):
-        body["provider"] = {"require_parameters": True}
+        provider["require_parameters"] = True
+    if provider:
+        body["provider"] = provider
     return body
 
 
