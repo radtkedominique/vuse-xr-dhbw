@@ -51,12 +51,14 @@ caption:              # Pipeline 3, Vorversuche und Begründungen: docs/pipeline
   variant: baseline       # Standard, wenn kein --variant
   variants:
     baseline: { input_views: part+highlight, asset_name: true }
-    noname: { input_views: part+highlight, asset_name: false }
     full: { input_views: asset+part+highlight+group, asset_name: true }
     hier: { input_views: part+highlight, asset_name: true, hierarchy: true }  # Pipeline 3d
     doc: { input_views: part+highlight, asset_name: true, document: true }  # Pipeline 3h
-    hier_doc: { input_views: part+highlight, asset_name: true, hierarchy: true, document: true }  # Pipeline 3h
-    topdown: { input_views: part+highlight, asset_name: predicted, parent_caption: true }  # Pipeline 3e
+    # Gestrichen nach dem Pilot (Notion: Pilot-Ergebnis Zentrifuge × Nemotron, Finales Variantenset).
+    # Nur auskommentiert, damit die Pilot-Ergebnisse reproduzierbar bleiben: zum Nachrechnen wieder einkommentieren.
+    # noname: { input_views: part+highlight, asset_name: false }
+    # hier_doc: { input_views: part+highlight, asset_name: true, hierarchy: true, document: true }  # Pipeline 3h
+    # topdown: { input_views: part+highlight, asset_name: predicted, parent_caption: true }  # Pipeline 3e
 
 summarize:
   model: null          # LLM, siehe docs/research/cap3d.md
