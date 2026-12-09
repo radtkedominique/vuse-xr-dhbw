@@ -14,6 +14,9 @@ Regeln (Evaluationskonzept 2.3, 4.1):
     Name-Score in % = Mittelwert(0/1/2) / 2; strikt = Anteil Score 2.
     Kosten: meta.tokens.cost (OpenRouter), sonst Tokens × price aus models.yaml; Asset-Stufe (topdown) zählt mit.
     Grounding: aus <paths.output>/eval/grounding.csv (grounding.py), falls vorhanden; sonst leer.
+        Mikro (grounding_at1_pct, hit3_pct, mrr): Mittel über alle Teile.
+        Makro (*_macro*): erst Mittel innerhalb jeder verschiedenen Query (Asset × Query-Text), dann über die
+        Queries. So zählt z. B. „rear cooling vent“ mit 20 Zwillingen nur einmal statt 20-mal.
 
 Output:
     <paths.output>/eval/long.csv     eine Zeile pro Teil × Modell × Variante
@@ -46,6 +49,7 @@ SUMMARY_COLUMNS = [
     "model", "model_id", "variant", "n", "ok", "failed", "empty", "unjudged", "name_score_pct", "strict_pct",
     "mean_score", "function_ok_pct", "hallucination_pct", *[f"cat_{c}" for c in SCORES],
     "grounding_n", "grounding_at1_pct", "hit3_pct", "mrr", "random_at1_pct",
+    "grounding_n_queries", "grounding_at1_macro_pct", "hit3_macro_pct", "mrr_macro",
     "cost_usd", "usd_per_1000", "seconds_mean", "tokens_in_mean", "tokens_out_mean", "tokens_thinking_mean",
 ]
 
@@ -127,7 +131,8 @@ def add_grounding(rows: list[dict], grounding: dict[tuple[str, str, str], dict])
         g = grounding.get((r["model"], r["variant"], r["part_id"]))
         if g is not None:
             r.update(grounding_rank=int(g["rank"]) if g["rank"] else None, grounding_hit1=int(g["hit1"]),
-                     _hit3=int(g["hit3"]), _rr=float(g["rr"]), _random=float(g["random_hit1"]))
+                     _hit3=int(g["hit3"]), _rr=float(g["rr"]), _random=float(g["random_hit1"]),
+                     _query=g["query"])
 
 
 def asset_stage_costs(caps_root: Path, prices: dict[str, dict]) -> dict[tuple[str, str], float]:
@@ -150,6 +155,23 @@ def _mean(xs: list) -> float | None:
 
 def _pct(n: int, d: int) -> float | None:
     return round(100 * n / d, 1) if d else None
+
+
+def grounding_macro(gr: list[dict]) -> dict:
+    """Makro-Mittel: erst pro verschiedener Query (Asset × Text) mitteln, dann über die Queries."""
+    by_query: dict[tuple[str, str], list[dict]] = defaultdict(list)
+    for r in gr:
+        by_query[(r.get("asset"), r.get("_query") or r["part_id"])].append(r)  # ohne Query: Teil = eigene Query
+    if not by_query:
+        return {"grounding_n_queries": 0, "grounding_at1_macro_pct": None, "hit3_macro_pct": None,
+                "mrr_macro": None}
+
+    def macro(key: str) -> float:
+        return sum(sum(r[key] for r in rs) / len(rs) for rs in by_query.values()) / len(by_query)
+    return {"grounding_n_queries": len(by_query),
+            "grounding_at1_macro_pct": round(100 * macro("grounding_hit1"), 1),
+            "hit3_macro_pct": round(100 * macro("_hit3"), 1),
+            "mrr_macro": round(macro("_rr"), 3)}
 
 
 def summarize(rows: list[dict], extra_cost: dict[tuple[str, str], float] | None = None) -> list[dict]:
@@ -180,6 +202,7 @@ def summarize(rows: list[dict], extra_cost: dict[tuple[str, str], float] | None 
             "hit3_pct": _pct(sum(r["_hit3"] for r in gr), len(gr)),
             "mrr": round(sum(r["_rr"] for r in gr) / len(gr), 3) if gr else None,
             "random_at1_pct": round(100 * sum(r["_random"] for r in gr) / len(gr), 1) if gr else None,
+            **grounding_macro(gr),
             "cost_usd": round(cost, 6),
             "usd_per_1000": round(1000 * cost / len(called), 4) if called else None,
             "seconds_mean": _mean([r.get("seconds") for r in called]),
@@ -203,13 +226,14 @@ def table(summary: list[dict]) -> str:
     def fmt(v, spec):
         return "-" if v is None else format(v, spec)
     head = f"{'Modell':<36} {'Variante':<9} {'n':>4} {'Name%':>6} {'strikt%':>7} {'fail':>4} {'offen':>5} " \
-           f"{'Halluz%':>7} {'G@1%':>5} {'Zuf%':>5} {'$/1000':>7} {'s/Teil':>6} {'Think':>6}"
+           f"{'Halluz%':>7} {'G@1%':>5} {'G@1M%':>5} {'Zuf%':>5} {'$/1000':>7} {'s/Teil':>6} {'Think':>6}"
     lines = [head, "-" * len(head)]
     for s in summary:
         lines.append(
             f"{s['model'][:36]:<36} {s['variant'][:9]:<9} {s['n']:>4} {fmt(s['name_score_pct'], '6.1f')} "
             f"{fmt(s['strict_pct'], '7.1f')} {s['failed'] + s['empty']:>4} {s['unjudged']:>5} "
             f"{fmt(s['hallucination_pct'], '7.1f')} {fmt(s['grounding_at1_pct'], '5.1f')} "
+            f"{fmt(s['grounding_at1_macro_pct'], '5.1f')} "
             f"{fmt(s['random_at1_pct'], '5.1f')} {fmt(s['usd_per_1000'], '7.3f')} "
             f"{fmt(s['seconds_mean'], '6.1f')} {fmt(s['tokens_thinking_mean'], '6.0f')}")
     return "\n".join(lines)
