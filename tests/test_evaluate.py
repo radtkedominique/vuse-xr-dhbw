@@ -5,7 +5,7 @@ import pytest
 
 from vuse_xr.cap3d import judge
 from vuse_xr.cap3d.eval_data import Caption, Part
-from vuse_xr.cap3d.evaluate import build_rows, call_cost, price_table, summarize
+from vuse_xr.cap3d.evaluate import add_grounding, build_rows, call_cost, price_table, summarize
 
 PROMPT = judge.Prompt("v1", "system", "abc")
 JUDGE = "vendor/judge"
@@ -97,3 +97,29 @@ def test_call_cost():
 def test_price_table_maps_folder_names():
     t = price_table({"M2": {"model": "qwen/qwen3-vl", "price": [1, 2]}, "M1": {"model": "qwen2.5vl:7b"}})
     assert t["qwen_qwen3-vl"]["id"] == "M2" and t["qwen2.5vl_7b"]["id"] == "M1"
+
+
+def test_grounding_macro_counts_twin_group_once():
+    """20 Zwillinge mit derselben Query, alle getroffen, plus 2 andere Queries verfehlt:
+    Mikro 20/22, Makro (1 + 0 + 0) / 3 – die Zwillingsgruppe zählt nur einmal."""
+    rows, grounding = [], {}
+    queries = [("vent", 1)] * 20 + [("lid", 0), ("knob", 0)]
+    for i, (q, hit) in enumerate(queries):
+        pid = f"99_test__{i}"
+        rows.append({"part_id": pid, "asset": "99_test", "model": "m1", "variant": "base", "status": "ok",
+                     "score": 2, "category": "correct", "function_ok": True, "hallucination": False})
+        grounding[("m1", "base", pid)] = {"rank": "1" if hit else "5", "hit1": str(hit), "hit3": str(hit),
+                                          "rr": "1.0" if hit else "0.2", "random_hit1": "0.1", "query": q}
+    add_grounding(rows, grounding)
+    s = summarize(rows)[0]
+    assert s["grounding_n"] == 22 and s["grounding_n_queries"] == 3
+    assert s["grounding_at1_pct"] == pytest.approx(90.9, abs=0.1)
+    assert s["grounding_at1_macro_pct"] == pytest.approx(33.3, abs=0.1)
+    assert s["hit3_macro_pct"] == pytest.approx(33.3, abs=0.1)
+    assert s["mrr_macro"] == pytest.approx((1.0 + 0.2 + 0.2) / 3, abs=1e-3)
+
+
+def test_grounding_macro_empty_without_grounding(data):
+    caps, jroot = data
+    s = summarize(build_rows(PARTS, caps, jroot, JUDGE, PROMPT, {}))[0]
+    assert s["grounding_n_queries"] == 0 and s["grounding_at1_macro_pct"] is None
