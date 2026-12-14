@@ -42,7 +42,8 @@ models:
     type: bezahlt
     backend: openrouter
     model: google/gemini-4-carbon
-    price: [2.0, 10.0]
+    provider: { only: [google-ai-studio/flex], allow_fallbacks: false }  # Flex: gleiches Modell, halber Preis, kann langsamer sein
+    price: [2.0, 10.0]     # Flex-Tarif; Standard bei OpenRouter seit Dez. 4.0 / 20.0
     batch: [1.0, 5.0]      # nur direkt bei Google
     reasoning: { effort: minimal }  # so wenig Thinking wie möglich (Konzept 2.3); none lehnt Gemini ab (nicht abschaltbar), Standard: 110–550 Thinking-Tokens
     notes: über OpenRouter an Google, Datenrichtlinie prüfen

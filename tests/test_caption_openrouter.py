@@ -95,6 +95,19 @@ def test_quota_stops_run(api, code, msg):
         call_with_retry("openrouter", "p", [PNG], CC)
 
 
+def test_provider_routing_is_merged(api):
+    calls, answers = api
+    answers.append(response(json.dumps(CAP)))
+    call_openrouter("p", [PNG], {**CC, "provider": {"only": ["google-ai-studio/flex"], "allow_fallbacks": False}})
+    assert calls[0][1]["provider"] == {"only": ["google-ai-studio/flex"], "allow_fallbacks": False,
+                                       "require_parameters": True}
+
+
+def test_apply_model_id_takes_provider():
+    models = {"M4": {"backend": "openrouter", "model": "google/x", "provider": {"only": ["a/flex"]}}}
+    assert apply_model_id({}, models, "M4")["provider"] == {"only": ["a/flex"]}
+
+
 def test_apply_model_id():
     models = {"M2": {"name": "Qwen3", "backend": "openrouter", "model": "qwen/x", "price": [1, 2],
                      "reasoning": None, "temperature": None}}
