@@ -8,6 +8,8 @@
 #   batch      Batch-Preis [input, output] beim Anbieter, null = kein Batch. Über OpenRouter nicht nutzbar
 #   reasoning  OpenRouter-Parameter für Thinking, fest pro Modell (Konzept 2.3); null = nicht festgelegt
 #   optional: temperature (Standard 0; null = Modellstandard, falls ein Thinking-Modell 0 ablehnt), max_tokens
+#   excluded   Grund, falls das Modell nicht mehr Teil der Studie ist; judge/grounding/evaluate überspringen es
+#              (außer mit --models ausdrücklich angegeben), caption.py --model-id warnt
 # Nutzung: caption.py --model-id M2 übernimmt backend, model, reasoning, temperature, max_tokens.
 models:
   M1:
@@ -19,6 +21,9 @@ models:
     batch: null
     reasoning: null        # kein Thinking
     notes: lokale Rechenzeit ca. 11–20 h für den Hauptlauf, Daten bleiben lokal
+    excluded: >-
+      ab 15.12. nicht mehr in der Studie (Absprache Nico/Dom): Zentrifuge 20–89 min pro Asset und Variante,
+      Name-Score 16–36 % (M2–M5: 37–99 %); Ollama-Backend bleibt für einen späteren lokalen Lauf im Code
   M2:
     name: Qwen3-VL 235B A22B Instruct
     type: bezahlt

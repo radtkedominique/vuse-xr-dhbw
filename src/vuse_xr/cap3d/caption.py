@@ -353,6 +353,8 @@ def apply_model_id(cc: dict, models: dict, model_id: str) -> dict:
     if model_id not in models:
         sys.exit(f"Modell {model_id!r} nicht in models.yaml – vorhanden: {', '.join(models)}")
     entry = models[model_id]
+    if entry.get("excluded"):
+        log.warning("%s ist aus der Studie ausgeschlossen (models.yaml: excluded): %s", model_id, entry["excluded"])
     return {**cc, **{k: entry[k] for k in MODEL_KEYS if k in entry}, "model_id": model_id}
 
 

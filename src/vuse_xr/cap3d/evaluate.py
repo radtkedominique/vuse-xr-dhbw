@@ -33,7 +33,7 @@ from pathlib import Path
 
 from ..log import add_log_args, setup_logging
 from .caption import safe_name
-from .eval_data import Caption, Part, captions_dir, iter_captions, load_parts
+from .eval_data import Caption, Part, captions_dir, excluded_models, iter_captions, load_parts
 from .judge import SCORES, Prompt, cache_file, cache_key, judge_input, load_prompt, read_cache
 from .render import ROOT, load_cfg
 
@@ -74,13 +74,13 @@ def call_cost(tokens: dict | None, price: list | None) -> float | None:
 
 def build_rows(parts: dict[str, Part], caps_root: Path, judge_root: Path, judge_model: str, prompt: Prompt,
                prices: dict[str, dict], models: list[str] | None = None, variants: list[str] | None = None,
-               only_captioned: bool = False) -> list[dict]:
+               only_captioned: bool = False, exclude: set[str] = frozenset()) -> list[dict]:
     """Eine Zeile pro erwartetem Teil × (Modell, Variante) mit mindestens einer Caption.
 
     only_captioned: erwartet nur Teile, die in irgendeiner Kombination eine Caption haben (Pilot mit --limit).
     """
     by_combo: dict[tuple[str, str], dict[str, Caption]] = defaultdict(dict)
-    for c in iter_captions(caps_root, models, variants):
+    for c in iter_captions(caps_root, models, variants, exclude):
         if c.part_id in parts:
             by_combo[(c.model, c.variant)][c.part_id] = c
     if only_captioned:
@@ -267,12 +267,15 @@ def main() -> None:
     out_dir = ROOT / cfg["paths"]["output"] / "eval"
     judge_root = ROOT / cfg["paths"]["output"] / jc.get("out_dir", "eval/judge")
 
+    exclude = set() if args.models else set(excluded_models(mcfg.get("models")))
+    if exclude:
+        log.info("ausgeschlossen laut models.yaml (excluded): %s", ", ".join(sorted(exclude)))
     rows = build_rows(parts, caps_root, judge_root, judge_model, prompt, prices, args.models, args.variants,
-                      args.only_captioned)
+                      args.only_captioned, exclude)
     found = {(r["model"], r["variant"]) for r in rows}
     empty_dirs = sorted(f"{d.parent.name}/{d.name}" for d in caps_root.glob("*/*/")
                         if d.is_dir() and (d.parent.name, d.name) not in found
-                        and (not args.models or d.parent.name in args.models)
+                        and (not args.models or d.parent.name in args.models) and d.parent.name not in exclude
                         and (not args.variants or d.name in args.variants))
     if empty_dirs:
         log.warning("ohne Captions, nicht in der Auswertung: %s", ", ".join(empty_dirs))

@@ -3,7 +3,7 @@ import json
 
 import pytest
 
-from vuse_xr.cap3d.eval_data import build_parts, iter_captions, missing, norm_name, twin_key
+from vuse_xr.cap3d.eval_data import build_parts, excluded_models, iter_captions, missing, norm_name, twin_key
 
 A = "data/raw/3d_assets_uuid/99_test.glb"
 
@@ -115,3 +115,16 @@ def test_missing(tmp_path):
 def test_norm_and_twin(raw, norm, twin):
     assert norm_name(raw) == norm
     assert twin_key(raw) == twin
+
+
+def test_excluded_models_from_config():
+    cfg = {"M1": {"model": "qwen2.5vl:7b", "excluded": "zu langsam"}, "M2": {"model": "qwen/qwen3-vl"}}
+    assert excluded_models(cfg) == {"qwen2.5vl_7b": "zu langsam"}
+    assert excluded_models(None) == {}
+
+
+def test_iter_captions_exclude_unless_named(tmp_path):
+    write_cap(tmp_path, "m1", "baseline", "99_test__u2")
+    write_cap(tmp_path, "m2", "baseline", "99_test__u2")
+    assert [c.model for c in iter_captions(tmp_path, exclude={"m1"})] == ["m2"]
+    assert [c.model for c in iter_captions(tmp_path, models=["m1"], exclude={"m1"})] == ["m1"]  # ausdrücklich
