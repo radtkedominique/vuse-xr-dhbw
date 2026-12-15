@@ -42,7 +42,7 @@ from pathlib import Path
 
 from ..log import add_log_args, setup_logging
 from .caption import load_env, safe_name
-from .eval_data import Caption, Part, captions_dir, iter_captions, load_parts
+from .eval_data import Caption, Part, captions_dir, excluded_models, iter_captions, load_parts
 from .render import ROOT, load_cfg
 
 log = logging.getLogger("vuse_xr.cap3d.judge")  # fester Name: bei python -m wäre __name__ == "__main__"
@@ -358,7 +358,8 @@ def main() -> None:
     setup_logging(args.verbose, args.quiet)
     load_env(ROOT / ".env")
 
-    jc = dict(load_cfg(Path(args.models_config))["judge"])
+    mcfg = load_cfg(Path(args.models_config))
+    jc = dict(mcfg["judge"])
     prompt = load_prompt(jc.get("prompt", "v1"))
     if args.list_candidates:
         try:
@@ -378,7 +379,10 @@ def main() -> None:
         parts = load_parts(cfg)
     except FileNotFoundError as e:
         sys.exit(str(e))
-    caps = list(iter_captions(captions_dir(cfg), args.models, args.variants))
+    exclude = set() if args.models else set(excluded_models(mcfg.get("models")))
+    if exclude:
+        log.info("ausgeschlossen laut models.yaml (excluded): %s", ", ".join(sorted(exclude)))
+    caps = list(iter_captions(captions_dir(cfg), args.models, args.variants, exclude))
     cases = read_cases(Path(args.parts)) if args.parts else None
     todo, empty = select(parts, caps, args.only, cases)
     out_root = ROOT / cfg["paths"]["output"] / jc.get("out_dir", "eval/judge")

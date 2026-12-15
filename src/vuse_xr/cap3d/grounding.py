@@ -30,7 +30,7 @@ import numpy as np
 
 from ..log import add_log_args, setup_logging
 from .caption import safe_name
-from .eval_data import Caption, Part, captions_dir, iter_captions, load_parts, twin_key
+from .eval_data import Caption, Part, captions_dir, excluded_models, iter_captions, load_parts, twin_key
 from .evaluate import write_csv
 from .render import ROOT, load_cfg
 
@@ -118,9 +118,9 @@ def gt_unusable_parts(judge_dir: Path) -> set[str]:
 
 def run(parts: dict[str, Part], caps_root: Path, embed: Embed, skip_queries: set[str] = frozenset(),
         models: list[str] | None = None, variants: list[str] | None = None,
-        only_captioned: bool = False) -> list[dict]:
+        only_captioned: bool = False, exclude: set[str] = frozenset()) -> list[dict]:
     combos: dict[tuple[str, str], dict[str, Caption]] = defaultdict(dict)
-    for c in iter_captions(caps_root, models, variants):
+    for c in iter_captions(caps_root, models, variants, exclude):
         if c.part_id in parts:
             combos[(c.model, c.variant)][c.part_id] = c
     if only_captioned:
@@ -184,8 +184,11 @@ def main() -> None:
     log.info("Embedding-Modell %s, %d Teile, %d ohne Query (gt_unusable laut %s)", model_name, len(parts),
              len(skip), judge_model or "-")
 
+    exclude = set() if args.models else set(excluded_models(mcfg.get("models")))
+    if exclude:
+        log.info("ausgeschlossen laut models.yaml (excluded): %s", ", ".join(sorted(exclude)))
     rows = run(parts, captions_dir(cfg), make_embedder(model_name), skip, args.models, args.variants,
-               args.only_captioned)
+               args.only_captioned, exclude)
     if not rows:
         log.warning("keine Captions gefunden")
         return
