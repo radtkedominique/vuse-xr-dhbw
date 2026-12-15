@@ -27,7 +27,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from ..log import add_log_args, setup_logging
-from .caption import asset_label
+from .caption import asset_label, safe_name
 from .render import ROOT, load_cfg
 
 log = logging.getLogger("vuse_xr.cap3d.eval_data")  # fester Name: bei python -m wäre __name__ == "__main__"
@@ -117,14 +117,24 @@ def captions_dir(cfg: dict) -> Path:
     return ROOT / cfg["paths"]["output"] / "captions"
 
 
+def excluded_models(models_cfg: dict | None) -> dict[str, str]:
+    """Caption-Ordnername -> Grund für Modelle mit excluded: in configs/models.yaml."""
+    return {safe_name(m["model"]): str(m["excluded"]) for m in (models_cfg or {}).values() if m.get("excluded")}
+
+
 def iter_captions(root: Path, models: Iterable[str] | None = None,
-                  variants: Iterable[str] | None = None) -> Iterator[Caption]:
-    """Alle Captions unter <root>/<modell>/<variante>/<part_id>.json; unlesbare Dateien -> Warnung."""
+                  variants: Iterable[str] | None = None, exclude: Iterable[str] = ()) -> Iterator[Caption]:
+    """Alle Captions unter <root>/<modell>/<variante>/<part_id>.json; unlesbare Dateien -> Warnung.
+
+    exclude: Modell-Ordner, die übersprungen werden (z. B. aus excluded_models); gilt nicht für ausdrücklich
+    in models genannte Ordner.
+    """
     models, variants = set(models or []), set(variants or [])
+    exclude = set(exclude) - models
     for f in sorted(root.glob("*/*/*.json")):
         variant_dir = f.parent
         model, variant = variant_dir.parent.name, variant_dir.name
-        if (models and model not in models) or (variants and variant not in variants):
+        if (models and model not in models) or (variants and variant not in variants) or model in exclude:
             continue
         try:
             d = json.loads(f.read_text())
