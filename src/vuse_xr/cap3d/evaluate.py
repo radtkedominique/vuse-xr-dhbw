@@ -12,6 +12,9 @@ Regeln (Evaluationskonzept 2.3, 4.1):
     oder übersprungen) -> status failed, Score 0. Leerer Name -> status empty, Score 0, no_result.
     Caption ohne gültige Bewertung (fehlt oder key passt nicht mehr) -> status unjudged, zählt nicht in den Score.
     Name-Score in % = Mittelwert(0/1/2) / 2; strikt = Anteil Score 2.
+        Mikro (name_score_pct, strict_pct): Mittel über alle Teile.
+        Makro (*_macro_pct): erst Mittel innerhalb jeder Zwillingsgruppe (Asset × Name ohne Nummern, wie die
+        Grounding-Query), dann über die Gruppen. So zählen z. B. 20 gleiche Lüftungslamellen nur einmal.
     Kosten: meta.tokens.cost (OpenRouter), sonst Tokens × price aus models.yaml; Asset-Stufe (topdown) zählt mit.
     Grounding: aus <paths.output>/eval/grounding.csv (grounding.py), falls vorhanden; sonst leer.
         Mikro (grounding_at1_pct, hit3_pct, mrr): Mittel über alle Teile.
@@ -33,7 +36,7 @@ from pathlib import Path
 
 from ..log import add_log_args, setup_logging
 from .caption import safe_name
-from .eval_data import Caption, Part, captions_dir, iter_captions, load_parts
+from .eval_data import Caption, Part, captions_dir, iter_captions, load_parts, twin_key
 from .judge import SCORES, Prompt, cache_file, cache_key, judge_input, load_prompt, read_cache
 from .render import ROOT, load_cfg
 
@@ -47,7 +50,7 @@ LONG_COLUMNS = [
 ]
 SUMMARY_COLUMNS = [
     "model", "model_id", "variant", "n", "ok", "failed", "empty", "unjudged", "name_score_pct", "strict_pct",
-    "mean_score", "function_ok_pct", "hallucination_pct", *[f"cat_{c}" for c in SCORES],
+    "mean_score", "name_n_groups", "name_score_macro_pct", "strict_macro_pct", "function_ok_pct", "hallucination_pct", *[f"cat_{c}" for c in SCORES],
     "grounding_n", "grounding_at1_pct", "hit3_pct", "mrr", "random_at1_pct",
     "grounding_n_queries", "grounding_at1_macro_pct", "hit3_macro_pct", "mrr_macro",
     "cost_usd", "usd_per_1000", "seconds_mean", "tokens_in_mean", "tokens_out_mean", "tokens_thinking_mean",
@@ -93,7 +96,7 @@ def build_rows(parts: dict[str, Part], caps_root: Path, judge_root: Path, judge_
         for part_id, part in sorted(parts.items()):
             row = {"part_id": part_id, "asset": part.asset, "kind": part.kind, "rel_size": part.rel_size,
                    "model": model, "model_id": info.get("id"), "variant": variant,
-                   "correct_names": " | ".join(part.names)}
+                   "correct_names": " | ".join(part.names), "_twin": twin_key(part.node)}
             c = caps.get(part_id)
             if c is None:
                 rows.append({**row, "status": "failed", "score": 0, "category": "no_result"})
@@ -174,6 +177,19 @@ def grounding_macro(gr: list[dict]) -> dict:
             "mrr_macro": round(macro("_rr"), 3)}
 
 
+def name_macro(scored: list[dict]) -> dict:
+    """Makro-Mittel des Name-Scores: erst pro Zwillingsgruppe (Asset × Name ohne Nummern), dann über die Gruppen."""
+    by_group: dict[tuple[str, str], list[int]] = defaultdict(list)
+    for r in scored:
+        by_group[(r.get("asset"), r.get("_twin") or r["part_id"])].append(r["score"])  # ohne Gruppe: Teil allein
+    if not by_group:
+        return {"name_n_groups": 0, "name_score_macro_pct": None, "strict_macro_pct": None}
+    n = len(by_group)
+    return {"name_n_groups": n,
+            "name_score_macro_pct": round(100 * sum(sum(s) / (2 * len(s)) for s in by_group.values()) / n, 1),
+            "strict_macro_pct": round(100 * sum(s.count(2) / len(s) for s in by_group.values()) / n, 1)}
+
+
 def summarize(rows: list[dict], extra_cost: dict[tuple[str, str], float] | None = None) -> list[dict]:
     groups: dict[tuple[str, str], list[dict]] = defaultdict(list)
     for r in rows:
@@ -194,6 +210,7 @@ def summarize(rows: list[dict], extra_cost: dict[tuple[str, str], float] | None 
             "name_score_pct": round(50 * mean, 1) if mean is not None else None,
             "strict_pct": _pct(sum(r["score"] == 2 for r in scored), len(scored)),
             "mean_score": mean,
+            **name_macro(scored),
             "function_ok_pct": _pct(sum(bool(r["function_ok"]) for r in judged), len(judged)),
             "hallucination_pct": _pct(sum(bool(r["hallucination"]) for r in judged), len(judged)),
             **{f"cat_{c}": cats[c] for c in SCORES},
@@ -225,12 +242,13 @@ def table(summary: list[dict]) -> str:
     """Kurze Übersicht fürs Terminal."""
     def fmt(v, spec):
         return "-" if v is None else format(v, spec)
-    head = f"{'Modell':<36} {'Variante':<9} {'n':>4} {'Name%':>6} {'strikt%':>7} {'fail':>4} {'offen':>5} " \
+    head = f"{'Modell':<36} {'Variante':<9} {'n':>4} {'Name%':>6} {'NameM%':>6} {'strikt%':>7} {'fail':>4} {'offen':>5} " \
            f"{'Halluz%':>7} {'G@1%':>5} {'G@1M%':>5} {'Zuf%':>5} {'$/1000':>7} {'s/Teil':>6} {'Think':>6}"
     lines = [head, "-" * len(head)]
     for s in summary:
         lines.append(
             f"{s['model'][:36]:<36} {s['variant'][:9]:<9} {s['n']:>4} {fmt(s['name_score_pct'], '6.1f')} "
+            f"{fmt(s['name_score_macro_pct'], '6.1f')} "
             f"{fmt(s['strict_pct'], '7.1f')} {s['failed'] + s['empty']:>4} {s['unjudged']:>5} "
             f"{fmt(s['hallucination_pct'], '7.1f')} {fmt(s['grounding_at1_pct'], '5.1f')} "
             f"{fmt(s['grounding_at1_macro_pct'], '5.1f')} "

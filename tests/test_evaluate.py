@@ -123,3 +123,29 @@ def test_grounding_macro_empty_without_grounding(data):
     caps, jroot = data
     s = summarize(build_rows(PARTS, caps, jroot, JUDGE, PROMPT, {}))[0]
     assert s["grounding_n_queries"] == 0 and s["grounding_at1_macro_pct"] is None
+
+
+def test_name_macro_counts_twin_group_once():
+    """20 Lamellen (Score 0) + 2 andere Teile (Score 2): Mikro 2/22 richtig, Makro (0 + 1 + 1) / 3 –
+    die Zwillingsgruppe zählt nur einmal. Fehlgeschlagene Teile zählen als 0, unbewertete gar nicht."""
+    rows = [{"part_id": f"99_test__v{i}", "asset": "99_test", "_twin": "vent", "model": "m1", "variant": "base",
+             "status": "ok", "score": 0, "category": "wrong", "function_ok": False, "hallucination": False}
+            for i in range(20)]
+    rows += [{"part_id": f"99_test__{t}", "asset": "99_test", "_twin": t, "model": "m1", "variant": "base",
+              "status": "ok", "score": 2, "category": "correct", "function_ok": True, "hallucination": False}
+             for t in ("lid", "knob")]
+    rows.append({"part_id": "99_test__x", "asset": "99_test", "_twin": "pin", "model": "m1", "variant": "base",
+                 "status": "unjudged"})
+    s = summarize(rows)[0]
+    assert s["name_score_pct"] == pytest.approx(9.1, abs=0.1)
+    assert s["name_n_groups"] == 3
+    assert s["name_score_macro_pct"] == pytest.approx(66.7, abs=0.1)
+    assert s["strict_macro_pct"] == pytest.approx(66.7, abs=0.1)
+
+
+def test_name_macro_groups_from_build_rows(data):
+    caps, jroot = data
+    rows = build_rows(PARTS, caps, jroot, JUDGE, PROMPT, {})
+    assert all(r["_twin"] for r in rows)
+    s = summarize(rows)[0]
+    assert s["name_n_groups"] >= 1 and s["name_score_macro_pct"] is not None
