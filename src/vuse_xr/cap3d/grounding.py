@@ -13,7 +13,7 @@ gt_unusable, Mehrheit über alle Bewertungen) werden nicht als Query genutzt, bl
 Zufallsniveau pro Query = (Teil + Zwillinge unter den Kandidaten) / Anzahl Kandidaten.
 
 Output:
-    <paths.output>/eval/grounding.csv  part_id, asset, model, variant, query, rank, n_candidates, hit1, hit3, rr,
+    <paths.output>/eval/grounding.csv  part_id, asset, model, variant, run, query, rank, n_candidates, hit1, hit3, rr,
                                        random_hit1, top1 – evaluate.py übernimmt es in long.csv und summary.csv
 Keine API-Aufrufe; das Embedding-Modell wird beim ersten Lauf einmal heruntergeladen (data/interim/fastembed_cache).
 """
@@ -30,14 +30,14 @@ import numpy as np
 
 from ..log import add_log_args, setup_logging
 from .caption import safe_name
-from .eval_data import Caption, Part, captions_dir, iter_captions, load_parts, twin_key
+from .eval_data import Caption, Part, captions_dir, excluded_models, iter_captions, load_parts, twin_key
 from .evaluate import write_csv
 from .render import ROOT, load_cfg
 
 log = logging.getLogger("vuse_xr.cap3d.grounding")  # fester Name: bei python -m wäre __name__ == "__main__"
 
 DEFAULT_EMBEDDING_MODEL = "BAAI/bge-small-en-v1.5"
-COLUMNS = ["part_id", "asset", "model", "variant", "query", "rank", "n_candidates", "hit1", "hit3", "rr",
+COLUMNS = ["part_id", "asset", "model", "variant", "run", "query", "rank", "n_candidates", "hit1", "hit3", "rr",
            "random_hit1", "top1"]
 
 Embed = Callable[[list[str]], np.ndarray]
@@ -107,7 +107,7 @@ def rank_combo(parts: dict[str, Part], caps: dict[str, Caption], embed: Embed,
 def gt_unusable_parts(judge_dir: Path) -> set[str]:
     """part_ids, die der Judge mehrheitlich als nichtssagend markiert hat (über alle Modelle/Varianten)."""
     votes: dict[str, list[bool]] = defaultdict(list)
-    for f in judge_dir.glob("*/*/*.json"):
+    for f in [*judge_dir.glob("*/*/*.json"), *judge_dir.glob("*/*/run*/*.json")]:  # alle Läufe
         try:
             d = json.loads(f.read_text())
             votes[d["part_id"]].append(bool(d["judgement"]["gt_unusable"]))
@@ -118,21 +118,23 @@ def gt_unusable_parts(judge_dir: Path) -> set[str]:
 
 def run(parts: dict[str, Part], caps_root: Path, embed: Embed, skip_queries: set[str] = frozenset(),
         models: list[str] | None = None, variants: list[str] | None = None,
-        only_captioned: bool = False) -> list[dict]:
-    combos: dict[tuple[str, str], dict[str, Caption]] = defaultdict(dict)
-    for c in iter_captions(caps_root, models, variants):
+        only_captioned: bool = False, exclude: set[str] = frozenset()) -> list[dict]:
+    combos: dict[tuple[str, str, int], dict[str, Caption]] = defaultdict(dict)
+    for c in iter_captions(caps_root, models, variants, exclude):
         if c.part_id in parts:
-            combos[(c.model, c.variant)][c.part_id] = c
+            combos[(c.model, c.variant, c.run)][c.part_id] = c
     if only_captioned:
         seen = {p for caps in combos.values() for p in caps}
         parts = {k: v for k, v in parts.items() if k in seen}
     rows = []
-    for (model, variant), caps in sorted(combos.items()):
-        rows += [{**r, "model": model, "variant": variant} for r in rank_combo(parts, caps, embed, skip_queries)]
+    for (model, variant, run_), caps in sorted(combos.items()):  # jede Wiederholung für sich
+        rows += [{**r, "model": model, "variant": variant, "run": run_}
+                 for r in rank_combo(parts, caps, embed, skip_queries)]
     return rows
 
 
 def summarize(rows: list[dict]) -> list[dict]:
+    """Übersicht fürs Log, gemittelt über alle Läufe; pro Lauf und Makro siehe evaluate.py."""
     groups: dict[tuple[str, str], list[dict]] = defaultdict(list)
     for r in rows:
         groups[(r["model"], r["variant"])].append(r)
@@ -184,8 +186,11 @@ def main() -> None:
     log.info("Embedding-Modell %s, %d Teile, %d ohne Query (gt_unusable laut %s)", model_name, len(parts),
              len(skip), judge_model or "-")
 
+    exclude = set() if args.models else set(excluded_models(mcfg.get("models")))
+    if exclude:
+        log.info("ausgeschlossen laut models.yaml (excluded): %s", ", ".join(sorted(exclude)))
     rows = run(parts, captions_dir(cfg), make_embedder(model_name), skip, args.models, args.variants,
-               args.only_captioned)
+               args.only_captioned, exclude)
     if not rows:
         log.warning("keine Captions gefunden")
         return

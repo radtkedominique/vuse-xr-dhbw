@@ -7,7 +7,7 @@
 
 Input:
     Teile + richtige Namen aus eval_data.py (uid_mapping.json + ground_truth.csv)
-    <paths.output>/captions/<modell>/<variante>/<part_id>.json aus Pipeline 3
+    <paths.output>/captions/<modell>/<variante>/[runN/]<part_id>.json aus Pipeline 3 (runN: Wiederholung)
     configs/models.yaml (judge:), Prompt aus judge_prompts/<version>.md, OPENROUTER_API_KEY in .env
 
 Der Judge sieht Objekt, richtige Namen (Mesh + Hüllen), Pfad im Baum, Art des Teils und name/type/function/
@@ -15,7 +15,7 @@ description der Caption – nie Modell, Variante, part_id oder Confidence. Teile
 Namen gehen nicht an den Judge (evaluate.py: Score 0, no_result).
 
 Output (Cache):
-    <paths.output>/<judge.out_dir>/<judge>/<modell>/<variante>/<part_id>.json
+    <paths.output>/<judge.out_dir>/<judge>/<modell>/<variante>/[runN/]<part_id>.json
         {"part_id", "key", "judgement": {reason, category, score, function_ok, hallucination, gt_unusable},
          "meta": {judge_requested, judge_model, provider, prompt_version, prompt_sha, tokens, cost_usd, seconds, …}}
     key = sha256 aus Judge-Input, Prompt-Inhalt, Judge-Modell und Schema-Version. Passt der key, wird nicht
@@ -41,8 +41,8 @@ from http.client import HTTPException
 from pathlib import Path
 
 from ..log import add_log_args, setup_logging
-from .caption import load_env, safe_name
-from .eval_data import Caption, Part, captions_dir, iter_captions, load_parts
+from .caption import load_env, run_subdir, safe_name
+from .eval_data import Caption, Part, captions_dir, excluded_models, iter_captions, load_parts
 from .render import ROOT, load_cfg
 
 log = logging.getLogger("vuse_xr.cap3d.judge")  # fester Name: bei python -m wäre __name__ == "__main__"
@@ -122,7 +122,7 @@ def cache_key(user: str, prompt: Prompt, judge_model: str) -> str:
 
 
 def cache_file(out_root: Path, judge_model: str, c: Caption) -> Path:
-    return out_root / safe_name(judge_model) / c.model / c.variant / f"{c.part_id}.json"
+    return out_root / safe_name(judge_model) / c.model / c.variant / run_subdir(c.run) / f"{c.part_id}.json"
 
 
 def read_cache(f: Path, key: str) -> dict | None:
@@ -358,7 +358,8 @@ def main() -> None:
     setup_logging(args.verbose, args.quiet)
     load_env(ROOT / ".env")
 
-    jc = dict(load_cfg(Path(args.models_config))["judge"])
+    mcfg = load_cfg(Path(args.models_config))
+    jc = dict(mcfg["judge"])
     prompt = load_prompt(jc.get("prompt", "v1"))
     if args.list_candidates:
         try:
@@ -378,7 +379,10 @@ def main() -> None:
         parts = load_parts(cfg)
     except FileNotFoundError as e:
         sys.exit(str(e))
-    caps = list(iter_captions(captions_dir(cfg), args.models, args.variants))
+    exclude = set() if args.models else set(excluded_models(mcfg.get("models")))
+    if exclude:
+        log.info("ausgeschlossen laut models.yaml (excluded): %s", ", ".join(sorted(exclude)))
+    caps = list(iter_captions(captions_dir(cfg), args.models, args.variants, exclude))
     cases = read_cases(Path(args.parts)) if args.parts else None
     todo, empty = select(parts, caps, args.only, cases)
     out_root = ROOT / cfg["paths"]["output"] / jc.get("out_dir", "eval/judge")
