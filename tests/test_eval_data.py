@@ -3,6 +3,7 @@ import json
 
 import pytest
 
+from vuse_xr.cap3d.caption import parse_run, run_subdir
 from vuse_xr.cap3d.eval_data import build_parts, excluded_models, iter_captions, missing, norm_name, twin_key
 
 A = "data/raw/3d_assets_uuid/99_test.glb"
@@ -128,3 +129,21 @@ def test_iter_captions_exclude_unless_named(tmp_path):
     write_cap(tmp_path, "m2", "baseline", "99_test__u2")
     assert [c.model for c in iter_captions(tmp_path, exclude={"m1"})] == ["m2"]
     assert [c.model for c in iter_captions(tmp_path, models=["m1"], exclude={"m1"})] == ["m1"]  # ausdrücklich
+
+
+def test_iter_captions_reads_runs(tmp_path):
+    """Lauf 1 im Variantenordner, Lauf 2 in run2/; andere Unterordner (_assets, run1, runx) zählen nicht."""
+    write_cap(tmp_path, "m1", "baseline", "99_test__u2", "plate")
+    write_cap(tmp_path / "m1" / "baseline", "run2", "", "99_test__u2", "disc")  # -> m1/baseline/run2/
+    for bad in ("run1", "runx", "_assets"):
+        write_cap(tmp_path / "m1" / "baseline", bad, "", "99_test__u2", "falsch")
+    caps = list(iter_captions(tmp_path))
+    assert [(c.model, c.variant, c.run, c.caption["name"]) for c in caps] == [
+        ("m1", "baseline", 1, "plate"), ("m1", "baseline", 2, "disc")]
+
+
+def test_run_subdir_and_parse_run():
+    assert run_subdir(1) == "" and run_subdir(3) == "run3"
+    assert parse_run("run2") == 2 and parse_run("run1") is None and parse_run("runx") is None
+    with pytest.raises(ValueError):
+        run_subdir(0)

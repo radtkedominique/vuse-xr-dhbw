@@ -27,7 +27,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from ..log import add_log_args, setup_logging
-from .caption import asset_label, safe_name
+from .caption import RUN_PREFIX, asset_label, parse_run, safe_name
 from .render import ROOT, load_cfg
 
 log = logging.getLogger("vuse_xr.cap3d.eval_data")  # fester Name: bei python -m wäre __name__ == "__main__"
@@ -55,6 +55,7 @@ class Caption:
     part_id: str
     caption: dict              # name, type, function, description, confidence
     meta: dict
+    run: int = 1               # Wiederholung (caption.py --run); 1 = Variantenordner, N >= 2 = Unterordner runN
 
 
 def load_ground_truth(path: Path) -> dict[str, dict]:
@@ -124,21 +125,23 @@ def excluded_models(models_cfg: dict | None) -> dict[str, str]:
 
 def iter_captions(root: Path, models: Iterable[str] | None = None,
                   variants: Iterable[str] | None = None, exclude: Iterable[str] = ()) -> Iterator[Caption]:
-    """Alle Captions unter <root>/<modell>/<variante>/<part_id>.json; unlesbare Dateien -> Warnung.
+    """Alle Captions unter <root>/<modell>/<variante>/[runN/]<part_id>.json; unlesbare Dateien -> Warnung.
 
     exclude: Modell-Ordner, die übersprungen werden (z. B. aus excluded_models); gilt nicht für ausdrücklich
     in models genannte Ordner.
     """
     models, variants = set(models or []), set(variants or [])
     exclude = set(exclude) - models
-    for f in sorted(root.glob("*/*/*.json")):
-        variant_dir = f.parent
+    files = [(f, f.parent, 1) for f in root.glob("*/*/*.json")]
+    files += [(f, f.parent.parent, r) for f in root.glob(f"*/*/{RUN_PREFIX}*/*.json")
+              if (r := parse_run(f.parent.name)) is not None]
+    for f, variant_dir, run in sorted(files, key=lambda x: (x[2], str(x[0]))):
         model, variant = variant_dir.parent.name, variant_dir.name
         if (models and model not in models) or (variants and variant not in variants) or model in exclude:
             continue
         try:
             d = json.loads(f.read_text())
-            yield Caption(model, variant, d.get("part_id", f.stem), d["caption"], d.get("meta", {}))
+            yield Caption(model, variant, d.get("part_id", f.stem), d["caption"], d.get("meta", {}), run)
         except (json.JSONDecodeError, KeyError, TypeError) as e:
             log.warning("%s unlesbar, übersprungen: %s", f.relative_to(root), e)
 

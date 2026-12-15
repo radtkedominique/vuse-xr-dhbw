@@ -21,9 +21,15 @@ Regeln (Evaluationskonzept 2.3, 4.1):
         Makro (*_macro*): erst Mittel innerhalb jeder verschiedenen Query (Asset × Query-Text), dann über die
         Queries. So zählt z. B. „rear cooling vent“ mit 20 Zwillingen nur einmal statt 20-mal.
 
+Wiederholungen (caption.py --run N):
+    Jeder Lauf wird für sich ausgewertet (runs.csv). summary.csv mittelt jede Kennzahl über die Läufe einer
+    Kombination (n_runs) und gibt für die Hauptkennzahlen die Streuung an: *_sd (Standardabweichung der Läufe,
+    ab 2 Läufen), *_min, *_max. Kosten und Zeit sind ebenfalls Mittel pro Lauf.
+
 Output:
-    <paths.output>/eval/long.csv     eine Zeile pro Teil × Modell × Variante
-    <paths.output>/eval/summary.csv  eine Zeile pro Modell × Variante (Tabelle auch im Log)
+    <paths.output>/eval/long.csv     eine Zeile pro Teil × Modell × Variante × Lauf
+    <paths.output>/eval/runs.csv     eine Zeile pro Modell × Variante × Lauf
+    <paths.output>/eval/summary.csv  eine Zeile pro Modell × Variante, Mittel über die Läufe (Tabelle auch im Log)
 """
 from __future__ import annotations
 
@@ -31,11 +37,12 @@ import argparse
 import csv
 import json
 import logging
+import statistics
 from collections import Counter, defaultdict
 from pathlib import Path
 
 from ..log import add_log_args, setup_logging
-from .caption import safe_name
+from .caption import RUN_PREFIX, parse_run, safe_name
 from .eval_data import Caption, Part, captions_dir, excluded_models, iter_captions, load_parts, twin_key
 from .judge import SCORES, Prompt, cache_file, cache_key, judge_input, load_prompt, read_cache
 from .render import ROOT, load_cfg
@@ -43,18 +50,24 @@ from .render import ROOT, load_cfg
 log = logging.getLogger("vuse_xr.cap3d.evaluate")  # fester Name: bei python -m wäre __name__ == "__main__"
 
 LONG_COLUMNS = [
-    "part_id", "asset", "kind", "rel_size", "model", "model_id", "model_version", "variant", "status",
+    "part_id", "asset", "kind", "rel_size", "model", "model_id", "model_version", "variant", "run", "status",
     "name", "correct_names", "score", "category", "function_ok", "hallucination", "gt_unusable", "reason",
     "confidence", "grounding_rank", "grounding_hit1", "cost_usd", "seconds", "tokens_in", "tokens_out",
     "tokens_thinking",
 ]
-SUMMARY_COLUMNS = [
-    "model", "model_id", "variant", "n", "ok", "failed", "empty", "unjudged", "name_score_pct", "strict_pct",
-    "mean_score", "name_n_groups", "name_score_macro_pct", "strict_macro_pct", "function_ok_pct", "hallucination_pct", *[f"cat_{c}" for c in SCORES],
+METRIC_COLUMNS = [
+    "n", "ok", "failed", "empty", "unjudged", "name_score_pct", "strict_pct",
+    "mean_score", "name_n_groups", "name_score_macro_pct", "strict_macro_pct", "function_ok_pct",
+    "hallucination_pct", *[f"cat_{c}" for c in SCORES],
     "grounding_n", "grounding_at1_pct", "hit3_pct", "mrr", "random_at1_pct",
     "grounding_n_queries", "grounding_at1_macro_pct", "hit3_macro_pct", "mrr_macro",
     "cost_usd", "usd_per_1000", "seconds_mean", "tokens_in_mean", "tokens_out_mean", "tokens_thinking_mean",
 ]
+RUN_COLUMNS = ["model", "model_id", "variant", "run", *METRIC_COLUMNS]
+SPREAD_METRICS = ["name_score_pct", "name_score_macro_pct", "strict_pct", "grounding_at1_pct",
+                  "grounding_at1_macro_pct"]   # Streuung über die Läufe (sd, min, max)
+SUMMARY_COLUMNS = ["model", "model_id", "variant", "n_runs", *METRIC_COLUMNS,
+                   *[f"{m}_{s}" for m in SPREAD_METRICS for s in ("sd", "min", "max")]]
 
 
 def price_table(models: dict) -> dict[str, dict]:
@@ -78,24 +91,24 @@ def call_cost(tokens: dict | None, price: list | None) -> float | None:
 def build_rows(parts: dict[str, Part], caps_root: Path, judge_root: Path, judge_model: str, prompt: Prompt,
                prices: dict[str, dict], models: list[str] | None = None, variants: list[str] | None = None,
                only_captioned: bool = False, exclude: set[str] = frozenset()) -> list[dict]:
-    """Eine Zeile pro erwartetem Teil × (Modell, Variante) mit mindestens einer Caption.
+    """Eine Zeile pro erwartetem Teil × (Modell, Variante, Lauf) mit mindestens einer Caption.
 
     only_captioned: erwartet nur Teile, die in irgendeiner Kombination eine Caption haben (Pilot mit --limit).
     """
-    by_combo: dict[tuple[str, str], dict[str, Caption]] = defaultdict(dict)
+    by_combo: dict[tuple[str, str, int], dict[str, Caption]] = defaultdict(dict)
     for c in iter_captions(caps_root, models, variants, exclude):
         if c.part_id in parts:
-            by_combo[(c.model, c.variant)][c.part_id] = c
+            by_combo[(c.model, c.variant, c.run)][c.part_id] = c
     if only_captioned:
         seen = {p for caps in by_combo.values() for p in caps}
         parts = {k: v for k, v in parts.items() if k in seen}
 
     rows = []
-    for (model, variant), caps in sorted(by_combo.items()):
+    for (model, variant, run), caps in sorted(by_combo.items()):
         info = prices.get(model, {})
         for part_id, part in sorted(parts.items()):
             row = {"part_id": part_id, "asset": part.asset, "kind": part.kind, "rel_size": part.rel_size,
-                   "model": model, "model_id": info.get("id"), "variant": variant,
+                   "model": model, "model_id": info.get("id"), "variant": variant, "run": run,
                    "correct_names": " | ".join(part.names), "_twin": twin_key(part.node)}
             c = caps.get(part_id)
             if c is None:
@@ -120,34 +133,37 @@ def build_rows(parts: dict[str, Part], caps_root: Path, judge_root: Path, judge_
     return rows
 
 
-def load_grounding(path: Path) -> dict[tuple[str, str, str], dict]:
-    """grounding.csv -> {(model, variant, part_id): Zeile}; fehlt die Datei -> leer."""
+def load_grounding(path: Path) -> dict[tuple[str, str, int, str], dict]:
+    """grounding.csv -> {(model, variant, run, part_id): Zeile}; fehlt die Datei -> leer. Ohne Spalte run: Lauf 1."""
     if not path.exists():
         return {}
     with open(path, newline="", encoding="utf-8") as f:
-        return {(r["model"], r["variant"], r["part_id"]): r for r in csv.DictReader(f)}
+        return {(r["model"], r["variant"], int(r.get("run") or 1), r["part_id"]): r for r in csv.DictReader(f)}
 
 
-def add_grounding(rows: list[dict], grounding: dict[tuple[str, str, str], dict]) -> None:
+def add_grounding(rows: list[dict], grounding: dict[tuple[str, str, int, str], dict]) -> None:
     """grounding_rank/hit1 in die Zeilen schreiben; Teile ohne Grounding-Zeile (z. B. gt_unusable) bleiben leer."""
     for r in rows:
-        g = grounding.get((r["model"], r["variant"], r["part_id"]))
+        g = grounding.get((r["model"], r["variant"], r.get("run", 1), r["part_id"]))
         if g is not None:
             r.update(grounding_rank=int(g["rank"]) if g["rank"] else None, grounding_hit1=int(g["hit1"]),
                      _hit3=int(g["hit3"]), _rr=float(g["rr"]), _random=float(g["random_hit1"]),
                      _query=g["query"])
 
 
-def asset_stage_costs(caps_root: Path, prices: dict[str, dict]) -> dict[tuple[str, str], float]:
-    """Kosten der Asset-Captions (Pipeline 3e, Stufe 1) pro (Modell, Variante)."""
-    out: dict[tuple[str, str], float] = defaultdict(float)
-    for f in caps_root.glob("*/*/_assets/*.json"):
-        model, variant = f.parent.parent.parent.name, f.parent.parent.name
+def asset_stage_costs(caps_root: Path, prices: dict[str, dict]) -> dict[tuple[str, str, int], float]:
+    """Kosten der Asset-Captions (Pipeline 3e, Stufe 1) pro (Modell, Variante, Lauf)."""
+    out: dict[tuple[str, str, int], float] = defaultdict(float)
+    files = [(f, f.parent.parent, 1) for f in caps_root.glob("*/*/_assets/*.json")]
+    files += [(f, f.parent.parent.parent, r) for f in caps_root.glob(f"*/*/{RUN_PREFIX}*/_assets/*.json")
+              if (r := parse_run(f.parent.parent.name)) is not None]
+    for f, variant_dir, run in files:
+        model, variant = variant_dir.parent.name, variant_dir.name
         try:
             tokens = json.loads(f.read_text()).get("meta", {}).get("tokens")
         except json.JSONDecodeError:
             continue
-        out[(model, variant)] += call_cost(tokens, prices.get(model, {}).get("price")) or 0
+        out[(model, variant, run)] += call_cost(tokens, prices.get(model, {}).get("price")) or 0
     return out
 
 
@@ -190,22 +206,23 @@ def name_macro(scored: list[dict]) -> dict:
             "strict_macro_pct": round(100 * sum(s.count(2) / len(s) for s in by_group.values()) / n, 1)}
 
 
-def summarize(rows: list[dict], extra_cost: dict[tuple[str, str], float] | None = None) -> list[dict]:
-    groups: dict[tuple[str, str], list[dict]] = defaultdict(list)
+def summarize(rows: list[dict], extra_cost: dict[tuple[str, str, int], float] | None = None) -> list[dict]:
+    """Eine Zeile pro (Modell, Variante, Lauf)."""
+    groups: dict[tuple[str, str, int], list[dict]] = defaultdict(list)
     for r in rows:
-        groups[(r["model"], r["variant"])].append(r)
+        groups[(r["model"], r["variant"], r.get("run", 1))].append(r)
     out = []
-    for (model, variant), rs in sorted(groups.items()):
+    for (model, variant, run), rs in sorted(groups.items()):
         status = Counter(r["status"] for r in rs)
         scored = [r for r in rs if r["status"] != "unjudged"]       # failed/empty zählen als 0
         judged = [r for r in rs if r["status"] == "ok"]
         cats = Counter(r["category"] for r in scored)
         called = [r for r in rs if r["status"] in ("ok", "empty", "unjudged")]
-        cost = sum(r.get("cost_usd") or 0 for r in rs) + (extra_cost or {}).get((model, variant), 0)
+        cost = sum(r.get("cost_usd") or 0 for r in rs) + (extra_cost or {}).get((model, variant, run), 0)
         mean = _mean([r["score"] for r in scored])
         gr = [r for r in rs if r.get("grounding_hit1") is not None]
         out.append({
-            "model": model, "model_id": rs[0].get("model_id"), "variant": variant, "n": len(rs),
+            "model": model, "model_id": rs[0].get("model_id"), "variant": variant, "run": run, "n": len(rs),
             "ok": status["ok"], "failed": status["failed"], "empty": status["empty"], "unjudged": status["unjudged"],
             "name_score_pct": round(50 * mean, 1) if mean is not None else None,
             "strict_pct": _pct(sum(r["score"] == 2 for r in scored), len(scored)),
@@ -230,6 +247,34 @@ def summarize(rows: list[dict], extra_cost: dict[tuple[str, str], float] | None 
     return out
 
 
+def _round(col: str, x: float) -> float | int:
+    if col.endswith("_pct"):
+        x = round(x, 1)
+    else:
+        x = round(x, 6 if col == "cost_usd" else 4)
+    return int(x) if float(x).is_integer() and not col.endswith(("_pct", "_usd")) else x
+
+
+def aggregate_runs(per_run: list[dict]) -> list[dict]:
+    """Mittel jeder Kennzahl über die Läufe einer Kombination, plus Streuung der SPREAD_METRICS."""
+    groups: dict[tuple[str, str], list[dict]] = defaultdict(list)
+    for s in per_run:
+        groups[(s["model"], s["variant"])].append(s)
+    out = []
+    for (model, variant), ss in sorted(groups.items()):
+        row = {"model": model, "model_id": ss[0].get("model_id"), "variant": variant, "n_runs": len(ss)}
+        for col in METRIC_COLUMNS:
+            xs = [s[col] for s in ss if s.get(col) is not None]
+            row[col] = _round(col, sum(xs) / len(xs)) if xs else None
+        for col in SPREAD_METRICS:
+            xs = [s[col] for s in ss if s.get(col) is not None]
+            row[f"{col}_sd"] = round(statistics.stdev(xs), 1) if len(xs) >= 2 else None
+            row[f"{col}_min"] = min(xs) if xs else None
+            row[f"{col}_max"] = max(xs) if xs else None
+        out.append(row)
+    return out
+
+
 def write_csv(path: Path, rows: list[dict], columns: list[str]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with open(path, "w", newline="", encoding="utf-8") as f:
@@ -242,14 +287,16 @@ def table(summary: list[dict]) -> str:
     """Kurze Übersicht fürs Terminal."""
     def fmt(v, spec):
         return "-" if v is None else format(v, spec)
-    head = f"{'Modell':<36} {'Variante':<9} {'n':>4} {'Name%':>6} {'NameM%':>6} {'strikt%':>7} {'fail':>4} {'offen':>5} " \
+    head = f"{'Modell':<36} {'Variante':<9} {'n':>4} {'Läufe':>5} {'Name%':>6} {'±sd':>4} {'NameM%':>6} " \
+           f"{'strikt%':>7} {'fail':>4} {'offen':>5} " \
            f"{'Halluz%':>7} {'G@1%':>5} {'G@1M%':>5} {'Zuf%':>5} {'$/1000':>7} {'s/Teil':>6} {'Think':>6}"
     lines = [head, "-" * len(head)]
     for s in summary:
         lines.append(
-            f"{s['model'][:36]:<36} {s['variant'][:9]:<9} {s['n']:>4} {fmt(s['name_score_pct'], '6.1f')} "
+            f"{s['model'][:36]:<36} {s['variant'][:9]:<9} {fmt(s['n'], '4.0f')} {s.get('n_runs', 1):>5} "
+            f"{fmt(s['name_score_pct'], '6.1f')} {fmt(s.get('name_score_pct_sd'), '4.1f')} "
             f"{fmt(s['name_score_macro_pct'], '6.1f')} "
-            f"{fmt(s['strict_pct'], '7.1f')} {s['failed'] + s['empty']:>4} {s['unjudged']:>5} "
+            f"{fmt(s['strict_pct'], '7.1f')} {fmt(s['failed'] + s['empty'], '4.0f')} {fmt(s['unjudged'], '5.0f')} "
             f"{fmt(s['hallucination_pct'], '7.1f')} {fmt(s['grounding_at1_pct'], '5.1f')} "
             f"{fmt(s['grounding_at1_macro_pct'], '5.1f')} "
             f"{fmt(s['random_at1_pct'], '5.1f')} {fmt(s['usd_per_1000'], '7.3f')} "
@@ -305,14 +352,16 @@ def main() -> None:
         add_grounding(rows, grounding)
     else:
         log.info("keine eval/grounding.csv – Grounding-Spalten bleiben leer (erst grounding.py laufen lassen)")
-    summary = summarize(rows, asset_stage_costs(caps_root, prices))
+    per_run = summarize(rows, asset_stage_costs(caps_root, prices))
+    summary = aggregate_runs(per_run)
     write_csv(out_dir / "long.csv", rows, LONG_COLUMNS)
+    write_csv(out_dir / "runs.csv", per_run, RUN_COLUMNS)
     write_csv(out_dir / "summary.csv", summary, SUMMARY_COLUMNS)
 
     unpriced = sorted({r["model"] for r in rows if r["model"] not in prices})
     if unpriced:
         log.warning("nicht in models.yaml (Kosten nur aus meta.tokens.cost): %s", ", ".join(unpriced))
-    unjudged = sum(s["unjudged"] for s in summary)
+    unjudged = sum(s["unjudged"] for s in per_run)
     if unjudged:
         log.warning("%d Captions ohne gültige Bewertung von %s – erst judge.py laufen lassen", unjudged, judge_model)
     log.info("Judge %s, Prompt %s, %d Teile erwartet -> %s, %s\n%s", judge_model, prompt.version,

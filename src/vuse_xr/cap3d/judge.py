@@ -7,7 +7,7 @@
 
 Input:
     Teile + richtige Namen aus eval_data.py (uid_mapping.json + ground_truth.csv)
-    <paths.output>/captions/<modell>/<variante>/<part_id>.json aus Pipeline 3
+    <paths.output>/captions/<modell>/<variante>/[runN/]<part_id>.json aus Pipeline 3 (runN: Wiederholung)
     configs/models.yaml (judge:), Prompt aus judge_prompts/<version>.md, OPENROUTER_API_KEY in .env
 
 Der Judge sieht Objekt, richtige Namen (Mesh + Hüllen), Pfad im Baum, Art des Teils und name/type/function/
@@ -15,7 +15,7 @@ description der Caption – nie Modell, Variante, part_id oder Confidence. Teile
 Namen gehen nicht an den Judge (evaluate.py: Score 0, no_result).
 
 Output (Cache):
-    <paths.output>/<judge.out_dir>/<judge>/<modell>/<variante>/<part_id>.json
+    <paths.output>/<judge.out_dir>/<judge>/<modell>/<variante>/[runN/]<part_id>.json
         {"part_id", "key", "judgement": {reason, category, score, function_ok, hallucination, gt_unusable},
          "meta": {judge_requested, judge_model, provider, prompt_version, prompt_sha, tokens, cost_usd, seconds, …}}
     key = sha256 aus Judge-Input, Prompt-Inhalt, Judge-Modell und Schema-Version. Passt der key, wird nicht
@@ -41,7 +41,7 @@ from http.client import HTTPException
 from pathlib import Path
 
 from ..log import add_log_args, setup_logging
-from .caption import load_env, safe_name
+from .caption import load_env, run_subdir, safe_name
 from .eval_data import Caption, Part, captions_dir, excluded_models, iter_captions, load_parts
 from .render import ROOT, load_cfg
 
@@ -122,7 +122,7 @@ def cache_key(user: str, prompt: Prompt, judge_model: str) -> str:
 
 
 def cache_file(out_root: Path, judge_model: str, c: Caption) -> Path:
-    return out_root / safe_name(judge_model) / c.model / c.variant / f"{c.part_id}.json"
+    return out_root / safe_name(judge_model) / c.model / c.variant / run_subdir(c.run) / f"{c.part_id}.json"
 
 
 def read_cache(f: Path, key: str) -> dict | None:

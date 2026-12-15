@@ -21,3 +21,12 @@ def test_plan_render_and_judge_override():
     assert sum(t.startswith("Captions") for t, _, _ in steps) == 2
     assert "--only" not in steps[0][1]
     assert steps[-1][1][-2:] == ["--judge-model", "x/y"]
+
+
+def test_plan_passes_run_only_to_captions():
+    steps = plan("configs/cap3d_uuid.yaml", None, ["M2"], ["baseline"], render=False, run=2)
+    assert steps[0][0] == "Captions M2 / baseline / Lauf 2"
+    cap = steps[0][1]
+    assert cap[cap.index("--run") + 1] == "2"
+    assert all("--run" not in cmd for _, cmd, _ in steps[1:])   # Judge/Grounding/Auswertung: alle Läufe
+    assert "--run" not in plan("c.yaml", None, ["M2"], ["baseline"], render=False)[0][1]

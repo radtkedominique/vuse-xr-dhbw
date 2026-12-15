@@ -46,6 +46,8 @@ Output:
                   asset_caption, parent_caption, prompt, …}}
     <paths.output>/captions/<modell>/<variante>/_assets/<asset>.json   (nur Stufe 1, Pipeline 3e)
 Ein Ordner pro Modell und Variante, damit sich Ergebnisse vergleichen lassen.
+--run N (N >= 2): Wiederholung desselben Laufs in <modell>/<variante>/runN/ (inkl. _assets); Lauf 1 ist der
+Variantenordner selbst. Die Auswertung mittelt über alle vorhandenen Läufe.
 Bereits beschriebene Teile werden übersprungen (--force beschreibt neu).
 
 Backends (caption.backend):
@@ -150,6 +152,24 @@ def load_env(path: Path) -> None:
 def asset_label(asset_path: str) -> str:
     """data/raw/3d_assets/04_torque_wrench.glb -> 'torque wrench'"""
     return re.sub(r"^\d+_", "", Path(asset_path).stem).replace("_", " ")
+
+
+RUN_PREFIX = "run"
+
+
+def run_subdir(run: int) -> str:
+    """Unterordner einer Wiederholung: Lauf 1 liegt direkt im Variantenordner (bisherige Ergebnisse), ab 2 in runN."""
+    if run < 1:
+        raise ValueError(f"run muss >= 1 sein, nicht {run}")
+    return "" if run == 1 else f"{RUN_PREFIX}{run}"
+
+
+def parse_run(dirname: str) -> int | None:
+    """runN -> N (N >= 2), sonst None."""
+    if dirname.startswith(RUN_PREFIX) and dirname[len(RUN_PREFIX):].isdigit():
+        n = int(dirname[len(RUN_PREFIX):])
+        return n if n >= 2 else None
+    return None
 
 
 def safe_name(x: str) -> str:
@@ -432,6 +452,8 @@ def main() -> None:
     ap.add_argument("--model-id", help="Modell aus configs/models.yaml (z. B. M2): backend, model, reasoning, …")
     ap.add_argument("--models-config", default=str(ROOT / "configs" / "models.yaml"))
     ap.add_argument("--variant", help="Variante aus caption.variants (Standard: caption.variant)")
+    ap.add_argument("--run", type=int, default=1,
+                    help="Wiederholung: 1 = Variantenordner (Standard), N >= 2 -> Unterordner runN")
     ap.add_argument("--assets-only", action="store_true",
                     help="nur Stufe 1 (Pipeline 3e): alle Assets beschreiben, keine Teile")
     add_log_args(ap)
@@ -466,7 +488,10 @@ def main() -> None:
     docs_dir = ROOT / cc.get("documents_dir", "data/raw/documents")
     max_chars = cc.get("document_max_chars", DEFAULT_MAX_CHARS)
 
+    if args.run < 1:
+        sys.exit("--run muss >= 1 sein.")
     out_dir = ROOT / cfg["paths"]["output"] / "captions" / safe_name(cc["model"]) / safe_name(variant)
+    out_dir = out_dir / run_subdir(args.run)
     out_dir.mkdir(parents=True, exist_ok=True)
     roots = {m: render_root(cfg, VIEW_RENDER.get(m, m)) for m in modes}
 
